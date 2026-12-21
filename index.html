@@ -133,6 +133,22 @@ a.htag{color:var(--tva2);text-decoration:none;cursor:pointer;font-weight:600}.fo
 .tbub.pop{animation:bpop .35s cubic-bezier(.2,1.5,.4,1)}@keyframes bpop{0%{transform:scale(.85);opacity:.3}100%{transform:scale(1);opacity:1}}
 #tbx{min-height:66px;margin-top:6px}
 .pin{border-color:var(--tva);background:linear-gradient(135deg,#24170b,#17110b)}.pinpip{width:58px;flex:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}.pinpip .pip{animation:bob 1.1s ease-in-out infinite}
+
+/* ---- shop front ---- */
+.shsearch{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px 6px 4px 12px;margin-bottom:10px}
+.shsearch input{flex:1;min-width:0;border:0;background:transparent;color:var(--fg);font:inherit;font-size:16px;padding:9px 0;outline:none}.shsearch button{border:0;background:none;color:var(--dim);font-size:16px;padding:6px 8px;cursor:pointer}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip2{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:20px;padding:8px 13px;font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}.chip2.on{background:var(--tva);border-color:var(--tva);color:#1b0f03;font-weight:600}
+#uniCard{border-color:rgba(232,134,42,.55);background:linear-gradient(160deg,#23170c,var(--panel) 60%)}.pinb{font-size:11px;background:#e8862a26;color:var(--tva2);padding:2px 7px;border-radius:6px}
+.hs{display:flex;gap:10px;overflow-x:auto;padding:10px 2px 4px;scroll-snap-type:x mandatory;scrollbar-width:none}.hs::-webkit-scrollbar{display:none}
+.uc{flex:none;width:148px;scroll-snap-align:start;display:flex;flex-direction:column;gap:3px}.uc.fy{cursor:pointer}.uc b{font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
+.uim{position:relative;width:100%;aspect-ratio:1;border-radius:14px;background:#2a231b center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-size:44px;margin-bottom:4px}
+.uc .pr{font:700 15px "IBM Plex Mono",monospace;color:var(--tva2)}.uc>.btn{width:100%;padding:9px}.uc .qty{display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px}.uc .qty .btn{flex:1;padding:9px 0}.uc .qty b{min-width:22px;text-align:center;font-size:15px}
+section[data-pg=shop]{padding-bottom:70px}
+.tagp{position:absolute;left:8px;bottom:8px;font-size:10.5px;background:#000a;color:#fff;padding:2px 6px;border-radius:5px}
+.hrt{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:#000000a0;color:#fff;font-size:17px;line-height:32px;cursor:pointer;z-index:1}.hrt.on{color:#ff4d6a}.hrt.pulse{animation:pop .4s cubic-bezier(.2,1.6,.4,1)}
+#cartBar{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(76px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:10px;background:#2a1a0b;border:1px solid var(--tva);border-radius:16px;padding:8px 8px 8px 14px;box-shadow:0 10px 30px #000a;max-width:560px;margin:0 auto}
+#cartBar[hidden]{display:none}
 .lucky{grid-column:1/-1;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#24170b,#17110b);border:1px solid #3a2c1c}.lucky.bonus{border-color:var(--up);box-shadow:0 0 24px rgba(47,181,155,.25)}.lucky.out{opacity:.8}
 .lk-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.lk-h b{color:var(--tva2);font-size:16px}.lk-h span{font-size:13px;color:var(--dim)}
 .lk-r{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:13px;color:var(--dim)}.lk-r>span{width:52px}.lk-r b{font:600 13px "IBM Plex Mono",monospace;color:var(--fg)}
@@ -218,7 +234,8 @@ a.htag{color:var(--tva2);text-decoration:none;cursor:pointer;font-weight:600}.fo
 <section class="pg" data-pg="social" hidden><div class="row"><div class="seg" id="feedMode"><button data-m="all" class="on">For you</button><button data-m="following">Following</button></div><span class="sp"></span><button class="btn" id="srchB">🔍 Search</button></div>
 <div class="card" id="srch" hidden><div class="row" style="flex-wrap:nowrap"><input type="text" id="srchQ" placeholder="Search people, #hashtags or words" autocomplete="off" style="flex:1;min-width:0"><button class="btn" id="srchX" aria-label="Close search">✕</button></div><div id="srchR"></div></div>
 <div id="pinTour"></div><div id="liveStrip"></div><div class="card" id="composer"></div><div id="feed"></div></section>
-<section class="pg" data-pg="shop" hidden><div class="card" id="listCard"></div><div class="card" id="shopCard"></div><div class="card" id="commCard"></div><div class="card" id="buysCard" hidden></div></section>
+<section class="pg" data-pg="shop" hidden><div id="shopTop"></div><div class="card" id="uniCard"></div><div class="card" id="forCard" hidden></div><div class="card" id="commCard"></div><div class="card" id="buysCard" hidden></div><div class="card" id="shopCard"></div><div class="card" id="listCard" hidden></div></section>
+<div id="cartBar" hidden></div>
 <section class="pg" data-pg="msg" hidden><div class="card" id="msgCard"></div></section>
 <section class="pg" data-pg="me" hidden><div class="card" id="meCard"></div><div class="card" id="walCard"></div><div class="card" id="salesCard"></div><div class="card" id="prodCard"></div>
  <div class="card" id="setCard"><span class="lbl">Settings</span><div class="row" id="myPush" style="margin-top:12px"></div><div class="dim" id="setMsg" style="margin-top:6px"></div><div class="inst" id="inst2"></div><button class="btn" id="tourB" style="margin-top:10px">▶ Replay Pip's tour</button>
@@ -630,7 +647,8 @@ const av=(w,cls)=>w&&w.avatar?`<img class="av ${cls||''}" src="${MU(w.avatar)}" 
 function showTab(t,silent){TAB=t;lsSet('tab',t);try{history.replaceState(null,'','#'+t)}catch(e){}
   document.querySelectorAll('.pg').forEach(p=>p.hidden=p.dataset.pg!==t);document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
   $('syms').style.display=t==='trade'?'':'none';$('credPill').hidden=t!=='shop'||!S;if(!silent)scrollTo(0,0);
-  if(t==='trade')requestAnimationFrame(()=>draw());if(t==='social'){drawPin();drawComposer();loadFeed();loadLives()}if(t==='shop'){loadMarket()}if(t==='msg'){CHAT?openChat(CHAT.with_.id):loadChats()}if(t==='me')loadMe();
+  if(t==='trade')requestAnimationFrame(()=>draw());if(t==='social'){drawPin();drawComposer();loadFeed();loadLives()}
+  cartBar();if(t==='shop'){loadMarket()}if(t==='msg'){CHAT?openChat(CHAT.with_.id):loadChats()}if(t==='me')loadMe();
   if(t!=='msg'){clearInterval(CHAT_T);CHAT_T=null}}
 addEventListener('hashchange',()=>{const m=/pay=([A-Za-z0-9]{8})/.exec(location.hash);if(m&&S){try{history.replaceState(null,'','#'+TAB)}catch(e){}payPeek(m[1].toUpperCase())}});
 $('tourB').onclick=startTour;
@@ -638,7 +656,7 @@ $('credPill').style.cursor='pointer';$('credPill').onclick=()=>openWallet();
 document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{if(b.dataset.t==='msg'&&TAB==='msg'&&CHAT){CHAT=null;clearInterval(CHAT_T);CHAT_T=null;loadChats();return}showTab(b.dataset.t)});
 function commRender(){const me=S.me;$('credPill').textContent=cr(me.credit);$('credPill').hidden=TAB!=='shop';
   const bm=$('bdgMsg'),bp=$('bdgMe');bm.hidden=!me.unread;bm.textContent=me.unread;bp.hidden=!me.sales_waiting;bp.textContent=me.sales_waiting;
-  if(TAB==='shop'){drawList();drawComm()}}
+  if(TAB==='shop'){drawShopLists()}}
 /* ---- sheets (pop-ups) ---- */
 function sheet(html){$('sheet').innerHTML=`<button class="btn x" id="shX" aria-label="Close">✕</button>`+html;$('sheetBg').hidden=false;$('shX').onclick=closeSheet;}
 function closeSheet(){$('sheetBg').hidden=true;$('sheet').innerHTML='';}
@@ -762,17 +780,17 @@ async function openProfile(id){if(id==='owner'){showTab('msg');openChat('owner')
   if($('prMsg'))$('prMsg').onclick=()=>{closeSheet();showTab('msg');openChat(id)};
   if($('prBlk'))$('prBlk').onclick=async()=>{await X('block','&id='+id+'&on='+(j.blocked?0:1));closeSheet();loadFeed();};}
 /* ---- shop tab: your list, the community ---- */
-const gridItem=L=>`<div class="gi" data-lid="${L.id}"><div class="im" style="${L.photo?`background-image:url('${MU(L.photo)}')`:''}">${L.photo?'':'🛍'}</div><div class="tx"><b>${esc(L.name)}</b><span class="pr">${cr(L.price)}</span><div class="dim" style="font-size:12px">${esc(L.seller.nick)}${L.qty>0&&L.active?'':' · sold out'}</div></div></div>`;
+const gridItem=L=>`<div class="gi" data-lid="${L.id}"><div class="im" style="position:relative;${L.photo?`background-image:url('${MU(L.photo)}')`:''}">${L.photo?'':catE(L.cat)}${heart('listing',L.id)}</div><div class="tx"><b>${esc(L.name)}</b><span class="pr">${cr(L.price)}</span><div class="dim" style="font-size:12px">${esc(L.seller.nick)}${L.qty>0&&L.active?'':' · sold out'}</div></div></div>`;
 function bindGrid(root,list){root.querySelectorAll('[data-lid]').forEach(e=>e.onclick=()=>{const L=list.find(x=>x.id===e.dataset.lid);if(L)openProduct(L)});}
-async function loadMarket(){try{const [m,d]=await Promise.all([X('market',''),X('deals','')]);MARKET=m.listings||[];DEALS=d.deals||[];DTXT=d.txt||{};drawList();drawComm();drawBuys();}catch(e){}}
+async function loadMarket(){try{const [m,d]=await Promise.all([X('market',''),X('deals','')]);MARKET=m.listings||[];FORYOU=m.foryou||[];if(m.cats)CATS=m.cats;DEALS=d.deals||[];DTXT=d.txt||{};drawShopTop();drawShopLists();drawBuys();}catch(e){}}
 function drawList(){const me=S.me,sv=me.saved||[],el=$('listCard');
   const items=sv.map(([k,id])=>k==='shop'?{k,id,p:me.shop.find(x=>x.id===id)}:{k,id,p:MARKET.find(x=>x.id===id)});
   el.innerHTML=`<div class="row"><span class="lbl">Your list</span><span class="sp"></span><span class="dim">only you see this</span></div>`+(items.length?items.map(x=>x.p?`<div class="prod"><div class="row" style="flex:1;min-width:0;flex-wrap:nowrap">${x.k==='listing'&&x.p.photo?`<img class="thumb" src="${MU(x.p.photo)}" alt="">`:'<span class="thumb" style="display:flex;align-items:center;justify-content:center">'+(x.k==='shop'?'🏷':'🛍')+'</span>'}<div style="min-width:0"><b>${esc(x.p.name)}</b><div class="dim">${x.k==='shop'?eu(x.p.price)+' · UNIDS':cr(x.p.price)+' · '+esc(x.p.seller.nick)}</div></div></div><div class="row" style="flex-wrap:nowrap"><button class="btn lgo" data-k="${x.k}" data-id="${x.id}">${x.k==='shop'?'Add to cart':'View'}</button><button class="btn lrm" data-k="${x.k}" data-id="${x.id}" aria-label="Remove">✕</button></div></div>`
     :`<div class="prod dim"><span>No longer available</span><button class="btn lrm" data-k="${x.k}" data-id="${x.id}">✕</button></div>`).join(''):'<div class="dim" style="margin-top:6px">Tap ♡ on a product (from UNIDS or from members) to keep it here.</div>');
   el.querySelectorAll('.lrm').forEach(b=>b.onclick=async()=>{await X('save','&kind='+b.dataset.k+'&id='+b.dataset.id+'&on=0');await load();});
   el.querySelectorAll('.lgo').forEach(b=>b.onclick=()=>{if(b.dataset.k==='shop'){CART[b.dataset.id]=(CART[b.dataset.id]||0)+1;drawShop(S.me,true);$('shopCard').scrollIntoView({behavior:'smooth'})}else{const L=MARKET.find(x=>x.id===b.dataset.id);if(L)openProduct(L)}});}
-function drawComm(){const el=$('commCard'),L=MARKET.filter(x=>!x.mine);
-  el.innerHTML=`<div class="row"><span class="lbl">Community</span><span class="sp"></span><span class="dim">sold by members, delivered by UNIDS</span></div>`+(L.length?`<div class="grid">${L.map(gridItem).join('')}</div>`:'<div class="dim" style="margin-top:6px">Nothing for sale from members yet. Sell your own from the Profile tab.</div>');bindGrid(el,L);}
+function drawComm(){const el=$('commCard'),all=MARKET.filter(x=>!x.mine),L=all.filter(x=>shopMatch(x,'listing'));
+  el.innerHTML=`<div class="row"><span class="lbl">Community</span><span class="sp"></span><span class="dim">${L.length} from members · held credits keep you safe</span></div>`+(L.length?`<div class="grid">${L.map(gridItem).join('')}</div>`:`<div class="dim" style="margin-top:6px">${all.length?'Nothing from members matches.':'Nothing for sale from members yet. Sell your own from the Profile tab.'}</div>`);bindGrid(el,L);bindHearts(el);}
 function drawBuys(){const B=DEALS.filter(d=>d.role==='buyer'),el=$('buysCard');el.hidden=!B.length;if(!B.length)return;
   el.innerHTML=`<span class="lbl">Your community purchases</span>`+B.map(d=>`<div class="ord"><div class="row"><b>${d.qty}× ${esc(d.name)}</b><span class="sp"></span><span class="dim">from ${esc(d.seller.nick)}</span></div>
    <div class="ol"><span>Items</span><span class="sp"></span><span class="mono">${cr(d.price*d.qty)}</span></div>${['accepted','approved','delivered'].includes(d.status)?`<div class="ol"><span>Delivery</span><span class="sp"></span><span class="mono">${d.ship?cr(d.ship):'free (with your other delivery)'}</span></div><div class="ol"><b>Final price</b><span class="sp"></span><b class="mono">${cr(d.total)}</b></div>`:''}
@@ -812,7 +830,7 @@ async function loadMe(){const me=S.me;try{MYPROF=await X('profile','')}catch(e){
 function drawProducts(){const me=S.me,L=(MYPROF&&MYPROF.listings)||[],F=LISTFORM;
   $('prodCard').innerHTML=`<div class="row"><span class="lbl">Your products</span><span class="sp"></span>${F?'':'<button class="btn pri" id="pAdd">+ Sell something</button>'}</div>`+
    (F?`<div style="display:flex;flex-direction:column;gap:10px;margin-top:10px"><div class="row"><span id="fPh" style="cursor:pointer">${F.photo?`<img class="thumb" style="width:72px;height:72px" src="${MU(F.photo)}">`:'<span class="thumb" style="width:72px;height:72px;display:flex;align-items:center;justify-content:center">📷</span>'}</span><span class="dim">Tap to add a photo</span></div>
-     <label>Name<input type="text" id="fN" maxlength="60" value="${esc(F.name||'')}"></label><div class="row" style="flex-wrap:nowrap"><label style="flex:1">Price (credits)<input type="number" step="0.5" min="0" id="fP" value="${F.price||''}"></label><label style="flex:1">How many<input type="number" min="0" id="fQ" value="${F.qty!=null?F.qty:1}"></label></div>
+     <label>Name<input type="text" id="fN" maxlength="60" value="${esc(F.name||'')}"></label><label>Category<select id="fCat">${CATS.map(([k,e,n])=>`<option value="${k}" ${(F.cat||'')===k?'selected':''}>${e} ${n}</option>`).join('')}${F.cat?'':'<option value="" selected>Pick one (or we guess from the name)</option>'}</select></label><div class="row" style="flex-wrap:nowrap"><label style="flex:1">Price (credits)<input type="number" step="0.5" min="0" id="fP" value="${F.price||''}"></label><label style="flex:1">How many<input type="number" min="0" id="fQ" value="${F.qty!=null?F.qty:1}"></label></div>
      <label>Description<textarea id="fD" rows="2" maxlength="200">${esc(F.note||'')}</textarea></label><label class="row" style="flex-direction:row;gap:8px"><input type="checkbox" id="fA" ${F.active!==false?'checked':''}> for sale (shown to others)</label>
      <div class="row"><button class="btn pri" id="fS">Save</button><button class="btn" id="fX">Cancel</button><span class="dim" id="fM"></span></div>
      <div class="dim">UNIDS picks it up from your address on the delivery day, so ${me.addr?'it goes from <b>'+esc(me.addr.text||'your pin')+'</b>':'<b>add your address in the Shop tab first</b>'}. You get the credits once it is delivered, minus the ${me.fee_pct}% platform fee${F.price>0?` (so <b>${cr(F.price*(1-me.fee_pct/100))}</b> per item)`:''}. Only sell your own things, and nothing that is not allowed.</div></div>`
@@ -820,10 +838,10 @@ function drawProducts(){const me=S.me,L=(MYPROF&&MYPROF.listings)||[],F=LISTFORM
   if($('pAdd'))$('pAdd').onclick=()=>{LISTFORM={qty:1,active:true};drawProducts()};
   $('prodCard').querySelectorAll('.pQR').forEach(b=>b.onclick=()=>sellQR(L.find(x=>x.id===b.dataset.id)));
   $('prodCard').querySelectorAll('.pEd').forEach(b=>b.onclick=()=>{LISTFORM=Object.assign({},L.find(x=>x.id===b.dataset.id));drawProducts()});
-  if(!F)return;const keep=()=>Object.assign(F,{name:$('fN').value,price:$('fP').value,qty:$('fQ').value,note:$('fD').value,active:$('fA').checked});
+  if(!F)return;const keep=()=>Object.assign(F,{name:$('fN').value,price:$('fP').value,qty:$('fQ').value,note:$('fD').value,active:$('fA').checked,cat:$('fCat').value});
   $('fPh').onclick=async()=>{keep();const f=await pickFile('image/*');if(!f)return;$('fM').textContent='Uploading…';try{F.photo=await upload(f);drawProducts()}catch(e){$('fM').textContent=e.message}};
   $('fX').onclick=()=>{LISTFORM=null;drawProducts()};
-  $('fS').onclick=async()=>{keep();const j=await X('listing','',{id:F.id,name:F.name,price:F.price,qty:F.qty,note:F.note,active:F.active,photo:F.photo||''});$('fM').textContent=j.msg||'';if(j.ok){LISTFORM=null;MYPROF=null;loadMe();}};}
+  $('fS').onclick=async()=>{keep();const j=await X('listing','',{id:F.id,name:F.name,price:F.price,qty:F.qty,note:F.note,active:F.active,photo:F.photo||'',cat:F.cat||''});$('fM').textContent=j.msg||'';if(j.ok){LISTFORM=null;MYPROF=null;loadMe();}};}
 
 /* ================= pay by QR, wallet, live shopping ================= */
 const dTime=t=>t?(Math.floor(t/86400)===Math.floor(srNow()/86400)?'today ':dayS(t)+' ')+hm(t):'';
@@ -1004,8 +1022,11 @@ const TOUR=()=>{const mo=(ME&&ME.month)||{},cap=mo.cap?'+'+(+mo.cap).toFixed(0):
  {t:'social',s:'#liveStrip',h:'Lives',x:`Members selling <b>LIVE</b>! Tap a circle to watch, chat and buy, or tap ＋ to go live yourself.`},
  {t:'social',s:'#composer',h:'Posts',x:`Share photos, videos or links, and tag something you sell.`},
  {t:'social',s:'#srchB',h:'Search',x:`Find people, <b>#hashtags</b> or words, and follow members you like.`},
- {t:'shop',s:'#shopCard',h:'The shop',x:`Spend your credits on UNIDS products. Delivery comes at the end of the month, to your door.`},
- {t:'shop',s:'#commCard',h:"Members' products",x:`Buy from other members, safely: your credits are held until it's delivered.`},
+ {t:'shop',s:'#shopTop',h:'Search & categories',x:`Search everything, or tap a category. <b>♥ Saved</b> shows what you hearted.`},
+ {t:'shop',s:'#uniCard',h:'UNIDS Official ★',x:`The main market, pinned on top. Tap <b>♡</b> to save, <b>+ Add</b> to put it in your cart.`},
+ {t:'shop',s:'#forCard',opt:1,h:'Picked for you',x:`Things from people you follow and stuff like what you save, buy or post about.`},
+ {t:'shop',s:'#commCard',h:'Community',x:`Products from members. Buy safely: your credits are held until it's delivered.`},
+ {t:'shop',s:'#shopCard',h:'Cart & delivery',x:`Your cart, your address and your orders. Delivery comes on the last day of the month.`},
  {t:'msg',s:'#msgCard',h:'Messages',x:`Chat 1-to-1 with members or with UNIDS.`},
  {t:'me',s:'#walCard',h:'Your wallet',x:`Your credits, your statement, and <b>▦ Scan to pay</b> when you buy from someone in person.`},
  {t:'me',s:'#prodCard',h:'Sell your stuff',x:`List your own products here. Tap <b>▦ QR</b> to sell on the spot.`},
@@ -1016,15 +1037,15 @@ async function startTour(){if(TR)return;closeSheet();const box=document.createEl
    <div class="tbub" id="tbub"><div class="row" style="gap:8px"><b id="tbh"></b><span class="sp"></span><span class="dim mono" id="tbn"></span></div><div id="tbx"></div>
     <div class="row" style="margin-top:10px"><button class="btn" id="tbS">Skip</button><span class="sp"></span><button class="btn" id="tbB">‹</button><button class="btn pri" id="tbN">Next ›</button></div></div>`;
   document.body.appendChild(box);TR={i:0,steps:TOUR(),busy:false};
-  $('tbS').onclick=endTour;$('tbB').onclick=()=>tourGo(TR.i-1);$('tbN').onclick=()=>TR.i>=TR.steps.length-1?endTour():tourGo(TR.i+1);
+  $('tbS').onclick=endTour;$('tbB').onclick=()=>tourGo(TR.i-1,-1);$('tbN').onclick=()=>TR.i>=TR.steps.length-1?endTour():tourGo(TR.i+1);
   $('tbx').onclick=()=>{if(TR&&TR.typing){TR.typing=0}};
   const p=$('tpip');p.style.left=(innerWidth+40)+'px';p.style.top=(innerHeight*0.7)+'px';$('tbub').style.top=(innerHeight+20)+'px';
   requestAnimationFrame(()=>tourGo(0));}
 function endTour(){const b=$('tour');if(b){b.classList.add('bye');setTimeout(()=>b.remove(),450)}TR=null;lsSet('tour_done','1');}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-async function tourGo(i){if(!TR||i<0||i>=TR.steps.length||TR.busy)return;TR.busy=true;TR.i=i;const S=TR.steps[i];
+async function tourGo(i,dir){dir=dir||1;if(!TR||i<0||i>=TR.steps.length||TR.busy)return;TR.busy=true;TR.i=i;const S=TR.steps[i];
   if(TAB!==S.t){showTab(S.t);await wait(900)}
-  let el=S.s?document.querySelector(S.s):null;if(el&&(el.hidden||!el.offsetParent))el=null;
+  let el=S.s?document.querySelector(S.s):null;if(el&&(el.hidden||!el.offsetParent))el=null;if(S.opt&&!el){TR.busy=false;return tourGo(i+dir,dir)}
   if(el){el.scrollIntoView({block:'center',behavior:'smooth'});await wait(520)}else window.scrollTo({top:0,behavior:'smooth'});
   if(!TR)return;const W=innerWidth,Hh=innerHeight,sp=$('tspot'),pip=$('tpip'),bub=$('tbub');
   let r=el?el.getBoundingClientRect():null;
@@ -1048,6 +1069,36 @@ function drawPin(){const el=$('pinTour');if(!el)return;
   el.innerHTML=`<div class="card pin"><div class="row" style="flex-wrap:nowrap;gap:12px"><div class="pinpip">${PIP()}</div><div style="flex:1;min-width:0"><div class="dim" style="font-size:12px">📌 Pinned · ${esc((S&&S.me&&S.me.owner_name)||'UNIDS Club')}</div>
    <b style="font-size:16px">New here? Let Pip fly you around!</b><div class="dim" style="font-size:13.5px">A one-minute tour of every button: scenarios, your 2 lives, credits, the shop, lives and QR.</div></div></div>
    <button class="btn pri" id="pinGo" style="width:100%;margin-top:10px;padding:12px">▶ Start the tour</button></div>`;$('pinGo').onclick=startTour;}
+/* ================= the shop front: search, categories, UNIDS pinned, picked for you, community ================= */
+let SHOPQ='',SHOPCAT='all',FORYOU=[],CATS=[['food','🍔','Food & drinks'],['sweet','🍦','Sweets & snacks'],['fashion','👕','Fashion'],['beauty','💄','Beauty'],['home','🏠','Home'],['tech','📱','Electronics'],['garden','🌱','Plants & garden'],['service','🛠','Services'],['other','🛍','Other']];
+const catE=c=>(CATS.find(x=>x[0]===c)||['','🛍'])[1];
+const isSaved=(k,id)=>((S&&S.me&&S.me.saved)||[]).some(x=>x[0]===k&&x[1]===id);
+function shopMatch(x,k){const q=SHOPQ.trim().toLowerCase();
+  if(SHOPCAT==='saved'&&!isSaved(k,x.id))return false;if(SHOPCAT!=='all'&&SHOPCAT!=='saved'&&x.cat!==SHOPCAT)return false;
+  return !q||[x.name,x.note,x.seller&&x.seller.nick,(CATS.find(c=>c[0]===x.cat)||[])[2]].some(v=>(v||'').toLowerCase().includes(q));}
+function drawShopTop(){const el=$('shopTop');if(!$('shQ')){el.innerHTML=`<div class="shsearch"><span>🔍</span><input id="shQ" type="text" enterkeyhint="search" placeholder="Search UNIDS and the community" autocomplete="off"><button id="shQX" hidden aria-label="Clear">✕</button></div><div class="chips" id="shC"></div>`;
+    $('shQ').oninput=()=>{SHOPQ=$('shQ').value;$('shQX').hidden=!SHOPQ;drawShopLists()};$('shQX').onclick=()=>{$('shQ').value='';SHOPQ='';$('shQX').hidden=true;drawShopLists()};}
+  $('shC').innerHTML=[['all','✨','All'],['saved','♥','Saved']].concat(CATS).map(([k,e,n])=>`<button class="chip2${SHOPCAT===k?' on':''}" data-c="${k}">${e} ${n}</button>`).join('');
+  $('shC').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{SHOPCAT=b.dataset.c;drawShopTop();drawShopLists()});}
+const heart=(k,id)=>`<button class="hrt${isSaved(k,id)?' on':''}" data-hk="${k}" data-hid="${id}" aria-label="Save">${isSaved(k,id)?'♥':'♡'}</button>`;
+function bindHearts(root){root.querySelectorAll('[data-hk]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const k=b.dataset.hk,id=b.dataset.hid,on=!isSaved(k,id);
+  const sv=S.me.saved||(S.me.saved=[]);if(on)sv.push([k,id]);else S.me.saved=sv.filter(x=>!(x[0]===k&&x[1]===id));b.classList.toggle('on',on);b.textContent=on?'♥':'♡';b.classList.add('pulse');setTimeout(()=>b.classList.remove('pulse'),400);
+  try{await X('save','&kind='+k+'&id='+id+'&on='+(on?1:0))}catch(e){}if(SHOPCAT==='saved')drawShopLists()})}
+function drawUni(){const me=S.me,el=$('uniCard'),L=me.shop.filter(p=>shopMatch(p,'shop'));
+  el.innerHTML=`<div class="row"><span class="lbl" style="color:var(--tva2)">★ UNIDS Official</span><span class="pinb">📌 main market</span><span class="sp"></span><span class="dim">delivered at month end</span></div>`+
+   (L.length?`<div class="hs">${L.map(p=>`<div class="uc"><div class="uim" style="${p.photo?`background-image:url('${MU(p.photo)}')`:''}">${p.photo?'':catE(p.cat)}${heart('shop',p.id)}${p.stock>0?'':'<span class="tagp">pre-order</span>'}</div>
+     <b>${esc(p.name)}</b><div class="pr">${cr(p.price)}</div><div class="dim" style="font-size:11.5px;min-height:15px">${p.stock>0?p.stock+' in stock':'order now, confirmed later'}</div>
+     ${CART[p.id]?`<div class="qty"><button class="btn sq" data-id="${p.id}" data-d="-1">−</button><b class="mono">${CART[p.id]}</b><button class="btn sq" data-id="${p.id}" data-d="1">+</button></div>`:`<button class="btn pri sq add" data-id="${p.id}" data-d="1">+ Add</button>`}</div>`).join('')}</div>`
+   :`<div class="dim" style="margin-top:8px">${me.shop.length?'Nothing from UNIDS matches.':'Nothing in the UNIDS shop right now. Ask for something under Special requests.'}</div>`);
+  el.querySelectorAll('.sq').forEach(b=>b.onclick=()=>{const p=me.shop.find(x=>x.id===b.dataset.id);const max=p.stock>0&&!p.pre?p.stock:99;const n=Math.max(0,Math.min(max,(CART[p.id]||0)+(+b.dataset.d)));if(n)CART[p.id]=n;else delete CART[p.id];drawUni();drawShop(me,true);cartBar()});
+  bindHearts(el);}
+function drawFor(){const el=$('forCard'),L=FORYOU.map(id=>MARKET.find(x=>x.id===id)).filter(x=>x&&shopMatch(x,'listing'));el.hidden=!L.length||!!SHOPQ||SHOPCAT!=='all';if(el.hidden)return;
+  el.innerHTML=`<div class="row"><span class="lbl">Picked for you</span><span class="sp"></span><span class="dim">from people you follow and things you like</span></div><div class="hs">${L.map(x=>`<div class="uc fy" data-lid="${x.id}"><div class="uim" style="${x.photo?`background-image:url('${MU(x.photo)}')`:''}">${x.photo?'':catE(x.cat)}${heart('listing',x.id)}</div><b>${esc(x.name)}</b><div class="pr">${cr(x.price)}</div><div class="dim" style="font-size:11.5px">${esc(x.seller.nick)}</div></div>`).join('')}</div>`;
+  bindGrid(el,L);bindHearts(el);}
+function drawShopLists(){if(!S||!S.me)return;drawUni();drawFor();drawComm();cartBar();}
+function cartBar(){const b=$('cartBar'),me=S&&S.me;if(!me){b.hidden=true;return}const n=Object.values(CART).reduce((a,x)=>a+x,0),sub=Object.entries(CART).reduce((t,[id,q])=>{const p=me.shop.find(x=>x.id===id);return t+(p?p.price*q:0)},0);
+  b.hidden=!n||TAB!=='shop';if(b.hidden)return;b.innerHTML=`<span>🛒 <b>${n}</b> item${n===1?'':'s'} · <b class="mono">${sub.toFixed(2)}</b> credits</span><span class="sp"></span><button class="btn pri" id="cbGo">Checkout ›</button>`;
+  $('cbGo').onclick=()=>$('shopCard').scrollIntoView({behavior:'smooth',block:'start'});}
 /* ================= load ================= */
 function showLogin(on){document.body.classList.toggle('login',on);$('loginCard').hidden=!on;$('app').hidden=on;$('nav').hidden=on;drawInstall();if(!on)showTab(TAB,true);}
 async function load(){try{if(window.GH_BOT&&!API&&!(await findBot())){$('off').textContent='The club is offline right now. Try again later.';if(!SES)showLogin(true);return}
@@ -1133,15 +1184,16 @@ function drawShop(me,force){const el=$('shopCard');
   if(!force){const ae=document.activeElement;if((ADDR_OPEN&&MAP&&$('adMap'))||(ae&&el.contains(ae)&&ae.tagName==='INPUT'))return;}   /* don't wipe the map or what someone is typing on the 15-second refresh */
   MAP=null;PIN=null;const a=me.addr,cart=Object.entries(CART).map(([id,q])=>({p:me.shop.find(x=>x.id===id),q})).filter(x=>x.p);
   const sub=cart.reduce((t,x)=>t+x.p.price*x.q,0),ship=cart.length&&a?(me.ship_now||0):0,tot=sub+ship,ok=cart.length&&a&&tot<=me.credit+1e-9;
-  let h=`<div class="row"><span class="lbl">Shop</span><span class="sp"></span><span>Credits <b class="mono ${me.credit>0?'ok':''}">${eu(me.credit)}</b></span></div>
-  <div class="dim" style="margin:6px 0 10px">Your finished months turn into credits; spend them here. Everything is delivered on the last day of the month.</div>`;
+  drawShopTop();drawUni();cartBar();
+  let h=`<div class="row"><span class="lbl">Cart &amp; delivery</span><span class="sp"></span><span>Credits <b class="mono ${me.credit>0?'ok':''}">${cr(me.credit)}</b></span></div>
+  <div class="dim" style="margin:6px 0 10px">Add UNIDS products with <b style="color:var(--fg)">+ Add</b> above. Everything is delivered on the last day of the month.</div>`;
   h+=`<div class="addr">${a?`<div class="row" style="align-items:flex-start"><span style="font-size:18px">📍</span><div style="flex:1;min-width:0"><b>Deliver to</b> <span class="dim">${esc(a.text||'your pin on the map')}</span><div class="dim mono">${a.km} km · ${a.min} min drive${a.est?' (estimate)':''} · delivery €${(+a.fee).toFixed(2)}</div></div><button class="btn" id="adB">Change</button></div>`
     :`<div class="row"><span style="font-size:18px">📍</span><div style="flex:1;min-width:0"><b>Add your delivery address</b><div class="dim">The delivery fee is worked out from the drive to you: fuel plus driving time.</div></div><button class="btn pri" id="adB">Add</button></div>`}
     <div id="adEd" ${ADDR_OPEN?'':'hidden'} style="margin-top:10px"><div class="row"><input type="text" id="adQ" placeholder="Street and number, area (e.g. Kwattaweg 120, Paramaribo)" style="flex:1 1 200px;min-width:0"><button class="btn" id="adGo">Find</button></div>
       <div id="adR" class="dim" style="margin:6px 0"></div><div id="adMap" style="height:260px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:#1a1510"></div>
       <div class="dim" style="margin:6px 0">Tap the map or drag the pin to your door. Your address is only used for this delivery; the place search and the drive time come from OpenStreetMap.</div>
       <div class="row"><button class="btn pri" id="adSave">Save address</button><button class="btn" id="adX">Cancel</button><span class="dim" id="adMsg"></span></div></div></div>`;
-  h+=me.shop.length?me.shop.map(p=>`<div class="prod"><div style="min-width:0"><b>${esc(p.name)}</b><div class="dim">${eu(p.price)}${p.note?' · '+esc(p.note):''} · ${p.stock>0?p.stock+' in stock':'pre-order'}</div></div><div class="qty"><button class="btn sq" data-id="${p.id}" data-d="-1" aria-label="less">−</button><b class="mono">${CART[p.id]||0}</b><button class="btn sq" data-id="${p.id}" data-d="1" aria-label="more">+</button></div></div>`).join(''):'<div class="dim">Nothing in the shop right now. Ask for something below.</div>';
+  if(!cart.length)h+='<div class="dim">Your cart is empty.</div>';
   if(cart.length)h+=`<div class="cart"><div class="cr"><span>Items</span><b class="mono">${eu(sub)}</b></div>
     <div class="cr"><span>Delivery${a?` <span class="dim">(${a.km} km, ${a.min} min)</span>`:''}</span><b class="mono">${!a?'add address':ship?eu(ship):'free'}</b></div>${a&&!ship?'<div class="dim" style="text-align:right">comes with your other order this month</div>':''}
     <div class="cr tot"><span>Total</span><b class="mono">${eu(tot)}</b></div><div class="cr dim"><span>Credits after</span><span class="mono">${eu(me.credit-tot)}</span></div>
