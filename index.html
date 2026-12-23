@@ -149,6 +149,76 @@ section[data-pg=shop]{padding-bottom:70px}
 .hrt{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:#000000a0;color:#fff;font-size:17px;line-height:32px;cursor:pointer;z-index:1}.hrt.on{color:#ff4d6a}.hrt.pulse{animation:pop .4s cubic-bezier(.2,1.6,.4,1)}
 #cartBar{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(76px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:10px;background:#2a1a0b;border:1px solid var(--tva);border-radius:16px;padding:8px 8px 8px 14px;box-shadow:0 10px 30px #000a;max-width:560px;margin:0 auto}
 #cartBar[hidden]{display:none}
+.vipb{background:linear-gradient(135deg,#f5c542,#e8862a);color:#1b0f03;border:0;font-weight:700}
+.nt{display:flex;gap:10px;align-items:center;padding:10px 8px;border-radius:12px;font-size:14px}.nt.new{background:#e8862a14}.nt b{font-size:14px}.nti{width:36px;height:36px;border-radius:50%;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+.ntsec{font-size:12px;color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin:10px 0 2px}
+.stkg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.stki,.stkn{position:relative;aspect-ratio:1;border-radius:12px;background:var(--panel2);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.stki img{width:92%;height:92%;object-fit:contain}.stki i{position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;background:var(--dn);color:#fff;font-style:normal;font-size:12px;display:flex;align-items:center;justify-content:center}
+.stkn{flex-direction:column;font-size:11px;color:var(--dim);text-align:center;border:1px dashed var(--line);background:transparent}.stkn span{font-size:24px;color:var(--tva2)}
+.stkc{margin:10px auto 4px;width:min(260px,70vw);aspect-ratio:1;border-radius:16px;background:repeating-conic-gradient(#2a231b 0 25%,#1f1913 0 50%) 0 0/24px 24px;touch-action:none}.stkc canvas{width:100%;height:100%;display:block}
+.stkm{align-self:flex-start;display:flex;flex-direction:column;max-width:140px}.stkm.me{align-self:flex-end;align-items:flex-end}.stkm img{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(0,0,0,.4))}
+.gfb{position:relative}.gfx{position:absolute;top:-6px;right:-4px;background:var(--tva);color:#1b0f03;font:800 12px inherit;font-style:normal;border-radius:10px;padding:1px 7px}.gfx.bump{animation:gbump .25s ease}@keyframes gbump{50%{transform:scale(1.5)}}.gcx{color:#fde68a;font-size:22px}
+.leaflet-div-icon.pin,.leaflet-div-icon.drv{background:none;border:0}.trk{height:210px;border-radius:12px;margin-top:8px;overflow:hidden}.trkinfo{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:13px}.trkdot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:tp 1.6s infinite}@keyframes tp{70%{box-shadow:0 0 0 10px #22c55e00}}
+.drv i{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#e8862a;border:3px solid #fff;font-style:normal;font-size:18px;box-shadow:0 2px 8px #0008}
+.gfr{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.gfr span{background:var(--panel2);border-radius:14px;padding:3px 9px;font-size:13px;display:inline-flex;gap:4px;align-items:center}.gfr b{font-size:12px}
+.pgf{background:none;border:0;color:var(--dim);font:600 14px inherit;cursor:pointer;padding:6px 8px}
+.gfg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gfb{display:flex;flex-direction:column;align-items:center;gap:3px;border:1px solid var(--line);background:var(--panel2);color:var(--fg);border-radius:14px;padding:10px 4px;cursor:pointer;font:600 12px inherit}.gfb:disabled{opacity:.4}.gfb .ge{font-size:30px}.gfb .mono{color:var(--tva2);font-size:11.5px}
+.gpop{position:fixed;inset:0;pointer-events:none;z-index:200;display:flex;align-items:center;justify-content:center}.gpop .gin{display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,#e8862aee,#c2410cee);color:#fff;border-radius:40px;padding:10px 22px 10px 10px;animation:gpin 2.4s cubic-bezier(.2,1.4,.4,1) both;box-shadow:0 10px 40px #0007}
+.gpop .gem{font-size:54px;animation:gbob .5s ease-in-out 3 alternate}.gtx{display:flex;flex-direction:column}.gtx b{font-size:20px}.gtx span{font-size:12.5px;opacity:.9}
+.gpop i{position:absolute;font-style:normal;font-size:22px;animation:gburst var(--t) ease-out .25s both}
+@keyframes gpin{0%{transform:scale(.2) translateY(60px);opacity:0}15%{transform:scale(1.08);opacity:1}25%{transform:scale(1)}85%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-80px)}}
+@keyframes gbob{to{transform:scale(1.25) rotate(-10deg)}}@keyframes gburst{0%{transform:rotate(var(--a)) translateY(0) scale(.3);opacity:1}100%{transform:rotate(var(--a)) translateY(calc(-1*var(--d) - 40px)) scale(1);opacity:0}}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:10px}.lpv{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel2);cursor:pointer;display:flex;flex-direction:column}
+.lpi{aspect-ratio:1;background:#fff center/contain no-repeat;position:relative;display:flex;align-items:center;justify-content:center;font-size:38px}.lpb{padding:9px 10px;display:flex;flex-direction:column;gap:2px;min-width:0}.lph{font:600 10.5px "IBM Plex Mono",monospace;color:#7dd3fc;text-transform:uppercase;letter-spacing:.05em}
+.lpb b{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.lpd{font-size:12px;color:var(--dim);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.eta{font-size:11.5px;color:var(--dim)}
+.lpbig{aspect-ratio:4/3;background:#fff center/contain no-repeat;border-radius:14px}.chips.sm .chip2{font-size:12px;padding:5px 10px}
+.ofr{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line)}.oim{width:40px;height:40px;border-radius:10px;background:var(--panel2) center/cover;display:flex;align-items:center;justify-content:center;flex:none}
+.pphoto{aspect-ratio:16/9;border-radius:12px;background:center/cover;margin-top:8px}
+.stx{margin-top:10px;background:#e8862a14;border:1px solid #e8862a55;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45}.dtag{background:#7dd3fc;color:#0b1626;font:800 10.5px "IBM Plex Mono",monospace;letter-spacing:.12em;padding:3px 8px;border-radius:8px}
+.dban{display:flex;gap:10px;align-items:flex-start;border-radius:12px;padding:10px 12px;margin:10px 0;background:var(--panel2);border:1px solid var(--line)}.dban.d-headsup{border-color:#f4b35b;background:#f4b35b14}.dban.d-confirmed,.dban.d-call{border-color:var(--up);background:#2fb59b12}.dban.d-closed{opacity:.85}
+.dch{width:100%;height:120px;border-radius:12px;display:block}.dch.big{height:190px}.c{text-align:center;font-size:12px;margin-top:4px}
+.dres{flex:1;border-radius:14px;padding:12px;text-align:center;border:1px solid var(--line)}.dres.win{border-color:var(--up);background:#2fb59b14}.dres.loss{border-color:var(--dn);background:#e5534b14}
+.drun{grid-column:1/3;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px;background:var(--panel2)}
+.dpulse{animation:dpu 1s ease-in-out infinite}@keyframes dpu{50%{box-shadow:0 0 0 6px rgba(47,181,155,.25)}}
+.tb:disabled{opacity:.45;cursor:not-allowed}
+#addrGate{position:fixed;inset:0;z-index:150;background:#0e0b08ee;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}#addrGate .agin{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;width:100%;max-width:480px}
+.bubs{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 10px;margin-bottom:4px;scrollbar-width:none}.bubs::-webkit-scrollbar{display:none}
+.bub{background:none;border:0;color:var(--fg);display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;flex:none;width:68px}
+.bub .ring{padding:3px;border-radius:50%;background:var(--line)}.bub.new .ring{background:conic-gradient(#22c55e,#86efac,#16a34a,#22c55e);box-shadow:0 0 12px #22c55e88}.bub .ring .av{border:3px solid var(--bg)}
+.bub .bn{font-size:11.5px;max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bub:not(.new) .bn{color:var(--dim)}
+.av.big{width:56px;height:56px;font-size:22px}.av.xl{width:84px;height:84px;font-size:32px}
+#story{position:fixed;inset:0;z-index:180;background:#000;display:flex;flex-direction:column;color:#fff}
+.sbars{display:flex;gap:4px;padding:10px 10px 4px}.sbars i{flex:1;height:3px;background:#ffffff40;border-radius:2px;overflow:hidden}.sbars i b{display:block;height:100%;width:0;background:#fff}.sbars i.done b{width:100%}
+.shd{display:flex;align-items:center;gap:8px;padding:6px 12px}.sx{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.sbody{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:0;padding:8px;gap:10px;position:relative}.sbody img,.sbody video{max-width:100%;max-height:70vh;border-radius:12px}.sbody .pm{width:100%}
+.stx{font-size:16px;text-align:center;padding:0 14px}.stx.big{font:700 24px Archivo,sans-serif;background:linear-gradient(135deg,#e8862a,#c2410c);padding:40px 20px;border-radius:18px}
+.snav{position:absolute;inset:80px 0 70px;display:flex}.snav span{flex:1}.sft{padding:12px;text-align:center}
+.igh{display:flex;align-items:center;gap:18px}.igc{display:flex;flex:1;justify-content:space-around;text-align:center}.igc>*{display:flex;flex-direction:column;color:var(--fg);cursor:pointer}.igc b{font-size:18px}.igc span{font-size:12px;color:var(--dim)}
+.lvb{display:inline-block;font-size:11.5px;border:1px solid var(--tva);color:var(--tva2);border-radius:10px;padding:1px 7px;margin-left:4px;vertical-align:2px}.lvb.rk{border-color:var(--line);color:var(--fg)}
+.igt{display:flex;border-top:1px solid var(--line);margin-top:14px}.igt button{flex:1;background:none;border:0;border-top:2px solid transparent;color:var(--dim);padding:10px 4px;font:600 13px inherit;cursor:pointer}.igt button.on{color:var(--fg);border-top-color:var(--fg)}
+.igg{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.pt{aspect-ratio:1;border:0;padding:0;background:#241b12 center/cover;position:relative;overflow:hidden;cursor:pointer;color:var(--fg)}
+.pt video{width:100%;height:100%;object-fit:cover}.ptk{position:absolute;top:6px;right:6px;font-size:12px;background:#0008;border-radius:8px;padding:1px 6px}.ptl{font-size:30px}.ptt{font-size:12px;padding:8px;display:block;text-align:left}
+.pkmap{height:300px;border-radius:14px;overflow:hidden;margin-top:8px;border:1px solid var(--line);background:#1a1510}
+.pinrow{display:flex;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14px}.pinrow .pn{width:22px;height:22px;border-radius:50%;background:var(--panel2);display:flex;align-items:center;justify-content:center;font:700 12px inherit}.pinrow.ok .pn{background:var(--up);color:#04221c}
+.pinask{display:flex;gap:8px;align-items:center;margin-top:8px;background:#e8862a1a;border:1px solid var(--tva);border-radius:12px;padding:8px 10px;font-size:14px;flex-wrap:wrap}
+.blink{width:12px;height:12px;border-radius:50%;background:#3b82f6;animation:bl 1s infinite}@keyframes bl{50%{opacity:.2;transform:scale(1.5)}}
+.leaflet-div-icon.me,.leaflet-div-icon.pnum{background:none;border:0}.medot{display:block;width:18px;height:18px;border-radius:50%;background:#3b82f6;border:3px solid #fff;box-shadow:0 0 0 0 #3b82f688}.medot.wait{animation:mw 1.2s infinite}@keyframes mw{70%{box-shadow:0 0 0 16px #3b82f600}}
+.pnum b{display:flex;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#e8862a;border:3px solid #fff;align-items:center;justify-content:center;color:#1b0f03;font:800 13px Archivo,sans-serif}
+.cdown{height:6px;background:var(--panel2);border-radius:4px;overflow:hidden;margin:8px 0}.cdown i{display:block;height:100%;background:linear-gradient(90deg,#ef4444,#e8862a);transition:width 1s linear}
+.stars{display:flex;gap:6px;margin-top:4px}.stars button{background:none;border:0;font-size:30px;color:#5b4c3d;cursor:pointer;padding:0}.stars button.on{color:#f5c542}
+.xpbar{height:8px;background:var(--panel2);border-radius:6px;overflow:hidden;margin-top:6px}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#f5c542,#e8862a)}
+.tgl{position:relative;width:46px;height:26px;flex:none}.tgl input{display:none}.tgl span{position:absolute;inset:0;background:var(--panel2);border-radius:14px;border:1px solid var(--line);cursor:pointer}.tgl span:after{content:'';position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#b3a594;transition:.2s}.tgl input:checked+span{background:#2fb59b55}.tgl input:checked+span:after{left:23px;background:var(--up)}
+.upg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.upb{border:1px dashed var(--line);background:var(--panel2);color:var(--fg);border-radius:14px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;text-align:center}.upb.ok{border-style:solid;border-color:var(--up)}.upb img{width:54px;height:54px;object-fit:cover;border-radius:10px}.upb span{font-size:11px;color:var(--dim)}
+.pkpip{position:fixed;left:10px;right:10px;bottom:84px;z-index:170;animation:pkin .35s cubic-bezier(.2,1.4,.4,1)}.pkpipin{display:flex;gap:10px;align-items:center;background:#fff7ed;color:#1b0f03;border-radius:18px;padding:12px;box-shadow:0 10px 30px #0008;font-size:14px;max-width:520px;margin:0 auto}@keyframes pkin{from{transform:translateY(40px);opacity:0}}
+.rcpt{border:1px dashed var(--line);border-radius:12px;padding:8px 10px;margin-top:8px}
+.rchip{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:20px;padding:5px 10px;font:700 12px inherit;cursor:pointer;margin-left:6px;white-space:nowrap}.rchip.r-vip{border-color:#f5c542;color:#f5c542}.rchip.r-premium{border-color:#7dd3fc;color:#7dd3fc}.rchip.r-basic{border-color:var(--tva);color:var(--tva2)}
+.rk{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}.rk.on{border-color:var(--tva);background:#e8862a12}.rk ul{margin:8px 0 0;padding-left:20px;font-size:14px;line-height:1.6}.rkyou{margin-top:6px;color:var(--up);font-weight:700;font-size:13px}
+.lockc{text-align:center;padding:18px 10px;border:1px dashed var(--line);border-radius:14px;margin-top:10px}
+.langs{display:flex;gap:6px;justify-content:flex-end;margin-bottom:10px}.langs button{border:1px solid var(--line);background:transparent;color:var(--dim);border-radius:16px;padding:5px 11px;font:600 12px inherit;cursor:pointer}.langs button.on{color:var(--fg);border-color:var(--tva)}
+.seg2{display:flex;gap:6px;background:var(--panel2);border-radius:12px;padding:4px}.seg2 button{flex:1;border:0;background:transparent;color:var(--dim);padding:10px;border-radius:9px;font:600 14px inherit;cursor:pointer}.seg2 button.on{background:var(--tva);color:#1b0f03}
+.pxb{display:flex;align-items:center;gap:10px;padding:9px 12px;margin:-2px 0 12px;border-radius:12px;background:#2fb59b14;border:1px solid #2fb59b40;font-size:14px}.pxb>span{color:var(--up);font-size:16px}
+.pxb.up{background:#ff5c6c12;border-color:#ff5c6c55}.pxb.up>span{color:var(--dn)}.pxm{width:54px;height:8px;border-radius:4px;background:var(--panel2);overflow:hidden;flex:none}.pxm i{display:block;height:100%;background:linear-gradient(90deg,#f4b35b,var(--dn))}
+.store{font-size:12px;color:var(--dim);min-height:16px}.store em{font-style:normal;color:var(--up);font-weight:700}
 .lucky{grid-column:1/-1;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#24170b,#17110b);border:1px solid #3a2c1c}.lucky.bonus{border-color:var(--up);box-shadow:0 0 24px rgba(47,181,155,.25)}.lucky.out{opacity:.8}
 .lk-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.lk-h b{color:var(--tva2);font-size:16px}.lk-h span{font-size:13px;color:var(--dim)}
 .lk-r{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:13px;color:var(--dim)}.lk-r>span{width:52px}.lk-r b{font:600 13px "IBM Plex Mono",monospace;color:var(--fg)}
@@ -208,12 +278,14 @@ section[data-pg=shop]{padding-bottom:70px}
 #off{color:var(--dim);font-size:12px}
 </style></head><body>
 <div class="wrap">
-<header><div class="brand">UNIDS<small>CLUB</small></div><div class="seg" id="syms"></div><span class="sp"></span><span class="pill" id="credPill" hidden></span><span class="dim" id="hello"></span></header>
-<div class="card" id="loginCard" hidden><h2>Log in</h2><div class="dim" style="margin:6px 0 14px">Use the e-mail and full name you gave when you joined.</div>
-<div style="display:flex;flex-direction:column;gap:12px"><label>E-mail<input type="email" id="lgE" autocomplete="email"></label><label>Full name<input type="text" id="lgN" autocomplete="name"></label><button class="btn pri" id="lgGo" style="padding:13px">Log in</button><div class="dim" id="lgMsg"></div></div><div class="inst" id="inst1"></div></div>
+<header><div class="brand">UNIDS<small>CLUB</small></div><div class="seg" id="syms"></div><span class="sp"></span><span class="pill" id="credPill" hidden></span><span class="dim" id="hello"></span><button class="rchip" id="rankChip" hidden></button></header>
+<div class="card" id="loginCard" hidden><div id="lgLang"></div><div class="seg2"><button class="on" id="lgTabIn">Log in</button><button id="lgTabUp">Create an account</button></div>
+<div class="dim" style="margin:10px 0 14px" id="lgHint">Your e-mail, full name and your address (street + house number), as you gave them.</div>
+<div style="display:flex;flex-direction:column;gap:12px"><label>E-mail<input type="email" id="lgE" autocomplete="email"></label><label>Full name<input type="text" id="lgN" autocomplete="name"></label><label>Your address (street + house number)<input type="text" id="lgA" autocomplete="street-address" placeholder="e.g. Kwattaweg 120"></label><button class="btn pri" id="lgGo" style="padding:13px">Log in</button><div class="dim" id="lgMsg"></div></div><div class="inst" id="inst1"></div></div>
 
 <div class="app" id="app" hidden>
 <section class="pg" data-pg="trade">
+<div class="card" id="demoBox" hidden></div>
 <div id="cbox">
  <div id="tools">
   <div class="strip"><button class="chip x" id="closeB" aria-label="Close full view">✕</button><span class="chip" id="symL" style="cursor:default"></span><span style="width:4px"></span><span class="strip" id="tfs"></span></div>
@@ -233,12 +305,13 @@ section[data-pg=shop]{padding-bottom:70px}
 </section>
 <section class="pg" data-pg="social" hidden><div class="row"><div class="seg" id="feedMode"><button data-m="all" class="on">For you</button><button data-m="following">Following</button></div><span class="sp"></span><button class="btn" id="srchB">🔍 Search</button></div>
 <div class="card" id="srch" hidden><div class="row" style="flex-wrap:nowrap"><input type="text" id="srchQ" placeholder="Search people, #hashtags or words" autocomplete="off" style="flex:1;min-width:0"><button class="btn" id="srchX" aria-label="Close search">✕</button></div><div id="srchR"></div></div>
-<div id="pinTour"></div><div id="liveStrip"></div><div class="card" id="composer"></div><div id="feed"></div></section>
-<section class="pg" data-pg="shop" hidden><div id="shopTop"></div><div class="card" id="uniCard"></div><div class="card" id="forCard" hidden></div><div class="card" id="commCard"></div><div class="card" id="buysCard" hidden></div><div class="card" id="shopCard"></div><div class="card" id="listCard" hidden></div></section>
+<div id="bubbles" class="bubs" hidden></div><div id="pinTour"></div><div id="liveStrip"></div><div class="card" id="composer"></div><div id="feed"></div></section>
+<section class="pg" data-pg="shop" hidden><div id="shopTop"></div><div id="pxBar"></div><div class="card" id="concCard" hidden></div><div class="card" id="uniCard"></div><div class="card" id="forCard" hidden></div><div class="card" id="commCard"></div><div class="card" id="buysCard" hidden></div><div class="card" id="shopCard"></div><div class="card" id="listCard" hidden></div></section>
 <div id="cartBar" hidden></div>
-<section class="pg" data-pg="msg" hidden><div class="card" id="msgCard"></div></section>
-<section class="pg" data-pg="me" hidden><div class="card" id="meCard"></div><div class="card" id="walCard"></div><div class="card" id="salesCard"></div><div class="card" id="prodCard"></div>
- <div class="card" id="setCard"><span class="lbl">Settings</span><div class="row" id="myPush" style="margin-top:12px"></div><div class="dim" id="setMsg" style="margin-top:6px"></div><div class="inst" id="inst2"></div><button class="btn" id="tourB" style="margin-top:10px">▶ Replay Pip's tour</button>
+<section class="pg" data-pg="pick" hidden><div class="seg2" id="pkSide" style="margin-bottom:10px"><button data-s="buy" class="on">🙋 I need something</button><button data-s="drive">🛵 Drive & earn</button></div><div id="pkBody"></div></section>
+<section class="pg" data-pg="msg" hidden><div class="card" id="jobCard" hidden></div><div class="card" id="noteCard"></div><div class="card" id="msgCard"></div></section>
+<section class="pg" data-pg="me" hidden><div class="card" id="meCard"></div><div class="card" id="walCard"></div><div class="card" id="drvCard" hidden></div><div class="card" id="salesCard"></div><div class="card" id="prodCard"></div>
+ <div class="card" id="setCard"><span class="lbl">Settings</span><div class="row" id="myPush" style="margin-top:12px"></div><div class="dim" id="setMsg" style="margin-top:6px"></div><div class="inst" id="inst2"></div><button class="btn" id="tourB" style="margin-top:10px">▶ Replay Pip's tour</button><div id="setLang" style="margin-top:10px"></div>
  <div class="row" style="margin-top:14px"><button class="btn" id="logoutB">Log out</button></div></div></section>
 </div>
 </div>
@@ -246,6 +319,7 @@ section[data-pg=shop]{padding-bottom:70px}
  <button data-t="trade"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 7-9"/><path d="M15 6h4v4"/></svg><span>Win</span></button>
  <button data-t="social"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><span>Social</span></button>
  <button data-t="shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg><span>Shop</span></button>
+ <button data-t="pick"><svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M10 17h5l-2-6H9M13 11l2-4h3"/></svg><span>Pick me!</span><i class="bdg" id="bdgPk" hidden></i></button>
  <button data-t="msg"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Messages</span><i class="bdg" id="bdgMsg" hidden></i></button>
  <button data-t="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg><span>Profile</span><i class="bdg" id="bdgMe" hidden></i></button>
 </nav>
@@ -368,6 +442,44 @@ const $=id=>document.getElementById(id);let API='';
 /* the app on GitHub finds the bot's current address (it changes when the bot restarts) */
 async function findBot(){for(const u of [window.GH_BOT+'?t='+Date.now(),'./bot.json?t='+Date.now()]){try{const r=await fetch(u,{cache:'no-store',headers:u.startsWith('https://api.github.com')?{Accept:'application/vnd.github.raw+json'}:{}});if(r.ok){const j=await r.json();if(j.url){API=j.url;return true}}}catch(e){}}return false}
 function lsGet(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
+/* ================= fixed address: asked once, right after sign-up / login ================= */
+function addrGate(){if($('addrGate')||!S||!S.me||S.me.addr)return;ADDR_OPEN=false;MAP=null;ADDR_PICK=null;
+  const g=document.createElement('div');g.id='addrGate';g.innerHTML=`<div class="agin"><div style="font-size:40px;text-align:center">📍</div><h2 style="text-align:center;margin:4px 0">Where do you live?</h2>
+   <div class="dim" style="text-align:center;margin-bottom:12px">This becomes your <b style="color:var(--fg)">fixed address</b>: every order goes here. So even if someone gets into your account, your things still come to you. Moving later is possible, checked by UNIDS at your next membership payment.</div>
+   <div class="row"><input type="text" id="adQ" placeholder="Street and number, area (e.g. Kwattaweg 120, Paramaribo)" style="flex:1 1 200px;min-width:0"><button class="btn" id="adGo">Find</button></div>
+   <div id="adR" class="dim" style="margin:6px 0"></div><div id="adMap" style="height:240px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:#1a1510"></div>
+   <div class="dim" style="margin:6px 0">Tap the map or drag the pin to your door.</div><button class="btn pri" id="adSave" style="width:100%;padding:13px">Save my address</button><div class="dim" id="adMsg" style="margin-top:6px"></div></div>`;
+  document.body.appendChild(g);if(S.me.addr_key)$('adQ').value=S.me.addr_key;$('adGo').onclick=geoFind;$('adQ').onkeydown=e=>{if(e.key==='Enter')geoFind()};openMap(S.me);
+  $('adSave').onclick=async()=>{if(!ADDR_PICK){$('adMsg').textContent='Tap the map where you live first.';return}if(($('adQ').value||ADDR_PICK.name||'').trim().length<4){$('adMsg').textContent='Write your street and house number too.';return}$('adMsg').textContent='Saving…';
+    try{const r=await fetch(API+'/app/api/address?s='+encodeURIComponent(SES),{method:'POST',body:JSON.stringify({text:$('adQ').value||ADDR_PICK.name||'',lat:ADDR_PICK.lat,lon:ADDR_PICK.lon})});const j=await r.json();
+      $('adMsg').textContent=j.msg||'';if(j.ok){g.remove();MAP=null;ADDR_PICK=null;await load();if(!lsGet('tour_done'))setTimeout(startTour,900);}}catch(e){$('adMsg').textContent='Could not reach the club: '+e.message}};}
+/* ================= language (English / Nederlands) ================= */
+let LANG=lsGet('lang')||'en';
+const NL={ /* Dutch as people in Suriname and the Netherlands really talk: everyday English words (credits, delivery, shop, wallet, top-up…) stay English */
+ 'Log in':'Inloggen','Create an account':'Account aanmaken','E-mail':'E-mail','Full name':'Voor- en achternaam','Win':'Win','Social':'Social','Shop':'Shop','Messages':'Berichten','Profile':'Profiel',
+ 'Scenarios':'Scenario\'s','Wallet':'Wallet','Statement':'Overzicht','▦ Scan to pay':'▦ Scan & betaal','⭐ Top up':'⭐ Top-up','Activity':'Meldingen','Stickers':'Stickers','Community':'Community',
+ '★ UNIDS Official':'★ UNIDS Official','Picked for you':'Voor jou','Cart & delivery':'Winkelwagen & delivery','Your cart is empty.':'Je winkelwagen is leeg.','Store prices':'Winkelprijzen',
+ 'Starter credits':'Starter credits','Bonus credits':'Bonus credits','Top-up credits':'Top-up credits','this month, from your wins':'deze maand, van je wins',"This month's run":'Jouw maand',
+ 'this subscription · used first, expire at its end':'deze maand · eerst gebruikt, vervallen aan het eind',
+ 'Settings':'Instellingen','Log out':'Uitloggen','Search UNIDS and the community':'Zoek in UNIDS en de community','All':'Alles','Saved':'Bewaard','Checkout ›':'Afrekenen ›','+ Add':'+ Toevoegen',
+ 'Food & drinks':'Eten & drinken','Sweets & snacks':'Snoep & snacks','Fashion':'Kleding','Beauty':'Beauty','Home':'In huis','Electronics':'Elektronica','Plants & garden':'Planten & tuin','Services':'Services','Other':'Overig','Concierge':'Concierge',
+ 'Your rank':'Jouw rank','Free account':'Gratis account','What you get':'Wat je krijgt','Next ›':'Verder ›','Skip':'Overslaan','Done ✓':'Klaar ✓','Send':'Stuur','Message':'Bericht',
+ 'Likes':'Likes','This is what your membership gives you this month. Only you can see your rank.':'Dit krijg je deze maand met je membership. Alleen jij ziet je rank.',
+ 'To join or change rank, message UNIDS in Messages.':'Lid worden of van rank wisselen? Stuur UNIDS een bericht.','✓ Your rank':'✓ Jouw rank','See the ranks':'Bekijk de ranks','/month':'/maand',
+ 'Look around the whole app':'Kijk overal rond in de app','Social: posts, follows, messages, stickers':'Social: posts, volgen, berichten, stickers','Shop with credits once you have them':'Shoppen met credits zodra je ze hebt',
+ '10 starter credits every month (use them that month: they expire when it ends)':'Elke maand 10 starter credits (gebruik ze die maand: daarna vervallen ze)','20 starter credits every month':'Elke maand 20 starter credits','50 starter credits every month':'Elke maand 50 starter credits',
+ "Scenarios and the Assembly's call":'Scenario\'s en de call van de Assembly','2 lives a month; lots 0.01 and 0.02':'2 levens per maand; lots 0.01 en 0.02','Sell your own products, QR sales, lives':'Verkoop je eigen producten, QR-verkoop, lives',
+ 'Become a delivery driver':'Word onze delivery driver','Everything in Basic':'Alles van Basic','Everything in Premium':'Alles van Premium','Lots up to 0.05: bigger wins':'Lots tot 0.05: grotere wins','⭐ Top-up credits at the start of each subscription':'⭐ Top-up credits bij elke nieuwe maand',
+ 'Lots up to 0.20: the biggest wins':'Lots tot 0.20: de grootste wins','VIP badge':'VIP-badge','Send a gift':'Stuur een cadeau','🎁 Gift':'🎁 Cadeau','+ Add to cart':'+ In winkelwagen','Apply to drive':'Aanmelden als onze driver',
+ '🛵 Drive with UNIDS':'🛵 Driver bij UNIDS','🛵 Deliveries':'🛵 Deliveries','✓ It arrived':'✓ Ontvangen','Problem':'Probleem','Pick':'Kies','Offer':'Bieden','Cancel':'Annuleren','Free':'Gratis',
+ '🌍 Concierge':'🌍 Concierge','ordered for you from abroad':'voor jou besteld in het buitenland','delivered every 2 weeks':'delivery elke 2 weken','📌 main market':'📌 main market','Comments':'Reacties','Followers':'Volgers','Trades':'Trades','Lives':'Lives','Credits':'Credits','New':'Nieuw','Earlier':'Eerder','Gifts':'Cadeaus','Drivers':'Drivers','Become a driver':'Word onze driver',
+ 'credits to spend':'credits te besteden','Sign up free':'Gratis aanmelden','Create my account':'Account aanmaken','Buy':'Kopen','Sell':'Verkopen','Post':'Posten','Follow':'Volgen','Following':'Volgend','Search':'Zoeken','Address':'Adres','Orders':'Orders','Delivery':'Delivery','Total':'Totaal','Pick me!':'Pick me!','🙋 I need something':'🙋 Ik heb iets nodig','🛵 Drive & earn':'🛵 Rijden & verdienen','Drivers around':'Drivers in de buurt','Ask for something':'Vraag iets','Deliver a package':'Pakket bezorgen','Taxi ride':'Taxirit','Buy & bring':'Kopen & brengen','Pick up for me':'Ophalen voor mij','Something else':'Iets anders','Send request':'Verzoek sturen','Become a driver':'Word onze driver','What you do':'Wat je doet','Send offer':'Bod sturen','Update offer':'Bod aanpassen','✓ Done':'✓ Klaar','Photos':'Foto\'s','Videos':'Video\'s','posts':'posts','followers':'volgers','following':'volgend','Your address (street + house number)':'Je adres (straat + huisnummer)','Where do you live?':'Waar woon je?','Save my address':'Mijn adres opslaan','Your fixed address':'Jouw vaste adres','Ask to move':'Verhuizing aanvragen','Ask to move here':'Verhuizen naar hier','Add your address first':'Vul eerst je adres in','Find':'Zoeken'};
+function tr(root){if(LANG!=='nl')return;const w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const t=n.nodeValue.trim();if(t&&NL[t])n.nodeValue=n.nodeValue.replace(t,NL[t]);}
+  (root||document).querySelectorAll&&(root||document).querySelectorAll('input[placeholder],textarea[placeholder]').forEach(e=>{if(NL[e.placeholder])e.placeholder=NL[e.placeholder]});}
+let TRQ=0;new MutationObserver(()=>{if(LANG!=='nl'||TRQ)return;TRQ=requestAnimationFrame(()=>{TRQ=0;tr()})}).observe(document.documentElement,{childList:true,subtree:true});
+function setLang(l){LANG=l;lsSet('lang',l);location.reload();}
+const langSwitch=()=>`<div class="langs"><button class="${LANG==='en'?'on':''}" data-lang="en">English</button><button class="${LANG==='nl'?'on':''}" data-lang="nl">Nederlands</button></div>`;
+function bindLang(root){root.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{if(b.dataset.lang!==LANG)setLang(b.dataset.lang)})}
 let SES=lsGet('club_s'),S=null,SYM=lsGet('sw_sym'),D=null,TL=null,LOADED=0;
 const pad2=x=>String(x).padStart(2,'0');
 const hm=t=>{const d=new Date(t*1000);return pad2(d.getUTCHours())+':'+pad2(d.getUTCMinutes())};
@@ -609,7 +721,7 @@ setInterval(tick,2500);setInterval(()=>{if(D&&!document.hidden&&!GS&&!INERT)load
 
 /* ================= timelines card ================= */
 const GOLD_NOTE=()=>`<div class="goldnote">⚠ <b>Gold is the wild table.</b> Irregularities get confirmed here on fewer days (about 46 in 100, against 56 on ${NM('NAS100')}),, so most gold days end in forced branching.</div>`;
-function drawTimelines(){const el=$('tlCard'),A=TL.act,ts=A.tracks,T=selTrack(),dl=A.today?'Today':dayS(A.dd.day*86400);
+function drawTimelines(){const el=$('tlCard');if(S&&S.me&&S.me.rank==='free'){el.innerHTML=lockedScen();return}const A=TL.act,ts=A.tracks,T=selTrack(),dl=A.today?'Today':dayS(A.dd.day*86400);
   let h=`<div class="row"><span class="lbl">Scenarios</span><span class="sp"></span><span class="dim mono">${dl}</span></div>`+(D.key==='XAUUSD'?GOLD_NOTE():'');
   if(ts.length>1)h+=`<div class="seg" style="margin-top:10px;flex-wrap:wrap">${ts.map(t=>`<button class="${T&&t.tr===T.tr?'on':''}" data-tr="${t.tr}">${bpName(t)}${t.side?' · '+t.side.toUpperCase():''}</button>`).join('')}</div>`;
   const past=!A.today,dn=dayS(A.dd.day*86400),nextTxt=TL.closed?`<div class="note" style="margin-top:10px"><b>Market closed.</b> It opens again Sunday night. On Monday irregularities are scanned for from ${S.rules.first}; forced branching at ${D.gen_at} if none is confirmed.</div>`:'';
@@ -635,7 +747,7 @@ function bindTl(){const el=$('tlCard');el.querySelectorAll('[data-tr]').forEach(
 
 /* ================= community: tabs, social feed, member shop, messages, profile ================= */
 let PAYCODE=((/pay=([A-Za-z0-9]{8})/.exec(location.hash||''))||[])[1]||'';
-let TAB=PAYCODE?'shop':(location.hash||'').slice(1)||lsGet('tab')||'trade';if(!['trade','social','shop','msg','me'].includes(TAB))TAB='trade';
+let TAB=PAYCODE?'shop':(()=>{const h=(location.hash||'').slice(1);return ['trade','social','shop','pick','msg','me'].includes(h)?h:'social'})();   /* the app opens on Social (a link straight to a tab, like a notification, still works) */
 let FEED=[],FEED_END=false,MARKET=[],DEALS=[],DTXT={},CHATS=[],CHAT=null,CHAT_T=null,MYPROF=null,COMP={media:null,listing:'',link:'',busy:false,prog:0},LISTFORM=null;
 const enc=encodeURIComponent,X=async(path,params,body)=>{const r=await fetch(API+'/app/api/x/'+path+'?s='+enc(SES)+(params||''),body?{method:'POST',body:JSON.stringify(body)}:{cache:'no-store'});if(r.status===401){showLogin(true);throw new Error('login')}return r.json();};
 const MU=f=>API+'/app/media/'+f+'?s='+enc(SES);
@@ -644,18 +756,18 @@ const ago=t=>{const d=Math.max(0,srNow()-t);return d<60?'now':d<3600?Math.floor(
 const expTxt=e=>{const d=Math.ceil((e-srNow())/86400);return d<=0?'deleted soon':d===1?'deleted tomorrow':'deleted in '+d+' days';};
 const cr=v=>(+v).toFixed(2)+' credits';
 const av=(w,cls)=>w&&w.avatar?`<img class="av ${cls||''}" src="${MU(w.avatar)}" alt="">`:`<span class="av ${cls||''}">${esc(((w&&w.nick)||'?').trim()[0]||'?').toUpperCase()}</span>`;
-function showTab(t,silent){TAB=t;lsSet('tab',t);try{history.replaceState(null,'','#'+t)}catch(e){}
+function showTab(t,silent){TAB=t;lsSet('tab',t);try{history.replaceState(null,'','#'+(t==='social'?'':t))}catch(e){}
   document.querySelectorAll('.pg').forEach(p=>p.hidden=p.dataset.pg!==t);document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
   $('syms').style.display=t==='trade'?'':'none';$('credPill').hidden=t!=='shop'||!S;if(!silent)scrollTo(0,0);
   if(t==='trade')requestAnimationFrame(()=>draw());if(t==='social'){drawPin();drawComposer();loadFeed();loadLives()}
-  cartBar();if(t==='shop'){loadMarket()}if(t==='msg'){CHAT?openChat(CHAT.with_.id):loadChats()}if(t==='me')loadMe();
+  cartBar();if(t==='shop'){loadMarket()}if(t==='msg'){CHAT?($('chL')?0:openChat(CHAT.with_.id)):(loadChats(),loadNotes())}if(t==='me'){loadMe()}if(t==='pick'){loadPick()}else{clearTimeout(PK.poll);if(!PK.online&&!(TRK&&TRK.id))pkLiveStop()}
   if(t!=='msg'){clearInterval(CHAT_T);CHAT_T=null}}
 addEventListener('hashchange',()=>{const m=/pay=([A-Za-z0-9]{8})/.exec(location.hash);if(m&&S){try{history.replaceState(null,'','#'+TAB)}catch(e){}payPeek(m[1].toUpperCase())}});
-$('tourB').onclick=startTour;
+$('tourB').onclick=startTour;$('setLang').innerHTML=langSwitch();bindLang($('setLang'));
 $('credPill').style.cursor='pointer';$('credPill').onclick=()=>openWallet();
 document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{if(b.dataset.t==='msg'&&TAB==='msg'&&CHAT){CHAT=null;clearInterval(CHAT_T);CHAT_T=null;loadChats();return}showTab(b.dataset.t)});
 function commRender(){const me=S.me;$('credPill').textContent=cr(me.credit);$('credPill').hidden=TAB!=='shop';
-  const bm=$('bdgMsg'),bp=$('bdgMe');bm.hidden=!me.unread;bm.textContent=me.unread;bp.hidden=!me.sales_waiting;bp.textContent=me.sales_waiting;
+  const bm=$('bdgMsg'),bp=$('bdgMe');badges();bp.hidden=!me.sales_waiting;bp.textContent=me.sales_waiting;
   if(TAB==='shop'){drawShopLists()}}
 /* ---- sheets (pop-ups) ---- */
 function sheet(html){$('sheet').innerHTML=`<button class="btn x" id="shX" aria-label="Close">✕</button>`+html;$('sheetBg').hidden=false;$('shX').onclick=closeSheet;}
@@ -692,7 +804,7 @@ function watchVideos(root){if(VIO)root.querySelectorAll('video.auto').forEach(v=
 function prodChip(P){return P?`<div class="prodchip" data-prod='${esc(JSON.stringify(P))}'>${P.photo?`<img src="${MU(P.photo)}" alt="">`:'<span class="thumb" style="display:flex;align-items:center;justify-content:center">🛍</span>'}<div style="min-width:0;flex:1"><b>${esc(P.name)}</b><div class="dim">${cr(P.price)} · by ${esc(P.seller.nick)}${P.qty>0&&P.active?'':' · sold out'}</div></div><span class="pill" style="font-size:12px">View</span></div>`:'';}
 function postHTML(p){return `<div class="post" data-id="${p.id}"><div class="ph"><span data-prof="${p.by.id}" style="cursor:pointer">${av(p.by)}</span><div style="flex:1;min-width:0"><div class="nm" data-prof="${p.by.id}">${esc(p.by.nick)}</div><div class="tm">${ago(p.t)}${p.expires?` · <span title="Uploaded videos over ${S.me.big_mb} MB are deleted after ${S.me.video_days} days">⏳ ${expTxt(p.expires)}</span>`:''}</div></div><button class="btn pmenu" data-id="${p.id}" data-mine="${p.mine?1:''}" aria-label="More" style="padding:4px 10px">⋯</button></div>
   ${p.text?`<div class="ptx">${tagify(p.text)}</div>`:''}${p.live&&p.live.on?`<div class="livebar" data-live="${p.live.id}"><span class="livebadge"><i></i>${p.live.state==='soon'?'STARTING':'LIVE'}</span><b style="flex:1">Watch and shop the live</b><span class="dim">${p.live.viewers} watching ›</span></div>`:(p.live?`<div class="dim" style="margin-top:6px">● Was live · replay below</div>`:'')+mediaHTML(p.media)}${prodChip(p.product)}
-  <div class="pf"><button class="plk${p.liked?' on':''}" data-id="${p.id}">♥ ${p.likes}</button><button class="pcm" data-id="${p.id}">💬 ${p.comments}</button></div><div class="cmts" hidden></div></div>`;}
+  ${giftRow(p)}<div class="pf"><button class="plk${p.liked?' on':''}" data-id="${p.id}">♥ ${p.likes}</button><button class="pcm" data-id="${p.id}">💬 ${p.comments}</button>${p.mine?'':`<button class="pgf" data-id="${p.id}">🎁 Gift</button>`}</div><div class="cmts" hidden></div></div>`;}
 function tagify(t){return esc(t).replace(/#([\p{L}\p{N}][\p{L}\p{N}_]{0,39})/gu,(m,x)=>`<a class="htag" data-tag="${x.toLowerCase()}">#${x}</a>`);}
 function bindPosts(root){
   root.querySelectorAll('.htag').forEach(e=>e.onclick=()=>{closeSheet();if(TAB!=='social')showTab('social');openSearch('#'+e.dataset.tag)});
@@ -701,6 +813,7 @@ function bindPosts(root){
   root.querySelectorAll('[data-prod]').forEach(e=>e.onclick=()=>openProduct(JSON.parse(e.dataset.prod)));
   root.querySelectorAll('.plk').forEach(b=>b.onclick=async()=>{const j=await X('like','&id='+b.dataset.id);if(j.ok){b.classList.toggle('on',j.liked);b.textContent='♥ '+j.likes}});
   root.querySelectorAll('.pcm').forEach(b=>b.onclick=()=>toggleComments(b.closest('.post')));
+  root.querySelectorAll('.pgf').forEach(b=>b.onclick=()=>giftSheet(b.dataset.id));
   root.querySelectorAll('.pmenu').forEach(b=>b.onclick=()=>{const id=b.dataset.id;sheet(`<h2>Post</h2><div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">${b.dataset.mine?'<button class="btn" id="pmDel">Delete my post</button>':''}
       <label>Report this post (tell UNIDS why)<textarea id="pmWhy" rows="2" placeholder="e.g. rude, spam, not allowed to sell"></textarea></label><button class="btn" id="pmRep">Report</button><div class="dim" id="pmMsg"></div></div>`);
     if($('pmDel'))$('pmDel').onclick=async()=>{await X('pdel','&id='+id);closeSheet();loadFeed();};
@@ -713,10 +826,12 @@ async function toggleComments(post){const box=post.querySelector('.cmts');if(!bo
   box.querySelectorAll('[data-prof]').forEach(e=>e.onclick=()=>openProfile(e.dataset.prof));
   box.querySelector('.csend').onclick=async()=>{const t=box.querySelector('.cin').value.trim();if(!t)return;await X('comment','',{id,text:t});box.hidden=true;await toggleComments(post);const b=post.querySelector('.pcm');b.textContent='💬 '+box.querySelectorAll('.cm').length;};}
 let FEED_MODE=lsGet('feed_mode')||'all';
-async function loadFeed(more){try{const before=more&&FEED.length?FEED[FEED.length-1].t:0,j=await X('feed',(before?'&before='+before:'')+(FEED_MODE==='following'?'&mode=following':''));if(!j.ok)return;
-  FEED=more?FEED.concat(j.posts):j.posts;FEED_END=j.posts.length<25;
+let FEED_PAGE=0;
+async function loadFeed(more){try{const before=more&&FEED.length?FEED[FEED.length-1].t:0;FEED_PAGE=more?FEED_PAGE+1:0;
+  const j=await X('feed',FEED_MODE==='following'?(before?'&before='+before:'')+'&mode=following':'&page='+FEED_PAGE);if(!j.ok)return;if(j.bubbles)drawBubbles(j.bubbles);
+  FEED=more?FEED.concat(j.posts):j.posts;FEED_END=!j.more;
   $('feed').innerHTML=FEED.length?FEED.map(postHTML).join('')+(FEED_END?'<div class="dim" style="text-align:center;padding:10px">That\'s everything.</div>':'<button class="btn" id="moreB" style="width:100%">Load more</button>'):(FEED_MODE==='following'?'<div class="card dim">Nothing from people you follow yet. Find people with 🔍 Search, or tap a name and Follow.</div>':'<div class="card dim">No posts yet. Be the first: share something above.</div>');
-  bindPosts($('feed'));if($('moreB'))$('moreB').onclick=()=>loadFeed(true);}catch(e){if(e.message!=='login')$('feed').innerHTML='<div class="card dim">Could not reach the club.</div>'}}
+  bindPosts($('feed'));watchPosts($('feed'));if($('moreB'))$('moreB').onclick=()=>loadFeed(true);}catch(e){if(e.message!=='login')$('feed').innerHTML='<div class="card dim">Could not reach the club.</div>'}}
 async function drawComposer(){const me=S.me,c=COMP;let mine=MYPROF?MYPROF.listings.filter(l=>l.active&&l.qty>0):null;
   if(!mine){try{MYPROF=await X('profile','');mine=(MYPROF.listings||[]).filter(l=>l.active&&l.qty>0)}catch(e){mine=[]}}
   $('composer').innerHTML=`<div class="row" style="align-items:flex-start">${av({nick:me.nick,avatar:me.avatar})}<textarea id="cpT" rows="2" maxlength="600" placeholder="Share something, ${esc(me.nick)}…" style="flex:1;min-width:0"></textarea></div>
@@ -745,7 +860,7 @@ document.querySelectorAll('#feedMode button').forEach(b=>{b.classList.toggle('on
 let SRCH_T=null;
 function openSearch(q){$('srch').hidden=false;$('srchQ').value=q||'';if(q)runSearch();else $('srchR').innerHTML='<div class="dim" style="margin-top:8px">Type a name, a #hashtag or any word.</div>';$('srchQ').focus();scrollTo(0,0);}
 $('srchB').onclick=()=>$('srch').hidden?openSearch(''):($('srch').hidden=true);$('srchX').onclick=()=>{$('srch').hidden=true};
-$('srchQ').oninput=()=>{clearTimeout(SRCH_T);SRCH_T=setTimeout(runSearch,250)};
+$('srchQ').oninput=()=>{clearTimeout(SRCH_T);SRCH_T=setTimeout(runSearch,250);clearTimeout(window.__srL);window.__srL=setTimeout(()=>{const q=$('srchQ').value.trim();if(q.length>=3)X('search','&q='+enc(q)+'&final=1').catch(()=>{})},2500)};
 const folBtn=w=>`<button class="btn fol${w.i_follow?' on':''}" data-id="${w.id}">${w.i_follow?'Following':'Follow'}</button>`;
 function bindFol(root){root.querySelectorAll('.fol').forEach(b=>b.onclick=async e=>{e.stopPropagation();const on=!b.classList.contains('on'),j=await X('follow','&id='+b.dataset.id+'&on='+(on?1:0));if(j.ok){b.classList.toggle('on',j.i_follow);b.textContent=j.i_follow?'Following':'Follow';}});}
 const personRow=w=>`<div class="ci" data-p="${w.id}">${av(w)}<div style="flex:1;min-width:0"><b>${esc(w.nick)}</b>${w.followers!=null?`<div class="dim">${w.followers} follower${w.followers===1?'':'s'}</div>`:''}</div>${w.id===S.me.id?'':folBtn(w)}</div>`;
@@ -760,25 +875,16 @@ async function openFollows(id,kind){const j=await X('follows','&id='+id+'&kind='
 function openProduct(P){const me=S.me,saved=(me.saved||[]).some(x=>x[0]==='listing'&&x[1]===P.id);let q=1;
   const draw=()=>sheet(`${P.photo?`<img class="hero" src="${MU(P.photo)}" alt="">`:''}<h2 style="margin-top:10px">${esc(P.name)}</h2><div class="pill" style="display:inline-block;margin:8px 0">${cr(P.price)}</div>
     <div class="ph" data-prof="${P.seller.id}" style="cursor:pointer;margin:6px 0">${av(P.seller,'sm')}<span>sold by <b>${esc(P.seller.nick)}</b></span></div>${P.note?`<p class="note">${esc(P.note)}</p>`:''}
-    <div class="dim">${P.qty>0&&P.active?P.qty+' available':'sold out'} · delivered by UNIDS at the end of the month</div>
+    <div class="dim">${P.qty>0&&P.active?P.qty+' available':'sold out'} · delivered by UNIDS in the next round (every two weeks)</div>
     ${P.mine?'<p class="dim">This is your own product.</p>':`<div class="row" style="margin-top:12px"><span>Amount</span><div class="qty"><button class="btn" id="pq-">−</button><b class="mono" id="pqN">${q}</b><button class="btn" id="pq+">+</button></div><span class="sp"></span><b class="mono" id="pqT">${cr(P.price*q)}</b></div>
     <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px"><button class="btn pri" id="pBuy" ${P.qty>0&&P.active?'':'disabled'} style="padding:13px">Ask to buy</button><button class="btn" id="pSave">${saved?'✓ In your list (remove)':'♡ Add to your shop list'}</button><button class="btn" id="pMsg">Message ${esc(P.seller.nick)}</button></div>
-    <div class="dim" id="pOut" style="margin-top:8px">How it works: the seller confirms first, then you see the final price with delivery, then UNIDS approves and takes the credits. Delivery is on the last day of the month.</div>`}`);
+    <div class="dim" id="pOut" style="margin-top:8px">How it works: the seller confirms first, then you see the final price with delivery, then UNIDS approves and takes the credits. Delivery goes out in the next round (every two weeks).</div>`}`);
   draw();const s=$('sheet');s.querySelectorAll('[data-prof]').forEach(e=>e.onclick=()=>openProfile(e.dataset.prof));if(P.mine)return;
   const upd=()=>{$('pqN').textContent=q;$('pqT').textContent=cr(P.price*q)};$('pq-').onclick=()=>{q=Math.max(1,q-1);upd()};$('pq+').onclick=()=>{q=Math.min(Math.max(1,P.qty),q+1);upd()};
   $('pSave').onclick=async()=>{await X('save','&kind=listing&id='+P.id+'&on='+(saved?0:1));await load();closeSheet();};
   $('pMsg').onclick=()=>{closeSheet();showTab('msg');openChat(P.seller.id)};
   $('pBuy').onclick=async()=>{$('pBuy').disabled=true;const j=await X('deal','&listing='+P.id+'&qty='+q);$('pOut').textContent=j.msg||'';$('pOut').style.color=j.ok?'':'#ff8a87';if(j.ok){X('save','&kind=listing&id='+P.id+'&on=1').then(load)}else $('pBuy').disabled=false;};}
 /* ---- profiles of other members ---- */
-async function openProfile(id){if(id==='owner'){showTab('msg');openChat('owner');return}const j=await X('profile','&id='+id);if(!j.ok)return;
-  sheet(`<div class="row" style="gap:14px">${av(j.who,'big')}<div style="min-width:0"><h2>${esc(j.who.nick)}</h2>${j.bio?`<div class="dim">${esc(j.bio)}</div>`:''}</div></div>
-    <div class="row" style="margin-top:10px;gap:16px"><a class="htag" id="prFr">${j.followers} follower${j.followers===1?'':'s'}</a><a class="htag" id="prFg">${j.following} following</a></div>
-    ${j.mine?'':`<div class="row" style="margin-top:12px">${folBtn({id,i_follow:j.i_follow}).replace('btn fol','btn fol pri')}<button class="btn" id="prMsg">Message</button><button class="btn" id="prBlk">${j.blocked?'Unblock':'Block'}</button></div>`}
-    ${j.listings.length?'<h3 style="margin:16px 0 4px">Products</h3><div class="grid">'+j.listings.map(gridItem).join('')+'</div>':''}
-    <h3 style="margin:16px 0 8px">Posts</h3><div id="prPosts">${j.posts.length?j.posts.map(postHTML).join(''):'<div class="dim">No posts yet.</div>'}</div>`);
-  bindPosts($('sheet'));bindGrid($('sheet'),j.listings);bindFol($('sheet'));$('prFr').onclick=()=>openFollows(id,'followers');$('prFg').onclick=()=>openFollows(id,'following');
-  if($('prMsg'))$('prMsg').onclick=()=>{closeSheet();showTab('msg');openChat(id)};
-  if($('prBlk'))$('prBlk').onclick=async()=>{await X('block','&id='+id+'&on='+(j.blocked?0:1));closeSheet();loadFeed();};}
 /* ---- shop tab: your list, the community ---- */
 const gridItem=L=>`<div class="gi" data-lid="${L.id}"><div class="im" style="position:relative;${L.photo?`background-image:url('${MU(L.photo)}')`:''}">${L.photo?'':catE(L.cat)}${heart('listing',L.id)}</div><div class="tx"><b>${esc(L.name)}</b><span class="pr">${cr(L.price)}</span><div class="dim" style="font-size:12px">${esc(L.seller.nick)}${L.qty>0&&L.active?'':' · sold out'}</div></div></div>`;
 function bindGrid(root,list){root.querySelectorAll('[data-lid]').forEach(e=>e.onclick=()=>{const L=list.find(x=>x.id===e.dataset.lid);if(L)openProduct(L)});}
@@ -794,22 +900,23 @@ function drawComm(){const el=$('commCard'),all=MARKET.filter(x=>!x.mine),L=all.f
 function drawBuys(){const B=DEALS.filter(d=>d.role==='buyer'),el=$('buysCard');el.hidden=!B.length;if(!B.length)return;
   el.innerHTML=`<span class="lbl">Your community purchases</span>`+B.map(d=>`<div class="ord"><div class="row"><b>${d.qty}× ${esc(d.name)}</b><span class="sp"></span><span class="dim">from ${esc(d.seller.nick)}</span></div>
    <div class="ol"><span>Items</span><span class="sp"></span><span class="mono">${cr(d.price*d.qty)}</span></div>${['accepted','approved','delivered'].includes(d.status)?`<div class="ol"><span>Delivery</span><span class="sp"></span><span class="mono">${d.ship?cr(d.ship):'free (with your other delivery)'}</span></div><div class="ol"><b>Final price</b><span class="sp"></span><b class="mono">${cr(d.total)}</b></div>`:''}
-   <div class="ol"><span class="st" style="color:${d.status==='approved'||d.status==='delivered'?'var(--up)':['declined','rejected','cancelled'].includes(d.status)?'var(--dn)':'var(--tva2)'}">${esc(DTXT[d.status]||d.status)}</span><span class="sp"></span>${d.deliver&&d.status==='approved'?`<span class="dim">${dateL(d.deliver)}</span>`:''}${['requested','accepted'].includes(d.status)?`<button class="btn dcx" data-id="${d.id}">Cancel</button>`:''}</div>${d.qr?`<div class="dim">In person · receipt ${esc(d.rcpt||'')}</div>`:''}${d.qr&&d.status==='paid'?`<div class="dim" style="margin-top:4px">Your credits are held. Got it? Then the seller gets them. Otherwise they go to the seller ${dTime(d.release)}.</div><div class="row" style="margin-top:6px"><button class="btn pri qGot" data-id="${d.id}">✓ I got it</button><button class="btn qBad" data-id="${d.id}">Problem</button></div>`:''}</div>`).join('');
+   <div class="ol"><span class="st" style="color:${d.status==='approved'||d.status==='delivered'?'var(--up)':['declined','rejected','cancelled'].includes(d.status)?'var(--dn)':'var(--tva2)'}">${esc(DTXT[d.status]||d.status)}</span><span class="sp"></span>${d.deliver&&d.status==='approved'?`<span class="dim">${dateL(d.deliver)}</span>`:''}${['requested','accepted'].includes(d.status)?`<button class="btn dcx" data-id="${d.id}">Cancel</button>`:''}${['approved','paid'].includes(d.status)&&!JOBS.some(j=>j.role==='client'&&j.status!=='cancelled'&&j.status!=='expired'&&j.what.endsWith(d.name))?`<button class="btn dDrv" data-id="${d.id}">🛵 Send with a driver</button>`:''}</div>${d.qr?`<div class="dim">In person · receipt ${esc(d.rcpt||'')}</div>`:''}${d.qr&&d.status==='paid'?`<div class="dim" style="margin-top:4px">Your credits are held. Got it? Then the seller gets them. Otherwise they go to the seller ${dTime(d.release)}.</div><div class="row" style="margin-top:6px"><button class="btn pri qGot" data-id="${d.id}">✓ I got it</button><button class="btn qBad" data-id="${d.id}">Problem</button></div>`:''}</div>`).join('');
   el.querySelectorAll('.qGot').forEach(b=>b.onclick=async()=>{const j=await X('qr_got','&id='+b.dataset.id);toast(j.msg||'');loadMarket();});
   el.querySelectorAll('.qBad').forEach(b=>b.onclick=()=>qrProblem(b.dataset.id));
-  el.querySelectorAll('.dcx').forEach(b=>b.onclick=async()=>{await X('deal_act','&id='+b.dataset.id+'&act=cancel');loadMarket();});}
+  el.querySelectorAll('.dcx').forEach(b=>b.onclick=async()=>{await X('deal_act','&id='+b.dataset.id+'&act=cancel');loadMarket();});
+  el.querySelectorAll('.dDrv').forEach(b=>b.onclick=async()=>{const j=await X('job_ask','&deal='+b.dataset.id);toast(j.msg);loadJobs();});}
 /* ---- messages ---- */
 async function loadChats(){try{const j=await X('chats','');CHATS=j.chats||[];}catch(e){return}const me=S.me;
   const own=CHATS.find(c=>c.with_.id==='owner');
   $('msgCard').innerHTML=`<span class="lbl">Messages</span><div style="margin-top:8px">`+[own||{with_:{id:'owner',nick:me.owner_name,owner:true},last:'Questions about orders, credits or the club',t:0,unread:0},...CHATS.filter(c=>c.with_.id!=='owner')].map(c=>`<div class="ci" data-w="${c.with_.id}">${c.with_.owner?'<span class="av" style="background:var(--tva);color:#1b0f03">U</span>':av(c.with_)}<div style="flex:1;min-width:0"><b>${esc(c.with_.nick)}</b><div class="dim" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(c.last)}</div></div>${c.unread?`<span class="bdg" style="position:static">${c.unread}</span>`:c.t?`<span class="dim">${ago(c.t)}</span>`:''}</div>`).join('')+
     `</div><div class="dim" style="margin-top:8px">Start a chat from someone's profile or product.</div>`;
   $('msgCard').querySelectorAll('.ci').forEach(e=>e.onclick=()=>openChat(e.dataset.w));}
-async function openChat(w){clearInterval(CHAT_T);let j;try{j=await X('chat','&with='+w)}catch(e){return}if(!j.ok)return;CHAT=j;
+async function openChat(w){clearInterval(CHAT_T);$('noteCard').hidden=true;let j;try{j=await X('chat','&with='+w)}catch(e){return}if(!j.ok)return;CHAT=j;
   const draw=()=>{$('msgCard').innerHTML=`<div class="row"><button class="btn" id="chBack">‹</button>${j.with_.owner?'<span class="av sm" style="background:var(--tva);color:#1b0f03">U</span>':av(j.with_,'sm')}<b style="cursor:pointer" id="chWho">${esc(j.with_.nick)}</b><span class="sp"></span>${j.with_.owner?'':`<button class="btn" id="chBlk">${j.blocked?'Unblock':'Block'}</button>`}</div>
-    <div class="chat" id="chL">${j.msgs.map(m=>`<div class="bub${m.mine?' me':''}">${esc(m.text)}<span class="tm">${ago(m.t)}</span></div>`).join('')||'<div class="dim" style="text-align:center;padding:20px">Say hi.</div>'}</div>
-    <div class="row" style="margin-top:8px;flex-wrap:nowrap"><textarea id="chT" rows="1" placeholder="Message" style="flex:1;min-width:0"></textarea><button class="btn pri" id="chGo">Send</button></div>`;
+    <div class="chat" id="chL">${j.msgs.map(m=>m.sticker?`<div class="stkm${m.mine?' me':''}"><img src="${MU(m.sticker)}" alt="sticker"><span class="tm">${ago(m.t)}</span></div>`:`<div class="bub${m.mine?' me':''}">${esc(m.text)}<span class="tm">${ago(m.t)}</span></div>`).join('')||'<div class="dim" style="text-align:center;padding:20px">Say hi.</div>'}</div>
+    <div class="row" style="margin-top:8px;flex-wrap:nowrap"><button class="btn" id="chS" aria-label="Stickers" style="font-size:20px;padding:6px 10px">🙂</button><textarea id="chT" rows="1" placeholder="Message" style="flex:1;min-width:0"></textarea><button class="btn pri" id="chGo">Send</button></div>`;
     const L=$('chL');L.scrollTop=L.scrollHeight;
-    $('chBack').onclick=()=>{CHAT=null;clearInterval(CHAT_T);loadChats()};$('chWho').onclick=()=>openProfile(j.with_.id);
+    $('chBack').onclick=()=>{CHAT=null;clearInterval(CHAT_T);$('noteCard').hidden=false;loadChats();loadNotes()};$('chS').onclick=()=>stickerTray(w);$('chWho').onclick=()=>openProfile(j.with_.id);
     if($('chBlk'))$('chBlk').onclick=async()=>{await X('block','&id='+w+'&on='+(j.blocked?0:1));openChat(w)};
     $('chGo').onclick=async()=>{const t=$('chT').value.trim();if(!t)return;$('chT').value='';const r=await X('say','',{with:w,text:t});if(!r.ok&&r.msg)alertIn(r.msg);openChat(w)};};
   draw();load();CHAT_T=setInterval(async()=>{if(TAB!=='msg'||!CHAT||document.hidden)return;try{const k=await X('chat','&with='+w);if(k.ok&&k.msgs.length!==j.msgs.length){const typed=$('chT').value;j=k;CHAT=k;draw();$('chT').value=typed}}catch(e){}},5000);}
@@ -941,10 +1048,22 @@ let WAL=null;
 async function drawWallet(){const el=$('walCard');try{WAL=await X('wallet','')}catch(e){return}if(!WAL.ok)return;
   el.innerHTML=`<div class="row"><span class="lbl">Wallet</span><span class="sp"></span><button class="btn" id="wlSt">Statement</button></div>
    <div class="wal"><div><b>${(+WAL.balance).toFixed(2)}</b><span>credits to spend</span></div><div><b>${(+WAL.held).toFixed(2)}</b><span>held: you paid, waiting for your "I got it"</span></div><div><b>${(+WAL.coming).toFixed(2)}</b><span>coming: sold in person</span></div></div>
-   <button class="btn pri" id="wlScan" style="width:100%;padding:14px;margin-top:10px;font-size:16px">▦ Scan to pay</button>
+   <div class="row" style="margin-top:10px;gap:8px;flex-wrap:nowrap"><button class="btn pri" id="wlScan" style="flex:1;padding:14px;font-size:16px">▦ Scan to pay</button>${WAL.vip?`<button class="btn vipb" id="wlTop" style="flex:1;padding:14px;font-size:16px">⭐ Top up</button>`:''}</div>
+   ${WAL.starter>0?`<div class="stx">🎟️ <b>${(+WAL.starter).toFixed(2)} starter credits</b> left, used first. They expire ${WAL.starter_exp?'on '+dayS(WAL.starter_exp-86400):'at the end of this subscription'}. <span class="dim">The other ${(+WAL.other).toFixed(2)} never expire.</span></div>`:''}
+   ${WAL.vip?(WAL.topup.ask?`<div class="dim" style="margin-top:8px">⭐ Top-up of €${(+WAL.topup.ask.eur).toFixed(2)} ${WAL.topup.ask.next?'planned for your next renewal: pay it together with your subscription':'asked: pay UNIDS now and the credits are added right away'}.</div>`:`<div class="dim" style="margin-top:8px">⭐ Top-ups are paid together with your membership; UNIDS adds them as soon as the money is in. ${WAL.topup.open?'<b style="color:var(--fg)">Pay it together with this month\'s membership.</b>':'Planning to buy a lot? Ask now and pay it with your next membership.'}</div>`):`<div class="dim" style="margin-top:8px">🔒 <b style="color:var(--fg)">Top-ups</b> come with Premium (€${WAL.vip_price}/month) and VIP, at the start of each subscription.</div>`}
    <div class="dim" style="margin-top:8px">Credits only move when a product changes hands: from the shop, from a member, or in person with a QR. They can't be sent on their own or turned into money.</div>`;
-  $('wlScan').onclick=openScan;$('wlSt').onclick=openWallet;}
-async function openWallet(){if(!WAL||!WAL.ok){try{WAL=await X('wallet','')}catch(e){return}}const W=WAL,IC={month:'📅',wins:'🏆',order:'🛍',buy:'🤝',sell:'💰',pending:'⏳',refund:'↩'};
+  $('wlScan').onclick=openScan;$('wlSt').onclick=openWallet;if($('wlTop'))$('wlTop').onclick=topupSheet;}
+function topupSheet(){const T=WAL.topup;let eur=25;
+  const draw=()=>{sheet(`<span class="lbl">⭐ Top-up</span><h2 style="margin:6px 0">How much?</h2><div class="chips" style="flex-wrap:wrap">${[10,25,50,100].map(v=>`<button class="chip2${v===eur?' on':''}" data-v="${v}">€${v}</button>`).join('')}</div>
+    <label>Other amount (€)<input type="number" id="tuA" min="${T.min}" step="1" value="${eur}"></label>
+    <div class="paybig" id="tuC">+${(eur*(1+T.bonus/100)).toFixed(2)}<small>credits</small></div>
+    <div class="dim" style="margin-bottom:12px">${T.open?`1. Tap Ask. 2. Pay UNIDS your membership + €<span id="tuE">${eur}</span>. 3. Your credits are added as soon as UNIDS receives it.`:`Top-ups go together with your membership. 1. Tap Plan. 2. At your next renewal, pay your rank + €<span id="tuE">${eur}</span>. 3. Your credits are added as soon as UNIDS receives it.`} Top-up credits never expire.</div>
+    <button class="btn pri" id="tuGo" style="width:100%;padding:14px">${T.open?'Ask for':'Plan'} a €${eur} top-up</button><div class="dim" id="tuM" style="margin-top:8px"></div>`);
+    $('sheet').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{eur=+b.dataset.v;draw()});
+    $('tuA').oninput=()=>{eur=Math.max(0,+$('tuA').value||0);$('tuC').innerHTML='+'+(eur*(1+T.bonus/100)).toFixed(2)+'<small>credits</small>';$('tuE').textContent=eur;$('tuGo').textContent='Ask for a €'+eur+' top-up'};
+    $('tuGo').onclick=async()=>{const r=await X('topup_ask','&eur='+eur);if(!r.ok){$('tuM').textContent=r.msg;return}closeSheet();toast(r.msg);drawWallet()};};
+  draw();}
+async function openWallet(){if(!WAL||!WAL.ok){try{WAL=await X('wallet','')}catch(e){return}}const W=WAL,IC={month:'📅',wins:'🏆',order:'🛍',buy:'🤝',sell:'💰',pending:'⏳',refund:'↩',topup:'⭐'};
   sheet(`<span class="lbl">Statement</span><div class="paybig" style="text-align:left">${(+W.balance).toFixed(2)}<small>credits</small></div><button class="btn pri" id="stScan" style="width:100%;padding:12px">▦ Scan to pay</button><div style="margin-top:10px">`+
    (W.entries.map(e=>`<div class="wl"><span class="ic">${IC[e.kind]||'•'}</span><div style="flex:1;min-width:0"><div>${esc(e.what)}</div><div class="dim" style="font-size:12px">${dTime(e.t)}${e.rcpt?' · '+esc(e.rcpt):''}${e.held?' · held':''}</div></div>
      <div class="am" style="color:${e.amt>0?'var(--up)':e.amt<0?'var(--fg)':'var(--dim)'}">${e.kind==='pending'?'+'+(+e.pend).toFixed(2)+' soon':(e.amt>0?'+':'')+(+e.amt).toFixed(2)}<small>${(+e.bal).toFixed(2)}</small></div></div>`).join('')||'<div class="dim">Nothing yet. Your first finished month turns into credits.</div>')+'</div>');
@@ -997,7 +1116,7 @@ function bindBuy(root){root.querySelectorAll('.lvBuy').forEach(b=>b.onclick=asyn
 function liveBag(host){const v=LV.d;
   sheet(`<span class="lbl">${host?'Host controls':'For sale in this live'}</span><div class="bag">${v.pins.map(p=>`<div class="bagi${p.id===v.spot?' on':''}">${thumb(p.photo)}<div style="flex:1;min-width:0"><b>${esc(p.name)}</b><div class="dim">${cr(p.price)} · ${p.qty} left</div></div>
      ${host?`<button class="btn lvSp" data-id="${p.id===v.spot?'':p.id}">${p.id===v.spot?'Hide':'Show'}</button>`:`<button class="btn pri lvBuy" data-id="${p.id}" ${p.qty>0?'':'disabled'}>${p.qty>0?'Buy':'Sold out'}</button>`}</div>`).join('')||'<div class="dim">No products pinned.</div>'}</div>
-   ${host?`<div class="dim" style="margin:10px 0">"Show" puts a product on everyone's screen with a Buy button. Buy requests arrive in your Profile, like every member sale.</div><button class="btn" id="lvEnd" style="width:100%;padding:12px;color:var(--dn)">End the live here</button>`:`<div class="dim" style="margin-top:10px">Buying works like every member sale: the seller confirms, you see the final price with delivery, UNIDS approves, and it comes with the end-of-month delivery.</div>`}`);
+   ${host?`<div class="dim" style="margin:10px 0">"Show" puts a product on everyone's screen with a Buy button. Buy requests arrive in your Profile, like every member sale.</div><button class="btn" id="lvEnd" style="width:100%;padding:12px;color:var(--dn)">End the live here</button>`:`<div class="dim" style="margin-top:10px">Buying works like every member sale: the seller confirms, you see the final price with delivery, UNIDS approves, and it comes with the next delivery round.</div>`}`);
   bindBuy($('sheet'));
   $('sheet').querySelectorAll('.lvSp').forEach(b=>b.onclick=async()=>{await X('live_spot','&id='+LV.id+'&listing='+b.dataset.id);closeSheet();liveTick()});
   if($('lvEnd'))$('lvEnd').onclick=async()=>{const b=$('lvEnd');if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Tap again to end the live';return}await X('live_end','&id='+LV.id);closeSheet();liveTick();loadLives()};}
@@ -1014,22 +1133,43 @@ const TOUR=()=>{const mo=(ME&&ME.month)||{},cap=mo.cap?'+'+(+mo.cap).toFixed(0):
  {t:'trade',s:null,h:'Hi there!',x:`I'm <b>Pip</b>, your UNIDS guide. Let me fly you around the club. It takes one minute!`},
  {t:'trade',s:'#syms',h:'Markets',x:`Up here you switch markets: <b>${esc(NM('NAS100'))} ★</b> is the main one, <b>${esc(NM('XAUUSD'))}</b> is the wild one.`},
  {t:'trade',s:'.plot',h:'The live chart',x:`The white line is the price right now. Tap <b>▦ Full view</b> for candles, zoom and measuring.`},
- {t:'trade',s:'#tlCard',h:'Scenarios',x:`Every morning we scan for <b>irregularities</b>. Once one is confirmed, scenarios open: how similar past days played out until 16:00. Then the Assembly picks BUY or SELL.`},
+ {t:'trade',s:'#demoBox',demo:'closed',h:'Quiet days',x:`Every morning we scan the market for <b>irregularities</b>. On a quiet day (or when the market is closed) there's nothing to trade, and BUY and SELL stay locked. This is an <b>example</b> so you can see everything.`},
+ {t:'trade',s:'#demoBox',demo:'headsup',h:'Heads-up!',x:`An <b>irregularity is found</b>, but it's <b>not confirmed yet</b>. You get a heads-up so you're ready. Don't trade yet!`},
+ {t:'trade',s:'#demoBox',demo:'confirmed',h:'Confirmed',x:`The <b>irregularity is confirmed</b>. Now the <b>calculated paths</b> appear: how similar past days moved until 16:00. Green paths went up, red went down.`},
+ {t:'trade',s:'#demoBox',demo:'forced',h:'No confirmation by 10:00',x:`Sometimes an irregularity is found but <b>never confirmed</b>. Then at <b>10:00</b> you get a <b>forced scenario</b>: paths that are less sure. <b>You</b> decide: BUY, SELL, or skip the day.`},
+ {t:'trade',s:'#demoBox',demo:'call',h:"The Assembly's call",x:`The thick orange line is the <b>Assembly's</b> pick from all those paths. Choose a <b>lot</b>: each one shows how many <b>bonus credits</b> a win gives. Then tap <b>BUY</b> or <b>SELL</b>.`},
+ {t:'trade',s:'#demoBox',demo:'running',h:'Waiting for 16:00',x:`Your trade runs by itself. Whatever happens in between, only <b>16:00</b> counts: in profit then = a win.`},
+ {t:'trade',s:'#demoBox',demo:'result',h:'The result',x:`A win adds <b>bonus credits</b> (they never expire). A loss costs <b>one life</b>, never your credits.`},
+ {t:'trade',s:'#demoBox',demo:'learn',h:'Smarter every day',x:`Every day and every trade gives the path system more data, so the paths get <b>sharper</b> over time. Your calls help UNIDS find the algorithm behind ${esc(NM('NAS100'))} and ${esc(NM('XAUUSD'))}.`},
+ {t:'trade',s:'#tlCard',h:'The real thing',x:`This is where the real scenarios and paths show up each day, with the irregularity status at the top.`},
  {t:'trade',s:'.lucky',h:'Your run',x:`You get <b>2 lives ♥♥</b> a month. A trade in profit at 16:00 is a <b>win</b>. A loss only costs a life, never your credits!`},
- {t:'trade',s:'#myBal .tile',h:'Membership credits',x:`These come with your membership every month, fixed. Spend them in the shop.`},
- {t:'trade',s:'#myBal .tile + .tile',h:'Credits won',x:`Every win adds credits here, up to ${cap} a month. Bigger lot, bigger win!`},
- {t:'trade',s:'#myCard',h:'Taking a trade',x:`When the signal opens, pick a lot and tap <b>BUY</b> or <b>SELL</b>. Careful: a loss on a bigger lot ends your month, and on your last life only the smallest lot works.`},
+ {t:'trade',s:'#myBal .tile',h:'Starter credits',x:`Every paid month your rank gives you <b>starter credits</b> (Basic 10, Premium 20, VIP 50). They're spent first and <b>expire when that month ends</b>, so use them! Renew and you get a fresh batch; upgrade and you get the bigger batch. A loss never touches them.`},
+ {t:'trade',s:'#myBal .tile + .tile',h:'Bonus credits',x:`Every win adds <b>bonus credits</b> here, up to ${cap} a month. Bigger lot, bigger win! A loss only costs a life, never these. Bonus credits never expire. (Premium and VIP can add <b>top-up credits</b> at the start of each subscription.)`},
+ {t:'trade',s:'#myCard',h:'Your trade card',x:`Your real trade card: the lot and the BUY / SELL buttons appear here once a setup is confirmed. Careful: a loss on a bigger lot ends your month, and on your last life only the smallest lot works.`},
+ {t:'social',s:'#bubbles',opt:1,h:'Your friends',x:`The round faces are people you follow. A <b>green ring</b> means they posted something new; the newest is on the left. Tap one to watch their latest posts like a story.`},
+ {t:'social',s:'#feedMode',h:'For you',x:`<b>For you</b> learns what you like: what you like, comment on, search for, and especially videos you watch to the end or again. <b>Following</b> shows only people you follow, newest first.`},
  {t:'social',s:'#liveStrip',h:'Lives',x:`Members selling <b>LIVE</b>! Tap a circle to watch, chat and buy, or tap ＋ to go live yourself.`},
  {t:'social',s:'#composer',h:'Posts',x:`Share photos, videos or links, and tag something you sell.`},
+ {t:'social',s:'.pgf',opt:1,h:'Gifts',x:`Love a post? Tap <b>🎁 Gift</b> and send Wow, Good work, Artistic, Beautiful, Splendid… Each costs a few credits and the poster gets half of it.`},
  {t:'social',s:'#srchB',h:'Search',x:`Find people, <b>#hashtags</b> or words, and follow members you like.`},
+ {t:'social',s:'.post [data-prof]',opt:1,h:'Profiles',x:`Tap a name or face to open someone's profile: their <b>photos</b> and <b>videos</b> in separate tabs, products, and a 🛵 badge with their level if they drive for the club.`},
  {t:'shop',s:'#shopTop',h:'Search & categories',x:`Search everything, or tap a category. <b>♥ Saved</b> shows what you hearted.`},
- {t:'shop',s:'#uniCard',h:'UNIDS Official ★',x:`The main market, pinned on top. Tap <b>♡</b> to save, <b>+ Add</b> to put it in your cart.`},
+ {t:'shop',s:'#pxBar',h:'Fair prices',x:`UNIDS products cost the same as in the store. Only when lots of members win big do some prices go up for a while, and they ease back every day. Winners can afford it!`},
+ {t:'shop',s:'#concCard',opt:1,h:'Concierge 🌍',x:`Things UNIDS orders for you from abroad: electronics, fashion, even hotels, tours and tickets. Each shows when it arrives. Delivery is added at checkout, or when it lands and a driver brings it.`},
+ {t:'shop',s:'#uniCard',h:'UNIDS Official ★',x:`The main market, pinned on top. Same price as in the store, tap <b>♡</b> to save and <b>+ Add</b> to put it in your cart.`},
  {t:'shop',s:'#forCard',opt:1,h:'Picked for you',x:`Things from people you follow and stuff like what you save, buy or post about.`},
  {t:'shop',s:'#commCard',h:'Community',x:`Products from members. Buy safely: your credits are held until it's delivered.`},
- {t:'shop',s:'#shopCard',h:'Cart & delivery',x:`Your cart, your address and your orders. Delivery comes on the last day of the month.`},
- {t:'msg',s:'#msgCard',h:'Messages',x:`Chat 1-to-1 with members or with UNIDS.`},
- {t:'me',s:'#walCard',h:'Your wallet',x:`Your credits, your statement, and <b>▦ Scan to pay</b> when you buy from someone in person.`},
+ {t:'shop',s:'#shopCard',h:'Cart & delivery',x:`Your cart, your address and your orders. Deliveries go out every two weeks: on the 15th and the last day of the month.`},
+ {t:'pick',s:'#pkMap',h:'Pick me! 🛵',x:`Need a ride, a delivery or an errand? The circles are where club drivers work. Pick what you need, describe it ("a 1 L soda from the nearest supermarket"), tap <b>Pin locations</b> and tap the map.`},
+ {t:'pick',s:'#pkReq',opt:1,h:'Offers in 30 seconds',x:`Drivers within 9 km get 30 seconds to offer: their fuel + their price for the whole job. You see the 10 cheapest, pick one, your credits are held, and you can follow them live. Done? Tap ✓ and give stars.`},
+ {t:'pick',s:'#pkSide',h:'Drive & earn',x:`From Basic up you can drive for the club. Add your photo, an ID check, your vehicle and papers, what you want to do and your area. Every star you get is experience: 5 stars = level 2, and each level needs a bit more.`},
+ {t:'msg',s:'#noteCard',h:'Activity',x:`Everything you missed: likes, comments, new followers, sales, your trade results and lives.`},
+ {t:'msg',s:'#msgCard',h:'Messages',x:`Chat 1-to-1 with members or with UNIDS. Tap <b>🙂</b> in a chat to send stickers, or make your own from any photo!`},
+ {t:'me',s:'#rankChip',h:'Your rank',x:`Tap this to see your rank and what it gives you. <b>Basic €20</b>: 10 credits a month, scenarios, the Assembly's call, trading with 2 lives, selling and driving. <b>Premium €40</b>: 20 credits, bigger lots and ⭐ top-ups. <b>VIP €100</b>: 50 credits, the biggest lots and top-ups. Only you can see it.`},
+ {t:'shop',s:'.addr',opt:1,h:'Your fixed address',x:`Everything you order goes to this address, and it's part of your login. So even if someone knows your e-mail, they can't get in or send your things elsewhere. Moving? Ask here; UNIDS checks it in person at your next payment.`},
+ {t:'me',s:'#walCard',h:'Your wallet',x:`Your credits, your statement, and <b>▦ Scan to pay</b> when you buy from someone in person. Premium and VIP can <b>⭐ Top up</b> at the start of each subscription; plan ahead if you want to buy a lot.`},
  {t:'me',s:'#prodCard',h:'Sell your stuff',x:`List your own products here. Tap <b>▦ QR</b> to sell on the spot.`},
+ {t:'me',s:'#setLang',opt:1,h:'English or Nederlands',x:`Switch the app's language here (it's on the login screen too).`},
  {t:'social',s:'#pinTour',h:"That's it!",x:`You can replay me anytime from this pinned post. Good luck on your run! ♥♥`}]};
 let TR=null;
 async function startTour(){if(TR)return;closeSheet();const box=document.createElement('div');box.id='tour';
@@ -1041,10 +1181,11 @@ async function startTour(){if(TR)return;closeSheet();const box=document.createEl
   $('tbx').onclick=()=>{if(TR&&TR.typing){TR.typing=0}};
   const p=$('tpip');p.style.left=(innerWidth+40)+'px';p.style.top=(innerHeight*0.7)+'px';$('tbub').style.top=(innerHeight+20)+'px';
   requestAnimationFrame(()=>tourGo(0));}
-function endTour(){const b=$('tour');if(b){b.classList.add('bye');setTimeout(()=>b.remove(),450)}TR=null;lsSet('tour_done','1');}
+function endTour(){demoShow(null);const b=$('tour');if(b){b.classList.add('bye');setTimeout(()=>b.remove(),450)}TR=null;lsSet('tour_done','1');}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function tourGo(i,dir){dir=dir||1;if(!TR||i<0||i>=TR.steps.length||TR.busy)return;TR.busy=true;TR.i=i;const S=TR.steps[i];
   if(TAB!==S.t){showTab(S.t);await wait(900)}
+  if(S.demo){if(!DEMO||DEMO.st!==S.demo)demoShow(S.demo);await wait(60)}else if(DEMO)demoShow(null);
   let el=S.s?document.querySelector(S.s):null;if(el&&(el.hidden||!el.offsetParent))el=null;if(S.opt&&!el){TR.busy=false;return tourGo(i+dir,dir)}
   if(el){el.scrollIntoView({block:'center',behavior:'smooth'});await wait(520)}else window.scrollTo({top:0,behavior:'smooth'});
   if(!TR)return;const W=innerWidth,Hh=innerHeight,sp=$('tspot'),pip=$('tpip'),bub=$('tbub');
@@ -1084,10 +1225,13 @@ const heart=(k,id)=>`<button class="hrt${isSaved(k,id)?' on':''}" data-hk="${k}"
 function bindHearts(root){root.querySelectorAll('[data-hk]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const k=b.dataset.hk,id=b.dataset.hid,on=!isSaved(k,id);
   const sv=S.me.saved||(S.me.saved=[]);if(on)sv.push([k,id]);else S.me.saved=sv.filter(x=>!(x[0]===k&&x[1]===id));b.classList.toggle('on',on);b.textContent=on?'♥':'♡';b.classList.add('pulse');setTimeout(()=>b.classList.remove('pulse'),400);
   try{await X('save','&kind='+k+'&id='+id+'&on='+(on?1:0))}catch(e){}if(SHOPCAT==='saved')drawShopLists()})}
-function drawUni(){const me=S.me,el=$('uniCard'),L=me.shop.filter(p=>shopMatch(p,'shop'));
-  el.innerHTML=`<div class="row"><span class="lbl" style="color:var(--tva2)">★ UNIDS Official</span><span class="pinb">📌 main market</span><span class="sp"></span><span class="dim">delivered at month end</span></div>`+
+function drawPx(){const X=S.me.px,el=$('pxBar');if(!X)return;const up=X.over>0;
+  el.innerHTML=`<div class="pxb ${up?'up':''}"><span>${up?'▲':'✓'}</span><div style="flex:1;min-width:0"><b>${up?`${X.over} price${X.over===1?'':'s'} above the store right now`:'Store prices'}</b><div class="dim" style="font-size:12.5px">${up?`Lots of big wins lately, so a few prices went up (about +${Math.round(X.over_avg*100)}%). They ease back a little every day.`:'Everything with a store price costs the same as in the store. Big winning streaks across the club can raise prices for a while.'}</div></div>
+   ${up?`<div class="pxm" title="above store"><i style="width:${Math.max(8,Math.min(100,X.over_avg*200))}%"></i></div>`:''}</div>`;}
+function drawUni(){const me=S.me,el=$('uniCard'),L=me.shop.filter(p=>!p.conc&&shopMatch(p,'shop'));drawPx();drawConc();
+  el.innerHTML=`<div class="row"><span class="lbl" style="color:var(--tva2)">★ UNIDS Official</span><span class="pinb">📌 main market</span><span class="sp"></span><span class="dim">delivered every 2 weeks</span></div>`+
    (L.length?`<div class="hs">${L.map(p=>`<div class="uc"><div class="uim" style="${p.photo?`background-image:url('${MU(p.photo)}')`:''}">${p.photo?'':catE(p.cat)}${heart('shop',p.id)}${p.stock>0?'':'<span class="tagp">pre-order</span>'}</div>
-     <b>${esc(p.name)}</b><div class="pr">${cr(p.price)}</div><div class="dim" style="font-size:11.5px;min-height:15px">${p.stock>0?p.stock+' in stock':'order now, confirmed later'}</div>
+     <b>${esc(p.name)}</b><div class="pr">${cr(p.price)}</div>${p.retail?(p.price<=p.retail+1e-9?`<div class="store"><em>= store price</em></div>`:`<div class="store">store ${(+p.retail).toFixed(2)} · <b style="color:var(--dn)">+${Math.round(100*(p.price/p.retail-1))}%</b> for now</div>`):'<div class="store"></div>'}<div class="dim" style="font-size:11.5px;min-height:15px">${p.stock>0?p.stock+' in stock':'order now, confirmed later'}</div>
      ${CART[p.id]?`<div class="qty"><button class="btn sq" data-id="${p.id}" data-d="-1">−</button><b class="mono">${CART[p.id]}</b><button class="btn sq" data-id="${p.id}" data-d="1">+</button></div>`:`<button class="btn pri sq add" data-id="${p.id}" data-d="1">+ Add</button>`}</div>`).join('')}</div>`
    :`<div class="dim" style="margin-top:8px">${me.shop.length?'Nothing from UNIDS matches.':'Nothing in the UNIDS shop right now. Ask for something under Special requests.'}</div>`);
   el.querySelectorAll('.sq').forEach(b=>b.onclick=()=>{const p=me.shop.find(x=>x.id===b.dataset.id);const max=p.stock>0&&!p.pre?p.stock:99;const n=Math.max(0,Math.min(max,(CART[p.id]||0)+(+b.dataset.d)));if(n)CART[p.id]=n;else delete CART[p.id];drawUni();drawShop(me,true);cartBar()});
@@ -1099,11 +1243,403 @@ function drawShopLists(){if(!S||!S.me)return;drawUni();drawFor();drawComm();cart
 function cartBar(){const b=$('cartBar'),me=S&&S.me;if(!me){b.hidden=true;return}const n=Object.values(CART).reduce((a,x)=>a+x,0),sub=Object.entries(CART).reduce((t,[id,q])=>{const p=me.shop.find(x=>x.id===id);return t+(p?p.price*q:0)},0);
   b.hidden=!n||TAB!=='shop';if(b.hidden)return;b.innerHTML=`<span>🛒 <b>${n}</b> item${n===1?'':'s'} · <b class="mono">${sub.toFixed(2)}</b> credits</span><span class="sp"></span><button class="btn pri" id="cbGo">Checkout ›</button>`;
   $('cbGo').onclick=()=>$('shopCard').scrollIntoView({behavior:'smooth',block:'start'});}
+/* ================= activity box (like TikTok's inbox) ================= */
+let NOTES=null,NOTEF='all';
+async function loadNotes(){try{NOTES=await X('notes','')}catch(e){return}drawNotes();
+  if(NOTES.notes.some(n=>n.new))setTimeout(async()=>{if(TAB!=='msg')return;try{await X('notes_read','');S.me.notes_new=0;badges()}catch(e){}},1500);}
+function drawNotes(){const el=$('noteCard');if(!NOTES)return;const K=NOTES.kinds||[],L=NOTES.notes.filter(n=>NOTEF==='all'||n.kind===NOTEF).slice(0,40),nw=L.filter(n=>n.new),old=L.filter(n=>!n.new);
+  const ic=k=>(K.find(x=>x[0]===k)||[0,'🔔'])[1];
+  const row=n=>`<div class="nt${n.new?' new':''}"><span class="nti">${ic(n.kind)}</span><div style="flex:1;min-width:0"><b>${esc(n.title)}</b><div class="dim">${esc(n.body)}</div></div><span class="dim" style="font-size:12px;white-space:nowrap">${ago(n.t)}</span></div>`;
+  el.innerHTML=`<div class="row"><span class="lbl">Activity</span><span class="sp"></span>${NOTES.notes.some(n=>n.new)?`<span class="bdg" style="position:static">${NOTES.notes.filter(n=>n.new).length} new</span>`:''}</div>
+   <div class="chips" style="margin-top:8px">${[['all','🔔','All']].concat(K.map(([k,e])=>[k,e,{like:'Likes',comment:'Comments',follow:'Followers',sale:'Shop',win:'Trades',live:'Lives',credit:'Credits'}[k]||k])).map(([k,e,n])=>`<button class="chip2${NOTEF===k?' on':''}" data-nf="${k}">${e} ${n}</button>`).join('')}</div>
+   ${L.length?(nw.length?'<div class="ntsec">New</div>'+nw.map(row).join(''):'')+(old.length?'<div class="ntsec">Earlier</div>'+old.map(row).join(''):''):'<div class="dim" style="padding:10px 0">Nothing here yet. Likes, comments, followers, sales and your trade results show up here.</div>'}`;
+  el.querySelectorAll('[data-nf]').forEach(b=>b.onclick=()=>{NOTEF=b.dataset.nf;drawNotes()});}
+function badges(){const me=S.me,bm=$('bdgMsg'),n=(me.unread||0)+(me.notes_new||0)+(me.jobs_open||0);bm.hidden=!n;bm.textContent=n;}
+/* ================= stickers ================= */
+let STK=null;
+async function stickerTray(w){try{STK=(await X('stickers','')).stickers||[]}catch(e){STK=[]}let edit=false;
+  const draw=()=>{sheet(`<div class="row"><span class="lbl">Stickers</span><span class="sp"></span>${STK.length?`<button class="btn" id="stE">${edit?'Done':'Edit'}</button>`:''}</div>
+    <div class="stkg"><div class="stkn" id="stNew"><span>＋</span>Make a sticker</div>${STK.map(f=>`<div class="stki" data-f="${f}"><img src="${MU(f)}" alt="">${edit?'<i>✕</i>':''}</div>`).join('')}</div>
+    <div class="dim" style="margin-top:8px">Turn any photo into a sticker. Tap a sticker to send it.</div>`);
+    $('stNew').onclick=()=>stickerMaker(w);if($('stE'))$('stE').onclick=()=>{edit=!edit;draw()};
+    $('sheet').querySelectorAll('.stki').forEach(e=>e.onclick=async()=>{const f=e.dataset.f;
+      if(edit){STK=(await X('sticker_del','&file='+f)).stickers;draw();return}
+      closeSheet();const r=await X('say','',{with:w,sticker:f});if(!r.ok&&r.msg)alertIn(r.msg);openChat(w)});};
+  draw();}
+function upBlob(blob){return new Promise((ok,no)=>{const x=new XMLHttpRequest();x.open('POST',API+'/app/api/upload?s='+enc(SES));x.setRequestHeader('Content-Type',blob.type);
+  x.onload=()=>{try{const j=JSON.parse(x.responseText);j.ok?ok(j.file):no(new Error(j.msg||'upload failed'))}catch(e){no(new Error('upload failed'))}};x.onerror=()=>no(new Error('could not reach the club'));x.send(blob)});}
+async function stickerMaker(w){const f=await pickFile('image/*');if(!f)return;const img=new Image();img.src=URL.createObjectURL(f);await new Promise(r=>img.onload=r);
+  const st={z:1,ox:0,oy:0,shape:'round',line:true,cap:''},N=512;
+  sheet(`<span class="lbl">Make a sticker</span><div class="stkc"><canvas id="skC" width="${N}" height="${N}"></canvas></div><div class="dim" style="text-align:center;font-size:12px">Drag to move · slider to zoom</div>
+    <input type="range" id="skZ" min="1" max="4" step="0.01" value="1" style="width:100%">
+    <div class="chips" style="flex-wrap:wrap;margin-top:6px">${[['round','▢ Rounded'],['circle','◯ Circle'],['square','■ Square']].map(([k,n])=>`<button class="chip2${k===st.shape?' on':''}" data-sh="${k}">${n}</button>`).join('')}<button class="chip2 on" id="skL">✓ White border</button></div>
+    <label>Text on it (optional)<input type="text" id="skT" maxlength="24" placeholder="e.g. LOL, Thanks!, 🔥"></label>
+    <button class="btn pri" id="skGo" style="width:100%;padding:14px;margin-top:10px">Save &amp; send</button><div class="dim" id="skM" style="margin-top:6px"></div>`);
+  const c=$('skC'),x=c.getContext('2d');
+  const path=(pad)=>{const a=pad,b=N-pad;x.beginPath();if(st.shape==='circle')x.arc(N/2,N/2,N/2-pad,0,Math.PI*2);else if(st.shape==='round')x.roundRect(a,a,b-a,b-a,80);else x.rect(a,a,b-a,b-a);};
+  const draw=()=>{x.clearRect(0,0,N,N);const pad=st.line?18:4,k=Math.max(N/img.width,N/img.height)*st.z,w2=img.width*k,h2=img.height*k;
+    x.save();path(pad);x.clip();x.drawImage(img,(N-w2)/2+st.ox,(N-h2)/2+st.oy,w2,h2);x.restore();
+    if(st.line){x.save();path(pad);x.lineWidth=22;x.strokeStyle='#fff';x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=10;x.stroke();x.restore();}
+    if(st.cap){x.save();x.font='900 78px "Arial Black",Impact,system-ui,sans-serif';x.textAlign='center';x.textBaseline='bottom';x.lineJoin='round';x.lineWidth=14;x.strokeStyle='#000';x.fillStyle='#fff';
+      x.strokeText(st.cap,N/2,N-46,N-60);x.fillText(st.cap,N/2,N-46,N-60);x.restore();}};
+  draw();let drag=null;
+  c.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,ox:st.ox,oy:st.oy};c.setPointerCapture(e.pointerId)};
+  c.onpointermove=e=>{if(!drag)return;const s=N/c.getBoundingClientRect().width;st.ox=drag.ox+(e.clientX-drag.x)*s;st.oy=drag.oy+(e.clientY-drag.y)*s;draw()};c.onpointerup=c.onpointercancel=()=>drag=null;
+  $('skZ').oninput=()=>{st.z=+$('skZ').value;draw()};$('skT').oninput=()=>{st.cap=$('skT').value.toUpperCase();draw()};
+  $('sheet').querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{st.shape=b.dataset.sh;$('sheet').querySelectorAll('[data-sh]').forEach(z=>z.classList.toggle('on',z===b));draw()});
+  $('skL').onclick=()=>{st.line=!st.line;$('skL').classList.toggle('on',st.line);$('skL').textContent=(st.line?'✓ ':'')+'White border';draw()};
+  $('skGo').onclick=async()=>{$('skM').textContent='Saving…';try{const blob=await new Promise(r=>c.toBlob(b=>b&&b.type==='image/webp'?r(b):c.toBlob(r,'image/png'),'image/webp',0.9));
+      const file=await upBlob(blob);await X('sticker_add','&file='+file);closeSheet();const r=await X('say','',{with:w,sticker:file});if(!r.ok&&r.msg)alertIn(r.msg);openChat(w)}
+    catch(e){$('skM').textContent=e.message}};}
+/* ================= Pip's example trade panel: shows every state of the Win tab, even when the market is closed ================= */
+let DEMO=null,DEMOraf=0;
+function demoSteps(){const mo=(ME&&ME.month)||{};if(mo.steps&&mo.steps.length)return mo.steps;
+  const r=(S&&S.me&&S.me.rank)||'basic',box={basic:10,premium:20,vip:50}[r]||10,lots={basic:[.01,.02],premium:[.01,.02,.05],vip:[.01,.02,.05,.1,.2]}[r]||[.01,.02];
+  return lots.map((l,i)=>({lot:l,win:+(box*.1*(i+1)).toFixed(2),lives:i?2:1}))}
+const DEMOTXT={
+ closed:['🌙','Quiet day','No irregularity today (or the market is closed). Nothing to trade: the BUY and SELL buttons stay locked.'],
+ headsup:['⚠️','Heads-up: irregularity found','An irregularity was found, but it is NOT confirmed yet, so don\'t trade. Get ready and watch.'],
+ confirmed:['✅','Irregularity confirmed: scenarios open','The irregularity is confirmed. The thin lines are our calculated paths: how similar past days moved until 16:00.'],
+ forced:['⏰','10:00: forced scenario','The irregularity was found but never confirmed by 10:00. We still show forced paths, but they are less sure. You decide: BUY, SELL, or skip (just don\'t trade: no life lost).'],
+ call:['🏛️','The Assembly\'s call: BUY','Most paths go up, so the Assembly says BUY. Now pick a lot and tap BUY or SELL.'],
+ running:['⏳','Your trade is running','In profit at 16:00 = win. You can\'t close early: 16:00 decides.'],
+ result:['🏁','16:00: the result','Win = bonus credits. Loss = one life, never credits.'],
+ learn:['🧠','The paths learn','Every day and every trade adds data. The more the club trades, the sharper the paths get.']};
+function demoShow(st){const el=$('demoBox');if(!st){el.hidden=true;cancelAnimationFrame(DEMOraf);DEMO=null;return}
+  const [ic,h,x]=DEMOTXT[st],L=demoSteps(),lockB=['closed','headsup','confirmed'].includes(st),pick=st==='call',forced=st==='forced';
+  el.hidden=false;DEMO={st,t0:performance.now()};
+  el.innerHTML=`<div class="row"><span class="dtag">EXAMPLE</span><span class="lbl" style="margin-left:6px">What it looks like</span><span class="sp"></span><span class="dim" style="font-size:12px">${esc(NM('NAS100'))} ★</span></div>
+   <div class="dban d-${st}"><span style="font-size:22px">${ic}</span><div><b>${h}</b><div style="font-size:13px;opacity:.85">${x}</div></div></div>
+   ${st==='learn'?`<div class="row" style="gap:8px;flex-wrap:nowrap"><div style="flex:1;min-width:0"><canvas id="dmA" class="dch"></canvas><div class="dim c">Early: few days of data</div></div><div style="flex:1;min-width:0"><canvas id="dmB" class="dch"></canvas><div class="dim c">Later: many days of data</div></div></div>`
+   :st==='result'?`<div class="row" style="gap:8px;flex-wrap:nowrap"><div class="dres win"><div style="font-size:30px">🏆</div><b>WIN</b><div>+${L[0].win} bonus credit${L[0].win==1?'':'s'}</div><div class="dim" style="font-size:12px">on a ${L[0].lot} lot</div></div><div class="dres loss"><div style="font-size:30px">💔</div><b>LOSS</b><div>−1 life</div><div class="dim" style="font-size:12px">credits stay safe ✓</div></div></div>`
+   :`<canvas id="dmC" class="dch big"></canvas>`}
+   ${['result','learn'].includes(st)?'':`<div class="row lots" style="margin-top:10px"><span class="dim">Lot</span><span class="seg">${L.map((s,i)=>`<button class="${pick&&i===0||st==='running'&&i===0?'on':''}" ${lockB?'disabled style="opacity:.4"':''}>${s.lot}<small>+${s.win} credit${s.win==1?'':'s'} per win · ${s.lives>=2?'all lives':'1 life'}</small></button>`).join('')}</span></div>
+   <div class="tbs" style="margin-top:10px">${st==='running'?`<div class="drun">🟢 Your <b>BUY</b> · lot ${L[0].lot} · <b class="up" id="dmPts">+0 pts</b> · result at 16:00</div>`:`<button class="tb buy${pick?' dpulse':''}" ${lockB?'disabled':''}>${lockB?'🔒 ':''}BUY</button><button class="tb sell" ${lockB?'disabled':''}>${lockB?'🔒 ':''}SELL</button>${forced?'<div class="drun" style="text-align:center">🤷 Or skip today: don\'t tap anything. No trade, no life lost.</div>':''}`}</div>
+   <div class="dim" style="font-size:12.5px;margin-top:6px">${lockB?'Buttons unlock once the scenarios are confirmed.':pick?`Each lot shows how many bonus credits a win gives. Bigger lot = more credits, but a loss on it costs all lives.`:''}</div>`}`;
+  cancelAnimationFrame(DEMOraf);const loop=()=>{if(!DEMO)return;demoDraw((performance.now()-DEMO.t0)/1000);DEMOraf=requestAnimationFrame(loop)};loop();}
+function demoSeries(seed,n,up){let s=seed,v=0,a=[];const r=()=>{s=(s*9301+49297)%233280;return s/233280-.5};for(let i=0;i<n;i++){v+=r()*6+(up||0);a.push(v)}return a}
+const DM_PAST=demoSeries(3,26,.1),DM_PATHS=Array.from({length:12},(_,k)=>demoSeries(20+k*7,20,(k<8?1:-1)*(0.6+((k*37)%10)/12)));
+function dmCanvas(id){const c=$(id);if(!c)return null;const w=c.clientWidth,h=c.clientHeight,dpr=devicePixelRatio||1;if(c.width!==Math.round(w*dpr)){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr)}const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,w,h);return [x,w,h]}
+function demoDraw(t){const st=DEMO.st;
+  if(st==='learn'){[['dmA',3.2],['dmB',.8]].forEach(([id,spread])=>{const r=dmCanvas(id);if(!r)return;const [x,w,h]=r;x.fillStyle='#1a140e';x.fillRect(0,0,w,h);const cy=h*.62,k=Math.min(1,t/1.5);
+      for(let i=0;i<12;i++){const p=DM_PATHS[i];x.beginPath();p.forEach((v,j)=>{const px=8+j*(w-16)/19,py=cy-(v*(i<8?1:.5))*spread*.9*k+(i<8?-j*1.1:j*.6)*(spread<1?1:.2)*k;j?x.lineTo(px,py):x.moveTo(px,py)});x.strokeStyle=i<8?'#2fb59b88':'#e5534b88';x.lineWidth=1.4;x.stroke()}
+      x.beginPath();x.moveTo(8,cy);x.lineTo(w-8,cy-28*k);x.strokeStyle='#e8862a';x.lineWidth=3;x.stroke()});return}
+  const r=dmCanvas('dmC');if(!r)return;const [x,w,h]=r;x.fillStyle='#1a140e';x.fillRect(0,0,w,h);
+  const all=DM_PAST,mn=Math.min(...all)-30,mx=Math.max(...all)+30,X0=8,XE=w*.55,Y=v=>h-14-(v-mn)/(mx-mn)*(h-28),bw=(XE-X0)/all.length;
+  // 16:00 line
+  x.setLineDash([4,5]);x.strokeStyle='#e8862a99';x.beginPath();x.moveTo(w-14,8);x.lineTo(w-14,h-8);x.stroke();x.setLineDash([]);x.fillStyle='#e8862a';x.font='600 10px "IBM Plex Mono",monospace';x.fillText('16:00',w-44,h-4);
+  const dim=st==='closed';all.forEach((v,i)=>{const o=i?all[i-1]:v,big=(st!=='closed')&&(i===16||(i===21&&!['headsup','forced'].includes(st)));const hi=Math.max(o,v)+3,lo=Math.min(o,v)-3,col=v>=o?'#2fb59b':'#e5534b';
+    x.strokeStyle=dim?'#5b4c3d':col;x.lineWidth=1;x.beginPath();x.moveTo(X0+i*bw+bw/2,Y(hi+(big?8:0)));x.lineTo(X0+i*bw+bw/2,Y(lo-(big?8:0)));x.stroke();
+    x.fillStyle=dim?'#5b4c3d':col;const y1=Y(Math.max(o,v)+(big?(v>=o?10:0):0)),y2=Y(Math.min(o,v)-(big?(v<o?10:0):0));x.fillRect(X0+i*bw+1,y1,bw-2,Math.max(2,y2-y1));
+    if(big){const pulse=1+Math.sin(t*5)*.15;x.strokeStyle=i===16?'#f4b35b':'#2fb59b';x.lineWidth=2;x.strokeRect(X0+i*bw-2,y1-4,bw+4,y2-y1+8);x.fillStyle=x.strokeStyle;x.font=`700 ${10*pulse}px Archivo,sans-serif`;x.textAlign=i===16?'right':'left';x.fillText(i===16?'found':'confirmed ✓',X0+i*bw+(i===16?bw:0),y1-7);x.textAlign='left'}});
+  if(st==='closed'){x.fillStyle='#b3a594';x.font='600 13px Archivo,sans-serif';x.fillText('no setup today',w*.6,h/2);return}
+  if(st==='headsup'){x.fillStyle='#f4b35b';x.font='600 12px Archivo,sans-serif';x.fillText('waiting for confirmation…',w*.58,h/2+Math.sin(t*3)*3);return}
+  const ex=XE,ey=Y(all[all.length-1]),k=Math.min(1,t/1.2);
+  if(st==='forced'){x.fillStyle='#f4b35b';x.font='700 11px Archivo,sans-serif';x.fillText('10:00 · forced',ex-20,14);x.setLineDash([5,4])}
+  DM_PATHS.forEach((p,i)=>{x.beginPath();x.moveTo(ex,ey);const n=Math.max(1,Math.floor(k*p.length));for(let j=0;j<n;j++){x.lineTo(ex+(j+1)*(w-14-ex)/p.length,ey-p[j]*2.2)}x.strokeStyle=p[p.length-1]>0?'#2fb59b77':'#e5534b77';x.lineWidth=1.3;x.stroke()});
+  x.setLineDash([]);if(st!=='confirmed'&&st!=='forced'){x.beginPath();x.moveTo(ex,ey);x.lineTo(w-14,ey-48*k);x.strokeStyle='#e8862a';x.lineWidth=3.2;x.stroke();x.fillStyle='#e8862a';x.font='700 11px Archivo,sans-serif';x.fillText('Assembly',w-80,ey-54*k)}
+  x.beginPath();x.arc(ex,ey,5,0,7);x.fillStyle='#fff';x.fill();
+  if(st==='running'){const j=Math.min(19,Math.floor((t*4)%22)),pv=DM_PATHS[2][j]*2.2,px=ex+(j+1)*(w-14-ex)/20;x.beginPath();x.arc(px,ey-pv,6,0,7);x.fillStyle='#fff';x.fill();const pts=Math.round(pv*1.6);const e=$('dmPts');if(e)e.textContent=(pts>=0?'+':'')+pts+' pts'}}
+/* ================= friends' bubbles + story viewer ================= */
+let BUB=[];
+function drawBubbles(list){if(list)BUB=list;const el=$('bubbles');if(!el)return;if(!BUB.length){el.innerHTML='';el.hidden=true;return}el.hidden=false;
+  el.innerHTML=BUB.map(b=>`<button class="bub${b.new?' new':''}" data-sid="${b.id}"><span class="ring">${av(b,'big')}</span><span class="bn">${esc(b.nick)}</span></button>`).join('');
+  el.querySelectorAll('[data-sid]').forEach(b=>b.onclick=()=>openStory(b.dataset.sid));}
+let STORY=null;
+async function openStory(id){let j;try{j=await X('story','&id='+id)}catch(e){return}if(!j.ok||!j.posts.length){openProfile(id);return}
+  const b=BUB.find(x=>x.id===id);if(b){b.new=false;drawBubbles()}
+  closeStory();const d=document.createElement('div');d.id='story';document.body.appendChild(d);STORY={j,i:0,t:null};storyShow();}
+function closeStory(){if(!STORY)return;clearTimeout(STORY.t);const d=$('story');if(d)d.remove();STORY=null;}
+function storyShow(){const S_=STORY;if(!S_)return;clearTimeout(S_.t);const p=S_.j.posts[S_.i],M=p.media,d=$('story');
+  d.innerHTML=`<div class="sbars">${S_.j.posts.map((_,k)=>`<i class="${k<S_.i?'done':k===S_.i?'on':''}"><b></b></i>`).join('')}</div>
+   <div class="shd">${av(S_.j.who)}<b>${esc(S_.j.who.nick)}</b><span class="dim">${ago(p.t)}</span><span class="sp"></span><button class="sx" aria-label="Close">✕</button></div>
+   <div class="sbody">${M?(M.kind==='photo'?`<img src="${MU(M.file)}" alt="">`:M.kind==='video'?`<video src="${MU(M.file)}" playsinline autoplay></video>`:mediaHTML(M)):''}${p.text?`<div class="stx${M?'':' big'}">${esc(p.text)}</div>`:''}${p.product?prodChip(p.product):''}</div>
+   <div class="snav"><span data-d="-1"></span><span data-d="1"></span></div><div class="sft"><button class="btn" id="stP">View post & reply</button></div>`;
+  const bar=d.querySelector('.sbars i.on b'),v=d.querySelector('video');let dur=M&&M.kind==='video'?0:(M&&M.kind==='link'?12000:5500);
+  const go=n=>{S_.i+=n;if(S_.i<0)S_.i=0;if(S_.i>=S_.j.posts.length){closeStory();return}storyShow()};
+  if(v){v.onloadedmetadata=()=>{bar.style.transition=`width ${v.duration}s linear`;bar.style.width='100%'};v.onended=()=>{X('seen',`&id=${p.id}&ms=${Math.round(v.duration*1000)}&frac=1`).catch(()=>{});go(1)}}
+  else{requestAnimationFrame(()=>{bar.style.transition=`width ${dur/1000}s linear`;bar.style.width='100%'});S_.t=setTimeout(()=>go(1),dur)}
+  d.querySelector('.sx').onclick=closeStory;d.querySelectorAll('.snav span').forEach(s=>s.onclick=()=>go(+s.dataset.d));
+  d.querySelector('.prodchip')&&bindPosts(d);$('stP').onclick=()=>{const pid=p.id,who_=S_.j.who.id;closeStory();openProfile(who_,pid)};}
+/* ================= feed learning: how long a post is watched, to the end, again ================= */
+const WATCH={};let WATCH_IO=null;
+function watchPosts(root){if(!('IntersectionObserver' in window))return;if(!WATCH_IO)WATCH_IO=new IntersectionObserver(es=>es.forEach(e=>{const id=e.target.dataset.id,w=WATCH[id]||(WATCH[id]={ms:0,on:0,loops:0,frac:0,sent:0});
+    if(e.isIntersecting&&e.intersectionRatio>.55){if(!w.on)w.on=Date.now()}else if(w.on){w.ms+=Date.now()-w.on;w.on=0;watchSend(id)}}),{threshold:[0,.55,1]});
+  root.querySelectorAll('.post[data-id]').forEach(p=>{WATCH_IO.observe(p);const v=p.querySelector('video');if(v&&!v._w){v._w=1;const id=p.dataset.id;let last=0;
+    v.addEventListener('timeupdate',()=>{const w=WATCH[id]||(WATCH[id]={ms:0,on:0,loops:0,frac:0,sent:0});if(v.duration){const f=v.currentTime/v.duration;if(f>w.frac)w.frac=f;if(last>v.duration*.8&&v.currentTime<v.duration*.2)w.loops++;last=v.currentTime}})}})}
+function watchSend(id){const w=WATCH[id];if(!w||(w.ms<400&&!w.loops))return;const ms=w.ms,frac=w.frac,loops=w.loops;w.ms=0;w.loops=0;X('seen',`&id=${id}&ms=${ms}&frac=${frac.toFixed(2)}&loops=${loops}`).catch(()=>{})}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)Object.keys(WATCH).forEach(id=>{const w=WATCH[id];if(w.on){w.ms+=Date.now()-w.on;w.on=Date.now()}watchSend(id)})});
+/* ================= Instagram-style profile ================= */
+function profTile(p){const M=p.media;const bg=M&&M.kind==='photo'?`background-image:url('${MU(M.file)}')`:'';
+  return `<button class="pt" data-pp="${p.id}" style="${bg}">${M&&M.kind==='video'?`<video src="${MU(M.file)}#t=0.5" muted playsinline preload="metadata"></video><span class="ptk">▶</span>`:M&&M.kind==='link'?`<span class="ptl">▶</span><span class="ptk">${esc((M.site||'video'))}</span>`:!M?`<span class="ptt">${esc((p.text||'').slice(0,60))}</span>`:''}</button>`}
+async function openProfile(id,focus){if(id==='owner'){showTab('msg');openChat('owner');return}const j=await X('profile','&id='+id);if(!j.ok)return;
+  const photos=j.posts.filter(p=>p.media&&p.media.kind==='photo'),videos=j.posts.filter(p=>p.media&&(p.media.kind==='video'||p.media.kind==='link')),texts=j.posts.filter(p=>!p.media);
+  const RK={basic:['🟠','Basic'],premium:['💎','Premium'],vip:['⭐','VIP']};
+  sheet(`<div class="igh">${av(j.who,'xl')}<div class="igc"><div><b>${j.nposts}</b><span>posts</span></div><a id="prFr"><b>${j.followers}</b><span>followers</span></a><a id="prFg"><b>${j.following}</b><span>following</span></a></div></div>
+    <div style="margin-top:8px"><b style="font-size:17px">${esc(j.who.nick)}</b>${j.driver?` <span class="lvb" title="Club driver">🛵 Driver lv ${j.driver.lv.level}</span>`:''}${j.mine&&j.rank&&RK[j.rank]?` <span class="lvb rk">${RK[j.rank][0]} ${RK[j.rank][1]} <span class="dim">(only you see this)</span></span>`:''}</div>
+    ${j.bio?`<div style="white-space:pre-wrap;margin-top:4px">${esc(j.bio)}</div>`:''}
+    ${j.mine?'':`<div class="row" style="margin-top:12px">${folBtn({id,i_follow:j.i_follow}).replace('btn fol','btn fol pri')}<button class="btn" id="prMsg">Message</button><button class="btn" id="prBlk">${j.blocked?'Unblock':'Block'}</button></div>`}
+    <div class="igt"><button data-g="ph" class="on">▦ Photos ${photos.length}</button><button data-g="vi">▶ Videos ${videos.length}</button>${j.listings.length?`<button data-g="pr">🛍 Products ${j.listings.length}</button>`:''}${texts.length?`<button data-g="tx">✎ ${texts.length}</button>`:''}</div>
+    <div id="igG"></div><div id="prOne"></div>`);
+  const show=k=>{$('sheet').querySelectorAll('.igt button').forEach(b=>b.classList.toggle('on',b.dataset.g===k));const G=$('igG');$('prOne').innerHTML='';
+    if(k==='pr'){G.innerHTML='<div class="grid">'+j.listings.map(gridItem).join('')+'</div>';bindGrid(G,j.listings);return}
+    const L=k==='ph'?photos:k==='vi'?videos:texts;G.innerHTML=L.length?`<div class="igg">${L.map(profTile).join('')}</div>`:`<div class="dim" style="padding:20px;text-align:center">${k==='ph'?'No photos yet.':k==='vi'?'No videos yet.':'Nothing here.'}</div>`;
+    G.querySelectorAll('[data-pp]').forEach(b=>b.onclick=()=>{const p=j.posts.find(x=>x.id===b.dataset.pp);$('prOne').innerHTML=postHTML(p);bindPosts($('prOne'));watchVideos($('prOne'));watchPosts($('prOne'));$('prOne').scrollIntoView({behavior:'smooth'})});};
+  $('sheet').querySelectorAll('.igt button').forEach(b=>b.onclick=()=>show(b.dataset.g));show(!photos.length&&videos.length?'vi':'ph');
+  if(focus){const p=j.posts.find(x=>x.id===focus);if(p){$('prOne').innerHTML=postHTML(p);bindPosts($('prOne'));watchVideos($('prOne'))}}
+  bindFol($('sheet'));$('prFr').onclick=()=>openFollows(id,'followers');$('prFg').onclick=()=>openFollows(id,'following');
+  if($('prMsg'))$('prMsg').onclick=()=>{closeSheet();showTab('msg');openChat(id)};
+  if($('prBlk'))$('prBlk').onclick=async()=>{await X('block','&id='+id+'&on='+(j.blocked?0:1));closeSheet();loadFeed();};}
+/* ================= Pick me! ================= */
+let PK={side:lsGet('pk_side')||'buy',info:null,map:null,lay:null,cat:'deliver',desc:'',pins:[],pinning:false,me:null,live:null,watch:null,poll:null,form:{docs:[]},remind:0,shownJobs:{}};
+const PKC=()=>(PK.info&&PK.info.cats)||[];
+async function loadPick(){try{const [i,j]=await Promise.all([PK.info?Promise.resolve(PK.info):X('drv_me',''),X('jobs','')]);PK.info=i;JOBS=j.jobs||[];DRV=j.driver;PK.skew=(j.now||srNow())-srNow();drawPick()}catch(e){}
+  clearTimeout(PK.poll);if(TAB==='pick')PK.poll=setTimeout(()=>loadPick(),JOBS.some(x=>x.status==='open'||x.status==='picked')||PK.side==='drive'?4000:15000);}
+function pkNow(){return srNow()+(PK.skew||0)}
+const pkT=(id,c,d)=>{const k=id+c;return PK.typed&&PK.typed[k]!=null?esc(PK.typed[k]):d};
+setInterval(()=>{if(TAB!=='pick')return;document.querySelectorAll('[data-until]').forEach(e=>{const l=Math.max(0,Math.round(+e.dataset.until-pkNow()));if(e.tagName==='I')e.style.width=(l/30*100)+'%';else e.textContent=l+' s';
+  if(l<=0&&e.dataset.btn){const b=document.querySelector(e.dataset.btn);if(b)b.disabled=true}})},1000);
+function drawPick(){const el=$('pkBody');if(!el||!PK.info)return;const ae=document.activeElement;if(ae&&el.contains(ae)&&/INPUT|TEXTAREA/.test(ae.tagName)&&!PK.redraw)return;$('pkSide').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.s===PK.side));
+  if(PK.side==='buy')drawBuy(el);else drawDriveSide(el);}
+/* ---- the buyer side ---- */
+function drawBuy(el){const mine=JOBS.filter(j=>j.role==='client'&&!['done','refunded','cancelled','expired'].includes(j.status)),past=JOBS.filter(j=>j.role==='client'&&['done','refunded','cancelled','expired'].includes(j.status)).slice(0,5);
+  const C=PKC().find(c=>c.key===PK.cat)||PKC()[0];
+  if(!el.querySelector('#pkMap')){el.innerHTML=`<div class="card"><div class="row"><span class="lbl">Drivers around</span><span class="sp"></span><span class="dim" id="pkDn"></span></div><div id="pkMap" class="pkmap"></div><div id="pkPinBar"></div></div><div id="pkReq"></div><div id="pkMine"></div>`;pkMapInit()}
+  $('pkDn').textContent='';
+  const pinsTxt=C.pins.map((n,i)=>`<div class="pinrow ${PK.pins[i]?'ok':''}"><span class="pn">${i+1}</span><span style="flex:1;min-width:0">${esc(n)}</span>${PK.pins[i]?'<b style="color:var(--up)">✓</b>':''}</div>`).join('');
+  if(!mine.some(j=>j.status==='open')){$('pkReq').innerHTML=`<div class="card"><span class="lbl">Ask for something</span>
+     <div class="chips" style="margin-top:8px">${PKC().map(c=>`<button class="chip2${c.key===PK.cat?' on':''}" data-cat="${c.key}">${c.emoji} ${esc(c.name)}</button>`).join('')}</div>
+     <textarea id="pkDesc" rows="2" maxlength="400" placeholder="${{deliver:'e.g. Deliver my package to a friend',taxi:'e.g. Drive me to the nearest bank',buy:'e.g. Buy me a 1 L bottle of soda at the nearest supermarket',pickup:'e.g. Pick up my order at the post office',other:'Anything you need'}[PK.cat]||''}" style="width:100%;margin-top:8px">${esc(PK.desc)}</textarea>
+     <div style="margin-top:8px">${pinsTxt}</div>
+     <div class="row" style="margin-top:8px"><button class="btn${PK.pins.length<C.pins.length?' pri':''}" id="pkPin">📍 ${PK.pins.length?'Pin again':'Pin locations'}</button><span class="sp"></span><button class="btn pri" id="pkGo" ${PK.pins.length<C.pins.length?'disabled':''}>Send request</button></div>
+     <div class="dim" id="pkMsg" style="margin-top:6px;font-size:13px">Drivers within ${PK.info.near_km} km get ${PK.info.offer_s} seconds to offer. You see the ${PK.info.show_max} cheapest offers and pick one; your credits are held until it's done.</div></div>`;
+    $('pkReq').querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{PK.desc=$('pkDesc').value;PK.cat=b.dataset.cat;PK.pins=[];PK.pinning=false;pkMapDraw();drawPick()});
+    $('pkDesc').oninput=()=>PK.desc=$('pkDesc').value;
+    $('pkPin').onclick=()=>{PK.desc=$('pkDesc').value;PK.pins=[];PK.pinning=true;pkLiveStart();pkMapDraw();drawPick();$('pkMap').scrollIntoView({behavior:'smooth',block:'center'})};
+    $('pkGo').onclick=async()=>{PK.desc=$('pkDesc').value;const r=await X('job_new','&cat='+PK.cat,{desc:PK.desc,pins:PK.pins.map((p,i)=>({lat:p.lat,lon:p.lon,label:C.pins[i]}))});
+      $('pkMsg').textContent=r.msg||'';if(r.ok){PK.pins=[];PK.desc='';PK.pinning=false;toast(r.msg);loadPick()}};}
+  else $('pkReq').innerHTML='';
+  // pin instructions bar
+  const bar=$('pkPinBar');if(PK.pinning&&PK.pins.length<C.pins.length){bar.innerHTML=`<div class="pinask"><span class="blink"></span><b>Tap the map:</b> ${esc(C.pins[PK.pins.length])}<span class="sp"></span>${PK.live?`<button class="btn" id="pkHere">📍 My location</button>`:''}<button class="btn" id="pkStop">Cancel</button></div>`;
+    if($('pkHere'))$('pkHere').onclick=()=>{PK.pins.push({lat:PK.live.lat,lon:PK.live.lon});pkAfterPin()};$('pkStop').onclick=()=>{PK.pinning=false;PK.pins=[];pkMapDraw();drawPick()}}
+  else bar.innerHTML='';
+  // my requests
+  $('pkMine').innerHTML=mine.concat(past).map(j=>pkJobCard(j)).join('');pkBindJobs($('pkMine'));
+  mine.filter(j=>j.status==='picked'&&j.loc).forEach(j=>trackMap(j));pkMapDraw();}
+function pkAfterPin(){const C=PKC().find(c=>c.key===PK.cat);if(PK.pins.length>=C.pins.length){PK.pinning=false;toast('All pinned! Check and send.')}pkMapDraw();drawPick()}
+async function pkMapInit(){try{await leaflet()}catch(e){return}const box=$('pkMap');if(!box)return;const h=(S.me.addr)||{lat:5.83,lon:-55.17};
+  PK.map=L.map(box,{zoomControl:true,attributionControl:true}).setView([h.lat,h.lon],12);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(PK.map);PK.lay=L.layerGroup().addTo(PK.map);
+  PK.map.on('click',e=>{if(PK.side==='buy'&&PK.pinning){PK.pins.push({lat:e.latlng.lat,lon:e.latlng.lng});pkAfterPin()}else if(PK.side==='drive'&&PK.areaPick){PK.form.home={lat:e.latlng.lat,lon:e.latlng.lng};pkMapDraw()}});
+  try{const d=await X('drv_map','');PK.drivers=d.drivers||[]}catch(e){PK.drivers=[]}pkMapDraw();}
+function pkMapDraw(){if(!PK.map||!PK.lay)return;PK.lay.clearLayers();const C=PKC().find(c=>c.key===PK.cat);
+  (PK.drivers||[]).forEach(d=>{L.circle([d.lat,d.lon],{radius:d.r*1000,color:d.me?'#2fb59b':'#e8862a',weight:1.5,fillOpacity:d.online?.12:.06,dashArray:d.online?null:'4 6'}).addTo(PK.lay)});
+  if($('pkDn'))$('pkDn').textContent=`${(PK.drivers||[]).length} driver${(PK.drivers||[]).length===1?'':'s'} · ${(PK.drivers||[]).filter(d=>d.online).length} online`;
+  if(PK.side==='drive'&&PK.form.home){L.circle([PK.form.home.lat,PK.form.home.lon],{radius:(+PK.form.radius||5)*1000,color:'#2fb59b',weight:2,fillOpacity:.15}).addTo(PK.lay);L.marker([PK.form.home.lat,PK.form.home.lon],{icon:L.divIcon({className:'pin',html:'<i></i>',iconSize:[28,38],iconAnchor:[14,36]})}).addTo(PK.lay)}
+  if(PK.side==='buy'){if(PK.live)L.marker([PK.live.lat,PK.live.lon],{icon:L.divIcon({className:'me',html:'<i class="medot'+(PK.pinning?' wait':'')+'"></i>',iconSize:[22,22],iconAnchor:[11,11]})}).addTo(PK.lay);
+    PK.pins.forEach((p,i)=>L.marker([p.lat,p.lon],{icon:L.divIcon({className:'pnum',html:`<b>${i+1}</b>`,iconSize:[30,30],iconAnchor:[15,30]})}).bindTooltip(C?C.pins[i]:'').addTo(PK.lay));
+    if(PK.pins.length>1)L.polyline(PK.pins.map(p=>[p.lat,p.lon]),{color:'#e8862a',weight:3,dashArray:'6 6'}).addTo(PK.lay)}}
+function pkLiveStart(){if(PK.watch!=null||!navigator.geolocation)return;PK.watch=navigator.geolocation.watchPosition(p=>{const f=!PK.live;PK.live={lat:p.coords.latitude,lon:p.coords.longitude};if(f&&PK.map)PK.map.setView([PK.live.lat,PK.live.lon],14);pkMapDraw();
+    if(PK.side==='drive'&&PK.online&&Date.now()-(PK.lastLive||0)>15000){PK.lastLive=Date.now();X('drv_live',`&lat=${PK.live.lat}&lon=${PK.live.lon}`).catch(()=>{})}if(PK.side==='buy'&&PK.pinning)drawPick()},()=>{},{enableHighAccuracy:true,maximumAge:10000,timeout:20000})}
+function pkLiveStop(){if(PK.watch!=null)navigator.geolocation.clearWatch(PK.watch);PK.watch=null}
+const JST2={open:'waiting for offers',accepted:'driver booked',picked:'on the way',delivered:'done: please confirm',disputed:'problem reported: UNIDS decides',done:'done',refunded:'refunded',cancelled:'cancelled',expired:'no offers came'};
+function pkJobCard(j){const left=Math.max(0,Math.round(j.until-pkNow())),st=`<span class="st" style="color:${j.status==='done'?'var(--up)':['refunded','cancelled','expired','disputed'].includes(j.status)?'var(--dn)':'var(--tva2)'}">${JST2[j.status]||j.status}</span>`;let b='';
+  if(j.role==='client'){
+    if(j.status==='open'){b=left>0?`<div class="cdown"><i data-until="${j.until}" style="width:${left/30*100}%"></i></div><div class="dim">Drivers nearby have <b style="color:var(--fg)" data-until="${j.until}">${left} s</b> left to offer…</div>`:'<div class="dim">Pick the offer you like. Only the cheapest are shown.</div>';
+      b+=(j.offers||[]).map((o,k)=>`<div class="ofr">${o.avatar?`<span class="oim" style="background-image:url('${MU(o.avatar)}')"></span>`:'<span class="oim">🛵</span>'}<div style="flex:1;min-width:0"><b>${esc(o.by.nick)}</b> <span class="lvb">lv ${o.lv}</span><div class="dim" style="font-size:12px">${esc(o.vehicle||'')} · ${o.jobs} jobs${o.eta?' · '+esc(o.eta):''}</div>${o.note?`<div style="font-size:12.5px">“${esc(o.note)}”</div>`:''}<div class="dim" style="font-size:12px">fuel ${o.fuel.toFixed(2)} + driver ${o.price.toFixed(2)}</div></div><div style="text-align:right"><b class="mono">${cr(o.total)}</b>${k===0?'<div style="font-size:11px;color:var(--up)">cheapest</div>':''}</div><button class="btn pri jPick" data-id="${j.id}" data-o="${o.id}">Pick</button></div>`).join('')||(left>0?'':'<div class="dim">No offers yet.</div>');
+      b+=`<button class="btn jCx" data-id="${j.id}" style="margin-top:6px">Cancel</button>`}
+    if(j.status==='accepted')b=`<div class="dim">${esc(j.driver.nick)} is coming. Your ${cr(j.total)} are held.</div>`;
+    if(j.receipt&&['picked','delivered','done'].includes(j.status))b+=`<a class="htag" href="${MU(j.receipt)}" target="_blank" rel="noopener">🧾 Receipt: SRD ${j.receipt_srd} for the products</a>`;
+    if(j.status==='picked')b=j.loc?`<div class="trk" id="trk_${j.id}"></div><div class="trkinfo"><span class="trkdot"></span><b>${esc(j.driver.nick)} is on the way</b><span class="sp"></span><span class="mono">${j.loc.km_left} km · ~${j.loc.min_left} min</span></div>`:`<div class="dim">On the way. The live map appears when the driver's phone sends its spot.</div>`;
+    if(['picked','delivered'].includes(j.status))b+=`${j.drop_photo?`<div class="pphoto" style="background-image:url('${MU(j.drop_photo)}')"></div>`:''}<div class="dim" style="margin-top:8px">How was it? Tap the stars, then ✓.</div><div class="stars" data-id="${j.id}">${[1,2,3,4,5].map(n=>`<button data-n="${n}">★</button>`).join('')}</div><div class="row" style="margin-top:6px"><button class="btn pri jOk" data-id="${j.id}">✓ Done</button><button class="btn jBad" data-id="${j.id}">Problem</button></div>`;
+    if(j.status==='done'&&j.stars)b=`<div class="dim">You gave ${'★'.repeat(j.stars)}</div>`;}
+  else if(j.role==='near'){b=`<div class="cdown"><i data-until="${j.until}" style="width:${left/30*100}%"></i></div><div class="row"><span class="dim">${j.km} km · about ${j.min} min</span><span class="sp"></span><b class="mono" style="color:var(--tva2)" data-until="${j.until}" data-btn='.jOf[data-id="${j.id}"]'>${left} s</b></div>
+      ${j.desc?`<div style="margin:6px 0">“${esc(j.desc)}”</div>`:''}<div class="dim" style="font-size:12.5px">${j.pins.map((p,i)=>`${i+1}. ${esc(p.name)}`).join(' → ')}</div>
+      <div class="row" style="margin-top:6px"><span class="dim">Fuel <b class="mono" style="color:var(--fg)">${((j.fuel_me||0)*(1-(PK.info&&PK.info.commission||10)/100)).toFixed(2)}</b> +</span><input type="number" inputmode="decimal" step="0.5" min="0" class="jPr" data-id="${j.id}" placeholder="your fee + products" value="${pkT(j.id,'jPr',j.my_offer?j.my_offer.price:'')}" style="width:96px"><input type="text" class="jEta" data-id="${j.id}" placeholder="when? e.g. 10 min" value="${pkT(j.id,'jEta',j.my_offer?esc(j.my_offer.eta):'')}" style="flex:1;min-width:0"></div>
+      <div class="dim jNet" data-id="${j.id}" data-fuel="${j.fuel_me||0}" style="font-size:12.5px;margin-top:4px"></div>
+      <input type="text" class="jNote" data-id="${j.id}" placeholder="a short note for the client (optional)" value="${pkT(j.id,'jNote','')}" style="width:100%;margin-top:6px"><button class="btn pri jOf" data-id="${j.id}" style="width:100%;margin-top:6px" ${left<=0?'disabled':''}>${j.my_offer?'Update offer':'Send offer'}</button>${j.my_offer&&!j.my_offer.shown?'<div class="dim" style="font-size:12px;color:var(--dn)">Not among the 10 cheapest: the client won\'t see it.</div>':''}`;}
+  else if(j.role==='driver'){const mp=p=>p.lat!=null?`<a class="htag" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">🗺 ${esc(p.name)}</a>`:'';const taxi=j.cat==='taxi';
+    b=`${j.desc?`<div style="margin:4px 0">“${esc(j.desc)}”</div>`:''}<div class="dim">${j.pins.map(mp).join(' → ')} · ${j.km} km</div><div class="ol"><span>You get</span><span class="sp"></span><b class="mono">${cr(j.net)}</b></div>${j.fee!=null?`<div class="dim" style="font-size:12px">client pays ${cr(j.total)} · UNIDS ${(+j.fee).toFixed(2)}${j.goods?` · products ${(+j.goods).toFixed(2)} paid back without commission (receipt SRD ${j.receipt_srd})`:''}</div>`:''}`+
+      (j.status==='accepted'?(taxi?`<button class="btn pri jGo" data-id="${j.id}" data-k="job_picked">🚕 Passenger is in</button>`:`<div class="rcpt"><b>🧾 Bought something for this job?</b><div class="dim" style="font-size:12.5px">Add the receipt photo. The bot reads the SRD total and turns it into credits at UNIDS's rate; that part comes back to you without the commission. Check the amount before you go on.</div>
+        <div class="row" style="margin-top:6px"><button class="btn jRc" data-id="${j.id}">${PK.rcpt&&PK.rcpt[j.id]?'🧾 ✓ receipt added':'🧾 Receipt photo'}</button><span class="dim">SRD</span><input type="number" inputmode="decimal" step="0.01" min="0" class="jSp" data-id="${j.id}" placeholder="total" value="${pkT(j.id,'jSp','')}" style="width:110px"><span class="dim jCr" data-id="${j.id}"></span></div></div>`+`<button class="btn pri jPh" data-id="${j.id}" data-k="job_picked" style="margin-top:6px">📷 Photo: I have it</button>`)+`<div class="dim" style="font-size:12px;margin-top:4px">Then your live location is shared with the client until you finish.</div>`
+      :j.status==='picked'?`<div class="trkinfo"><span class="trkdot"></span><span>${TRK.id===j.id&&TRK.ok?'Sharing your live location':'<b>Location off</b>'}</span>${TRK.id===j.id&&TRK.ok?'':`<button class="btn jTrk" data-id="${j.id}">📍 Share location</button>`}</div>${taxi?`<button class="btn pri jGo" data-id="${j.id}" data-k="job_dropped" style="margin-top:6px">🏁 We arrived</button>`:`<button class="btn pri jPh" data-id="${j.id}" data-k="job_dropped" style="margin-top:6px">📷 Photo: delivered</button>`}`
+      :j.status==='delivered'?`<div class="dim">Paid when the client confirms, or automatically after ${PK.info.hold} h.</div>`:j.stars?`<div class="dim">The client gave you ${'★'.repeat(j.stars)}</div>`:'');}
+  return `<div class="card pkj"><div class="row"><span style="font-size:22px">${j.emoji}</span><div style="flex:1;min-width:0"><b>${esc(j.cat_name)}</b><div class="dim" style="font-size:12.5px">${esc(j.what)}</div></div>${st}</div>${j.total!=null&&j.role==='client'?`<div class="ol"><span>Price</span><span class="sp"></span><b class="mono">${cr(j.total)}</b></div>`:''}${b}</div>`}
+function pkNet(el,id){const n=el.querySelector(`.jNet[data-id="${id}"]`);if(!n)return;const pr=+((el.querySelector(`.jPr[data-id="${id}"]`)||{}).value||0),fu=+n.dataset.fuel,I=PK.info||{};
+  const c=(I.commission||10)/100,fee=(fu+pr)*c;n.innerHTML=pr?`Client pays <b style="color:var(--fg)">${(fu+pr).toFixed(2)}</b> · you get <b style="color:var(--up)">${(fu+pr-fee).toFixed(2)}</b> (UNIDS ${I.commission||10}%). Products you buy for the job: add the receipt later and that part comes back to you without the ${I.commission||10}%.`:''}
+function pkBindJobs(el){let star={};PK.typed=PK.typed||{};el.querySelectorAll('.jPr,.jEta,.jNote').forEach(i=>{i.oninput=()=>{PK.typed[i.dataset.id+i.className.split(' ')[0]]=i.value;pkNet(el,i.dataset.id)};pkNet(el,i.dataset.id)});
+  el.querySelectorAll('.stars').forEach(s=>s.querySelectorAll('button').forEach(b=>b.onclick=()=>{star[s.dataset.id]=+b.dataset.n;s.querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.n<=+b.dataset.n))}));
+  el.querySelectorAll('.jPick').forEach(b=>b.onclick=async()=>{const r=await X('job_pick','&id='+b.dataset.id+'&offer='+b.dataset.o);toast(r.msg);loadPick();load()});
+  el.querySelectorAll('.jOk').forEach(b=>b.onclick=async()=>{const r=await X('job_ok','&id='+b.dataset.id+'&stars='+(star[b.dataset.id]||5));toast(r.msg);loadPick()});
+  el.querySelectorAll('.jBad').forEach(b=>b.onclick=()=>{sheet(`<span class="lbl">What went wrong?</span><textarea id="jWhy" rows="3" style="width:100%;margin-top:8px"></textarea><button class="btn pri" id="jWhyGo" style="margin-top:8px">Report</button>`);$('jWhyGo').onclick=async()=>{const r=await X('job_problem','&id='+b.dataset.id+'&why='+enc($('jWhy').value));closeSheet();toast(r.msg);loadPick()}});
+  el.querySelectorAll('.jCx').forEach(b=>b.onclick=async()=>{await X('job_cancel','&id='+b.dataset.id);loadPick()});
+  el.querySelectorAll('.jOf').forEach(b=>b.onclick=async()=>{const id=b.dataset.id,q=c=>(el.querySelector(`.${c}[data-id="${id}"]`)||{}).value||'';if(q('jPr')===''){pkRemind(true);return}
+    const r=await X('job_offer','&id='+id+'&price='+enc(q('jPr'))+'&eta='+enc(q('jEta'))+'&note='+enc(q('jNote')));toast(r.msg);loadPick()});
+  PK.rcf=PK.rcf||{};const crShow=id=>{const i=el.querySelector(`.jSp[data-id="${id}"]`),o=el.querySelector(`.jCr[data-id="${id}"]`);if(!i||!o)return;const v=+i.value||0,f=PK.rcf[id];o.textContent=v&&f?`= ${(v*f).toFixed(2)} credits back`:''};
+  el.querySelectorAll('.jRc').forEach(b=>b.onclick=async()=>{const id=b.dataset.id,f=await pickFile('image/*');if(!f)return;b.textContent='Reading…';try{PK.rcpt=PK.rcpt||{};PK.rcpt[id]=await upload(f);const r=await X('job_receipt','&id='+id+'&receipt='+enc(PK.rcpt[id]));b.textContent='🧾 ✓ receipt added';
+    if(!r.ok){toast(r.msg);return}PK.rcf[id]=r.per_srd;const i=el.querySelector(`.jSp[data-id="${id}"]`);if(r.srd&&i){i.value=r.srd;PK.typed[id+'jSp']=r.srd}crShow(id);toast(r.msg||(r.srd?`Read SRD ${r.srd}. Check it matches the receipt.`:''))}catch(e){toast(e.message);b.textContent='🧾 Receipt photo'}});
+  el.querySelectorAll('.jSp').forEach(i=>{i.oninput=async()=>{const id=i.dataset.id;PK.typed[id+'jSp']=i.value;if(!PK.rcf[id]&&+i.value){const r=await X('job_receipt','&id='+id+'&srd='+enc(i.value));if(r.ok)PK.rcf[id]=r.per_srd}crShow(id)};crShow(i.dataset.id)});
+  el.querySelectorAll('.jPh').forEach(b=>b.onclick=async()=>{const f=await pickFile('image/*');if(!f)return;b.disabled=true;b.textContent='Uploading…';const ex=b.dataset.k==='job_picked'?`&receipt=${enc((PK.rcpt||{})[b.dataset.id]||'')}&srd=${enc((el.querySelector('.jSp[data-id="'+b.dataset.id+'"]')||{}).value||'')}`:'';try{const file=await upload(f);const r=await X(b.dataset.k,'&id='+b.dataset.id+'&photo='+enc(file)+ex);toast(r.msg);
+    if(r.ok&&b.dataset.k==='job_picked')trackStart(b.dataset.id);if(b.dataset.k==='job_dropped')trackStop();}catch(e){toast(e.message)}loadPick()});
+  el.querySelectorAll('.jGo').forEach(b=>b.onclick=async()=>{const r=await X(b.dataset.k,'&id='+b.dataset.id);toast(r.msg);if(r.ok&&b.dataset.k==='job_picked')trackStart(b.dataset.id);if(b.dataset.k==='job_dropped')trackStop();loadPick()});
+  el.querySelectorAll('.jTrk').forEach(b=>b.onclick=()=>trackStart(b.dataset.id));
+  const mine=JOBS.find(j=>j.role==='driver'&&j.status==='picked');if(mine&&TRK.id!==mine.id)trackStart(mine.id);}
+/* Pip reminds drivers: the price is for the WHOLE service */
+function pkRemind(force){if(!force&&Date.now()-PK.remind<120000)return;PK.remind=Date.now();const d=document.createElement('div');d.className='pkpip';
+  d.innerHTML=`<div class="pkpipin"><span class="pkpipc"></span><div><b>Pip says:</b> your price must cover the <b>whole</b> service. Buying something? Put its cost in too (a 1 L soda + your trip = one price). Keep the receipt: once you add its photo, what the products cost comes back to you without commission. The fuel is already added for you.</div><button class="btn" aria-label="OK">OK</button></div>`;
+  document.body.appendChild(d);const c=d.querySelector('.pkpipc');c.innerHTML=`<svg viewBox="0 0 16 19" width="44" height="52" shape-rendering="crispEdges">${PIP_RECTS()}</svg>`;d.querySelector('button').onclick=()=>d.remove();setTimeout(()=>d.remove(),9000);}
+function PIP_RECTS(){try{return pipSVG(0).replace(/^<svg[^>]*>|<\/svg>$/g,'')}catch(e){return ''}}
+/* ---- the driver side ---- */
+function drawDriveSide(el){const D=DRV,info=PK.info,me=S.me;
+  if(D&&D.status==='ok'){const near=JOBS.filter(j=>j.role==='near'&&j.status==='open'&&j.until-pkNow()>0),mine=JOBS.filter(j=>j.role==='driver'&&!['done','refunded'].includes(j.status)),lv=D.lv;
+    if(near.length&&near.some(j=>!PK.shownJobs[j.id])){near.forEach(j=>PK.shownJobs[j.id]=1);pkRemind(false);try{navigator.vibrate&&navigator.vibrate([120,60,120])}catch(e){}}
+    el.innerHTML=`<div class="card"><div class="row">${D.avatar?`<img class="av big" src="${MU(D.avatar)}" alt="">`:av({nick:D.name},'big')}<div style="flex:1;min-width:0"><b style="font-size:17px">${esc(D.name)}</b> <span class="lvb">🛵 Level ${lv.level}</span><div class="dim" style="font-size:12.5px">${D.jobs} jobs${D.avg?` · ${D.avg} ★ average`:''}</div>
+       <div class="xpbar"><i style="width:${Math.min(100,(lv.exp-lv.lo)/(lv.hi-lv.lo)*100)}%"></i></div><div class="dim" style="font-size:11.5px">${lv.exp} ⭐ · ${lv.hi-lv.exp} more to level ${lv.level+1}</div></div></div>
+       <div class="row" style="margin-top:10px"><label class="tgl"><input type="checkbox" id="pkOn" ${PK.online?'checked':''}><span></span></label><b>${PK.online?'Online: you get requests near you':'Offline'}</b></div>
+       <div class="dim" style="font-size:12.5px;margin-top:4px">While online and this tab is open, your phone shares your spot so only requests within ${info.near_km} km reach you. You have ${info.offer_s} seconds to offer. UNIDS keeps ${info.commission}% of the fuel and of your price; products you buy for a job come back without commission once you add the receipt.</div></div>
+      <div id="pkNear">${near.length?near.map(pkJobCard).join(''):`<div class="card dim">No requests right now. Keep this tab open while you're online.</div>`}</div>
+      <div id="pkMineD">${mine.map(pkJobCard).join('')}</div>
+      <div class="card"><span class="lbl">What you do</span><div class="chips" style="margin-top:8px">${PKC().map(c=>`<button class="chip2${D.prefs.includes(c.key)?' on':''}" data-pf="${c.key}">${c.emoji} ${esc(c.name)}</button>`).join('')}</div><div class="dim" style="font-size:12.5px">You only see requests you picked here.</div></div>`;
+    pkBindJobs(el);$('pkOn').onchange=e=>{PK.online=e.target.checked;if(PK.online){pkLiveStart();PK.lastLive=0}else{X('drv_live','&off=1').catch(()=>{})}drawPick()};
+    el.querySelectorAll('[data-pf]').forEach(b=>b.onclick=async()=>{const p=new Set(D.prefs);p.has(b.dataset.pf)?p.delete(b.dataset.pf):p.add(b.dataset.pf);await X('drv_edit','',{prefs:[...p]});PK.info=null;loadPick()});return}
+  if(D&&D.status==='pending'){el.innerHTML=`<div class="card"><span class="lbl">Become a driver</span><h3 style="margin:8px 0 4px">⏳ UNIDS is checking your papers</h3><div class="dim">You'll get a message when you're approved.</div></div>`;return}
+  if(me.rank==='free'){el.innerHTML=`<div class="card"><span class="lbl">Become a driver</span><div class="dim" style="margin-top:8px">🔒 Driving for the club starts from the Basic rank.</div></div>`;return}
+  const F=PK.form;F.radius=F.radius||9;if(el.querySelector('#dGo')&&!PK.redraw)return;PK.redraw=false;
+  el.innerHTML=`<div class="card"><span class="lbl">Become a driver</span>${D&&D.status==='rejected'?`<div class="dim" style="margin-top:6px">Your last application wasn't approved${D.note?': '+esc(D.note):''}. You can apply again.</div>`:''}
+    <div class="dim" style="margin:6px 0 10px">Deliver, drive and run errands for members near you, like Grab. Clients see your photo, level and bio, so everything is clear for both sides.</div>
+    <div class="upg">${[['avatar','🙂','Profile photo','clients see this'],['idpic','🪪','ID check','you holding your ID next to your face (only UNIDS sees it)'],['photo','🛵','Vehicle photo',''],['docs','📄','Licence / papers','']].map(([k,e,n,h])=>`<button class="upb${(k==='docs'?F.docs.length:F[k])?' ok':''}" data-up="${k}">${(k!=='docs'&&F[k])?`<img src="${MU(F[k])}" alt="">`:`<span style="font-size:26px">${e}</span>`}<b>${n}${k==='docs'&&F.docs.length?` (${F.docs.length})`:''}</b><span>${h}</span></button>`).join('')}</div>
+    <div class="dim" style="margin-top:10px">What do you want to do?</div><div class="chips">${PKC().map(c=>`<button class="chip2${(F.prefs||[]).includes(c.key)?' on':''}" data-pf="${c.key}">${c.emoji} ${esc(c.name)}</button>`).join('')}</div>
+    <div class="dim" style="margin-top:10px">Your area: tap the map for its middle (it doesn't have to be your home), then set how far you go.</div><div id="pkMap" class="pkmap"></div>
+    <label style="margin-top:6px">How far around it: <b id="pkRv">${F.radius} km</b><input type="range" id="pkR" min="1" max="15" step="1" value="${F.radius}" style="width:100%"></label>
+    <label>Vehicle (e.g. Honda scooter, Toyota Vitz)<input id="dVe" type="text" maxlength="60" value="${esc(F.vehicle||'')}"></label><label>Licence plate<input id="dPl" type="text" maxlength="15" value="${esc(F.plate||'')}"></label>
+    <label>Litres per 100 km (scooter about 2–3, small car 5–7, pick-up 10+)<input id="dL" type="number" step="0.1" inputmode="decimal" value="${esc(F.lpk||'')}"></label><label>Phone<input id="dPh" type="tel" maxlength="25" value="${esc(F.phone||'')}"></label>
+    <label>About you<textarea id="dBio" rows="3" maxlength="300" placeholder="e.g. Friendly, on time, I know Paramaribo Noord well.">${esc(F.bio||'')}</textarea></label>
+    <button class="btn pri" id="dGo" style="width:100%;margin-top:12px;padding:13px">Send application</button><div class="dim" id="dMsg"></div></div>`;
+  PK.areaPick=true;PK.map=null;pkMapInit();
+  const keep=()=>{F.vehicle=$('dVe').value;F.plate=$('dPl').value;F.lpk=$('dL').value;F.phone=$('dPh').value;F.bio=$('dBio').value};
+  el.querySelectorAll('[data-pf]').forEach(b=>b.onclick=()=>{keep();const p=new Set(F.prefs||[]);p.has(b.dataset.pf)?p.delete(b.dataset.pf):p.add(b.dataset.pf);F.prefs=[...p];b.classList.toggle('on')});
+  $('pkR').oninput=e=>{F.radius=+e.target.value;$('pkRv').textContent=F.radius+' km';pkMapDraw()};
+  el.querySelectorAll('[data-up]').forEach(b=>b.onclick=async()=>{keep();const f=await pickFile('image/*');if(!f)return;b.querySelector('b').textContent='Uploading…';try{const file=await upload(f);if(b.dataset.up==='docs')F.docs.push(file);else F[b.dataset.up]=file}catch(e){toast(e.message)}PK.redraw=true;drawPick()});
+  $('dGo').onclick=async()=>{keep();const r=await X('drv_apply','',{prefs:F.prefs||[],home:F.home,radius:F.radius,vehicle:F.vehicle,plate:F.plate,lpk:F.lpk,phone:F.phone,photo:F.photo,avatar:F.avatar,idpic:F.idpic,docs:F.docs,bio:F.bio});
+    $('dMsg').textContent=r.msg||'';if(r.ok){toast(r.msg);PK.form={docs:[]};PK.info=null;loadPick()}};}
+$('pkSide').querySelectorAll('button').forEach(b=>b.onclick=()=>{PK.side=b.dataset.s;lsSet('pk_side',PK.side);PK.map=null;PK.redraw=true;$('pkBody').innerHTML='';drawPick();});
+/* ================= gifts on posts ================= */
+function giftRow(p){return (p.gifts||[]).length?`<div class="gfr">${p.gifts.map(g=>`<span>${g.emoji}<b>${g.n}</b></span>`).join('')}</div>`:''}
+let GQ=Promise.resolve(),GCOMBO={k:'',n:0,t:0};
+function giftSheet(pid){const me=S.me,G=me.gifts||[];
+  sheet(`<span class="lbl">Send a gift</span><div class="dim" style="margin:4px 0 10px">Tap as often as you like: every tap sends one. The poster gets ${Math.round((me.gift_share||.5)*100)}% of it as credits. You have <b style="color:var(--fg)" id="gfCr">${cr(me.credit)}</b>.</div>
+   <div class="gfg">${G.map(g=>`<button class="gfb" data-k="${g.kind}" data-p="${g.price}"><span class="ge">${g.emoji}</span><b>${esc(g.name)}</b><span class="mono">${(+g.price).toFixed(2).replace(/0$/,'')} cr</span><em class="gfx" hidden></em></button>`).join('')}</div>
+   <div class="dim" id="gfSum" style="margin-top:10px;min-height:18px"></div>`);
+  const sent={},sum=()=>{const t=Object.values(sent).reduce((a,b)=>a+b,0);$('gfSum').textContent=t?`Sent this time: ${t.toFixed(2)} credits`:''};
+  const left=()=>{let c=S.me.credit;$('sheet').querySelectorAll('.gfb').forEach(b=>b.disabled=c+1e-9<+b.dataset.p)};left();
+  $('sheet').querySelectorAll('.gfb').forEach(b=>b.onclick=()=>{const k=b.dataset.k,p=+b.dataset.p;if(S.me.credit+1e-9<p)return;
+    S.me.credit=+(S.me.credit-p).toFixed(3);$('gfCr').textContent=cr(S.me.credit);left();
+    const now=Date.now();GCOMBO=GCOMBO.k===k&&now-GCOMBO.t<4000?{k,n:GCOMBO.n+1,t:now}:{k,n:1,t:now};const x=b.querySelector('.gfx');x.hidden=false;x.textContent='×'+GCOMBO.n;x.classList.remove('bump');void x.offsetWidth;x.classList.add('bump');
+    const g=G.find(z=>z.kind===k);giftPop({emoji:g.emoji,name:g.name,by:'You',n:GCOMBO.n});
+    GQ=GQ.then(async()=>{const j=await X('gift_send','&post='+pid+'&kind='+k);if(!j.ok){toast(j.msg);S.me.credit=+(S.me.credit+p).toFixed(3);$('gfCr')&&($('gfCr').textContent=cr(S.me.credit));return}
+      S.me.credit=j.credit;sent[k]=(sent[k]||0)+p;$('gfSum')&&sum();const pp=(FEED||[]).find(x=>x.id===pid);if(pp){pp.gifts=pp.gifts||[];const gg=pp.gifts.find(x=>x.kind===k);if(gg)gg.n++;else pp.gifts.push({kind:k,n:1,emoji:g.emoji});
+        const P=document.querySelector(`.post[data-id="${pid}"]`);if(P){const r=P.querySelector('.gfr'),html=giftRow(pp);if(r)r.outerHTML=html;else P.querySelector('.pf').insertAdjacentHTML('beforebegin',html);}}}).catch(()=>{});});}
+function giftPop(g){document.querySelectorAll('.gpop').forEach(x=>x.remove());const d=document.createElement('div');d.className='gpop';d.innerHTML=`<div class="gin"><div class="gem">${g.emoji}</div><div class="gtx"><b>${esc(g.name)}!${g.n>1?` <span class="gcx">×${g.n}</span>`:''}</b><span>${esc(g.by||'You')} sent ${esc(g.name)}</span></div></div>`+
+  Array.from({length:14},(_,i)=>`<i style="--a:${i*360/14}deg;--d:${60+Math.random()*90}px;--t:${.7+Math.random()*.6}s">${g.emoji}</i>`).join('');document.body.appendChild(d);setTimeout(()=>d.remove(),2600);}
+/* ================= concierge ================= */
+let CCAT='all';
+function drawConc(){const me=S.me,el=$('concCard');if(!el)return;const all=me.shop.filter(p=>p.conc),L=all.filter(p=>(CCAT==='all'||p.ccat===CCAT)&&shopMatch(p,'shop'));
+  el.hidden=!all.length||(SHOPCAT!=='all'&&SHOPCAT!=='conc'&&SHOPCAT!=='saved')||(SHOPCAT==='saved'&&!L.length);if(el.hidden)return;
+  const cats=(me.conc_cats||[]).filter(c=>all.some(p=>p.ccat===c[0]));
+  el.innerHTML=`<div class="row"><span class="lbl" style="color:#7dd3fc">🌍 Concierge</span><span class="sp"></span><span class="dim">ordered for you from abroad</span></div>
+   ${cats.length>1?`<div class="chips sm">${[['all','All','✨']].concat(cats).map(([k,n,e])=>`<button class="chip2${CCAT===k?' on':''}" data-cc="${k}">${e} ${esc(n)}</button>`).join('')}</div>`:''}
+   ${L.length?`<div class="cgrid">${L.map(p=>`<div class="lpv" data-cid="${p.id}"><div class="lpi" style="${p.photo?`background-image:url('${MU(p.photo)}')`:''}">${p.photo?'':'🌍'}${heart('shop',p.id)}</div>
+     <div class="lpb"><div class="lph">${esc(p.host||'concierge')}</div><b>${esc(p.name)}</b>${p.desc?`<div class="lpd">${esc(p.desc)}</div>`:''}<div class="row" style="margin-top:6px"><span class="pr">${cr(p.price)}</span><span class="sp"></span>${p.eta?`<span class="eta">⏱ ${esc(p.eta)}</span>`:''}</div></div></div>`).join('')}</div>`:'<div class="dim" style="margin-top:8px">Nothing here matches.</div>'}
+   <div class="dim" style="margin-top:8px;font-size:12.5px">Delivery isn't in these prices: it's added at checkout from the distance, or when the package arrives and a driver brings it.</div>`;
+  el.querySelectorAll('[data-cc]').forEach(b=>b.onclick=()=>{CCAT=b.dataset.cc;drawConc()});bindHearts(el);
+  el.querySelectorAll('[data-cid]').forEach(c=>c.onclick=()=>concOpen(me.shop.find(p=>p.id===c.dataset.cid)));}
+function concOpen(p){if(!p)return;sheet(`${p.photo?`<div class="lpbig" style="background-image:url('${MU(p.photo)}')"></div>`:''}<div class="lph" style="margin-top:10px">🌍 Concierge · ${esc(p.host||'')}</div><h2 style="margin:4px 0">${esc(p.name)}</h2>
+   ${p.desc?`<div class="dim" style="white-space:pre-wrap">${esc(p.desc)}</div>`:''}<div class="ol" style="margin-top:10px"><span>Price</span><span class="sp"></span><b class="mono">${cr(p.price)}</b></div>${p.eta?`<div class="ol"><span>Arrives in about</span><span class="sp"></span><b>${esc(p.eta)}</b></div>`:''}
+   <div class="ol"><span>Delivery</span><span class="sp"></span><span class="dim">${p.later?'added when it arrives (a driver brings it)':'added at checkout from the distance'}</span></div>
+   <button class="btn pri" id="cAdd" style="width:100%;margin-top:12px;padding:13px">${CART[p.id]?'In your cart ✓ (add one more)':'+ Add to cart'}</button>`);
+  $('cAdd').onclick=()=>{CART[p.id]=(CART[p.id]||0)+1;closeSheet();drawShopLists();drawShop(S.me,true);toast('Added to your cart')};}
+/* ================= drivers & deliveries ================= */
+let DRV=null,JOBS=[];
+async function loadJobs(){try{const j=await X('jobs','');JOBS=j.jobs||[];DRV=j.driver;drawJobs();}catch(e){}}
+const JST={open:'waiting for offers',accepted:'driver booked',picked:'on the way',delivered:'delivered: please confirm',disputed:'problem reported: UNIDS decides',done:'done',refunded:'refunded',cancelled:'cancelled',expired:'no offers came'};
+function drawJobs(){const el=$('jobCard');if(!el||true){if(TAB==='pick')drawPick();return}el.hidden=!JOBS.length;if(!JOBS.length)return;
+  el.innerHTML=`<div class="row"><span class="lbl">🛵 Deliveries</span><span class="sp"></span><span class="dim">${DRV&&DRV.status==='ok'?'you drive for the club':''}</span></div>`+JOBS.map(j=>{
+   const st=`<span class="st" style="color:${j.status==='done'?'var(--up)':['refunded','cancelled','expired','disputed'].includes(j.status)?'var(--dn)':'var(--tva2)'}">${JST[j.status]||j.status}</span>`;
+   let body='';
+   if(j.role==='client'){
+     if(j.status==='open')body=(j.offers||[]).length?(j.offers.map(o=>`<div class="ofr">${o.photo?`<span class="oim" style="background-image:url('${MU(o.photo)}')"></span>`:'<span class="oim">🛵</span>'}<div style="flex:1;min-width:0"><b>${esc(o.by.nick)}</b><div class="dim" style="font-size:12px">${esc(o.vehicle||'')} · ${o.jobs} deliveries${o.eta?' · '+esc(o.eta):''}</div><div class="dim" style="font-size:12px">fuel ${o.fuel.toFixed(2)} + driver ${o.price.toFixed(2)}</div></div><b class="mono">${cr(o.total)}</b><button class="btn pri jPick" data-id="${j.id}" data-o="${o.id}">Pick</button></div>`).join('')):'<div class="dim">Drivers near you got a message. Offers show up here.</div>';
+     if(j.status==='picked')body=j.loc?`<div class="trk" id="trk_${j.id}"></div><div class="trkinfo"><span class="trkdot"></span><b>${esc((j.driver||{}).nick||'Driver')} is on the way</b><span class="sp"></span><span class="mono">${j.loc.km_left} km · ~${j.loc.min_left} min</span></div><div class="dim" style="font-size:12px">${j.loc.age>90?`last seen ${Math.round(j.loc.age/60)} min ago`:'live'}</div>`:`<div class="dim" style="margin-top:6px">📦 Picked up. The live map appears as soon as the driver's phone sends its spot.</div>`;
+     if(j.status==='delivered')body=`${j.drop_photo?`<div class="pphoto" style="background-image:url('${MU(j.drop_photo)}')"></div>`:j.pick_photo?`<div class="pphoto" style="background-image:url('${MU(j.pick_photo)}')"></div>`:''}<div class="row" style="margin-top:6px"><button class="btn pri jOk" data-id="${j.id}">✓ It arrived</button><button class="btn jBad" data-id="${j.id}">Problem</button></div>`;
+     if(j.status==='open')body+=`<button class="btn jCx" data-id="${j.id}" style="margin-top:6px">Cancel</button>`;}
+   else if(j.role==='near'){body=`<div class="dim">${esc(j.frm.area?(AREAN[j.frm.area]||j.frm.area):'')} · ${j.km} km · about ${j.min} min</div><div class="row" style="margin-top:6px"><span class="dim">Your fuel: <b class="mono" style="color:var(--fg)">${(j.fuel_me||0).toFixed(2)}</b> +</span><input type="number" inputmode="decimal" step="0.5" min="0" class="jPr" data-id="${j.id}" placeholder="your price" value="${j.my_offer?j.my_offer.price:''}" style="width:90px"><input type="text" class="jEta" data-id="${j.id}" placeholder="when? e.g. today 3pm" value="${j.my_offer?esc(j.my_offer.eta):''}" style="flex:1;min-width:0"><button class="btn pri jOf" data-id="${j.id}">${j.my_offer?'Update':'Offer'}</button></div>`;}
+   else if(j.role==='driver'){const map=(a)=>a.lat!=null?`<a class="htag" href="https://www.google.com/maps/dir/?api=1&destination=${a.lat},${a.lon}" target="_blank" rel="noopener">🗺 ${esc(a.label||'map')}</a>`:'';
+     body=`<div class="dim">Pick up: ${map(j.frm)} → Drop: ${map(j.to)} · ${j.km} km</div><div class="ol"><span>You get</span><span class="sp"></span><b class="mono">${cr(j.net)}</b></div>`+
+      (j.status==='accepted'?`<button class="btn pri jPh" data-id="${j.id}" data-k="job_picked">📷 Photo: I picked it up</button><div class="dim" style="font-size:12px;margin-top:4px">Then your live location is shared with the client until you deliver.</div>`:j.status==='picked'?`<div class="trkinfo"><span class="trkdot"></span><span>${TRK.id===j.id&&TRK.ok?'Sharing your live location with the client':'<b>Location off</b>'}</span>${TRK.id===j.id&&TRK.ok?'':`<button class="btn jTrk" data-id="${j.id}">📍 Share location</button>`}</div><div class="dim" style="font-size:12px">Keep this app open on screen while you drive.</div><button class="btn pri jPh" data-id="${j.id}" data-k="job_dropped" style="margin-top:6px">📷 Photo: delivered</button>`:j.status==='delivered'?`<div class="dim">Paid when the client confirms, or automatically after ${S.me.qr_hold||24} h.</div>`:'');}
+   return `<div class="ord"><div class="row">${j.photo?'':''}<b>${esc(j.what)}</b><span class="sp"></span>${st}</div>${j.total!=null&&j.role==='client'?`<div class="ol"><span>Delivery</span><span class="sp"></span><b class="mono">${cr(j.total)}</b>${j.driver?`<span class="dim" style="margin-left:6px">${esc(j.driver.nick)}</span>`:''}</div>`:''}${body}</div>`}).join('');
+  el.querySelectorAll('.jPick').forEach(b=>b.onclick=async()=>{const j=await X('job_pick','&id='+b.dataset.id+'&offer='+b.dataset.o);toast(j.msg);loadJobs();load();});
+  el.querySelectorAll('.jOk').forEach(b=>b.onclick=async()=>{const j=await X('job_ok','&id='+b.dataset.id);toast(j.msg);loadJobs();});
+  el.querySelectorAll('.jBad').forEach(b=>b.onclick=()=>{sheet(`<span class="lbl">What went wrong?</span><textarea id="jWhy" rows="3" style="width:100%;margin-top:8px"></textarea><button class="btn pri" id="jWhyGo" style="margin-top:8px">Report</button>`);$('jWhyGo').onclick=async()=>{const j=await X('job_problem','&id='+b.dataset.id+'&why='+enc($('jWhy').value));closeSheet();toast(j.msg);loadJobs();}});
+  el.querySelectorAll('.jCx').forEach(b=>b.onclick=async()=>{await X('job_cancel','&id='+b.dataset.id);loadJobs();});
+  el.querySelectorAll('.jOf').forEach(b=>b.onclick=async()=>{const id=b.dataset.id,pr=el.querySelector(`.jPr[data-id="${id}"]`).value,eta=el.querySelector(`.jEta[data-id="${id}"]`).value;const j=await X('job_offer','&id='+id+'&price='+enc(pr)+'&eta='+enc(eta));toast(j.msg);loadJobs();});
+  el.querySelectorAll('.jPh').forEach(b=>b.onclick=async()=>{const f=await pickFile('image/*');if(!f)return;b.disabled=true;b.textContent='Uploading…';try{const file=await upload(f);const j=await X(b.dataset.k,'&id='+b.dataset.id+'&photo='+enc(file));toast(j.msg);
+    if(j.ok&&b.dataset.k==='job_picked')trackStart(b.dataset.id);if(b.dataset.k==='job_dropped')trackStop();}catch(e){toast(e.message)}loadJobs();});
+  el.querySelectorAll('.jTrk').forEach(b=>b.onclick=()=>trackStart(b.dataset.id));
+  const mine=JOBS.find(j=>j.role==='driver'&&j.status==='picked');if(mine&&TRK.id!==mine.id)trackStart(mine.id);if(!mine&&TRK.id)trackStop();
+  JOBS.filter(j=>j.role==='client'&&j.status==='picked'&&j.loc).forEach(j=>trackMap(j));
+  clearTimeout(window.__jobT);if(JOBS.some(j=>j.status==='picked'&&j.role==='client')&&TAB==='msg')window.__jobT=setTimeout(loadJobs,8000);}
+/* live tracking: the driver's phone sends its spot while the order is on the way; the client watches it on a map */
+let TRK={id:null,w:null,ok:false,last:0,lock:null};
+function trackStart(id){if(!navigator.geolocation){toast('This phone cannot share its location.');return}if(TRK.id===id&&TRK.w!=null)return;trackStop();TRK.id=id;
+  try{navigator.wakeLock&&navigator.wakeLock.request('screen').then(l=>TRK.lock=l).catch(()=>{})}catch(e){}
+  TRK.w=navigator.geolocation.watchPosition(p=>{TRK.ok=true;const n=Date.now();if(n-TRK.last<5000)return;TRK.last=n;
+      X('job_loc','&id='+id+'&lat='+p.coords.latitude+'&lon='+p.coords.longitude).then(j=>{if(j&&j.stop)trackStop()}).catch(()=>{});},
+    e=>{TRK.ok=false;toast(e.code===1?'Allow location for this app so the client can follow the delivery.':'No GPS signal yet…')},{enableHighAccuracy:true,maximumAge:5000,timeout:20000});}
+function trackStop(){if(TRK.w!=null)navigator.geolocation.clearWatch(TRK.w);try{TRK.lock&&TRK.lock.release()}catch(e){}TRK={id:null,w:null,ok:false,last:0,lock:null};}
+const TMAPS={};
+async function trackMap(j){try{await leaflet()}catch(e){return}const box=$('trk_'+j.id);if(!box)return;
+  const M=L.map(box,{zoomControl:false,attributionControl:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19}).addTo(M);
+  const me=[j.to.lat,j.to.lon],d=[j.loc.lat,j.loc.lon];
+  if(j.loc.trail&&j.loc.trail.length>1)L.polyline(j.loc.trail,{color:'#e8862a',weight:4,opacity:.8}).addTo(M);
+  L.marker(me,{icon:L.divIcon({className:'pin',html:'<i></i>',iconSize:[28,38],iconAnchor:[14,36]})}).addTo(M);
+  L.marker(d,{icon:L.divIcon({className:'drv',html:'<i>🛵</i>',iconSize:[34,34],iconAnchor:[17,17]})}).addTo(M);
+  M.fitBounds([me,d],{padding:[30,30],maxZoom:16});TMAPS[j.id]=M;}
+let AREAN={};
+async function drawDrive(){const el=$('drvCard');if(!el)return;let j;try{j=await X('drv_me','')}catch(e){return}AREAN=Object.fromEntries((j.areas||[]).map(a=>[a.key,a.name]));const D=j.me;
+  if(D&&D.status!=='rejected'){el.innerHTML=`<div class="row"><span class="lbl">🛵 Drive with UNIDS</span><span class="sp"></span><span class="st" style="color:${D.status==='ok'?'var(--up)':'var(--tva2)'}">${D.status==='ok'?'approved':D.status==='pending'?'being checked':'stopped'}</span></div>
+     <div class="dim" style="margin-top:6px">${D.areas.map(a=>AREAN[a]||a).join(', ')} · ${esc(D.vehicle||'')} · ${D.lpk} L/100 km · ${D.jobs} deliveries</div>
+     ${D.status==='ok'?`<div class="dim" style="margin-top:6px">Jobs in your areas appear in Messages, Deliveries. Your fuel is added for you; you add your own price on top. UNIDS keeps ${j.commission}%.</div>`:''}${D.note?`<div class="dim">${esc(D.note)}</div>`:''}`;return}
+  el.innerHTML=`<div class="row"><span class="lbl">🛵 Drive with UNIDS</span></div><div class="dim" style="margin:6px 0 8px">${D&&D.status==='rejected'?`Your last application wasn't approved${D.note?': '+esc(D.note):''}. You can apply again.`:`Deliver for club members near you and earn credits, like Grab. Your fuel is paid for every job, plus your own price. UNIDS keeps ${j.commission}%.`}</div>
+   ${j.rank==='free'?'<div class="dim">🔒 Starts from the Basic rank.</div>':`<button class="btn pri" id="drvGo">Apply to drive</button>`}`;
+  if($('drvGo'))$('drvGo').onclick=()=>{const ph={v:'',d:[]};
+    sheet(`<span class="lbl">Apply to drive</span><div class="dim" style="margin:4px 0 10px">UNIDS checks everything before you can take jobs.</div>
+     <div class="dim">Where can you drive?</div><div class="chips" id="dAr">${j.areas.map(a=>`<button class="chip2" data-a="${a.key}">${esc(a.name)}</button>`).join('')}</div>
+     <label>Vehicle (e.g. Honda scooter, Toyota Vitz)<input id="dVe" type="text" maxlength="60"></label><label>Licence plate<input id="dPl" type="text" maxlength="15"></label>
+     <label>Litres per 100 km (scooter about 2–3, small car 5–7, pick-up 10+)<input id="dL" type="number" step="0.1" inputmode="decimal"></label><label>Phone<input id="dPh" type="tel" maxlength="25"></label>
+     <div class="row" style="margin-top:8px"><button class="btn" id="dVp">📷 Vehicle photo</button><span class="dim" id="dVs"></span></div>
+     <div class="row" style="margin-top:6px"><button class="btn" id="dDp">📄 Licence / papers</button><span class="dim" id="dDs"></span></div>
+     <button class="btn pri" id="dGo" style="width:100%;margin-top:12px;padding:13px">Send application</button><div class="dim" id="dMsg"></div>`);
+    const sel=new Set();$('dAr').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const k=b.dataset.a;sel.has(k)?sel.delete(k):sel.add(k);b.classList.toggle('on',sel.has(k))});
+    $('dVp').onclick=async()=>{const f=await pickFile('image/*');if(!f)return;$('dVs').textContent='uploading…';try{ph.v=await upload(f);$('dVs').textContent='✓ added'}catch(e){$('dVs').textContent=e.message}};
+    $('dDp').onclick=async()=>{const f=await pickFile('image/*');if(!f)return;$('dDs').textContent='uploading…';try{ph.d.push(await upload(f));$('dDs').textContent=`✓ ${ph.d.length} added`}catch(e){$('dDs').textContent=e.message}};
+    $('dGo').onclick=async()=>{const r=await X('drv_apply','',{areas:[...sel],vehicle:$('dVe').value,plate:$('dPl').value,lpk:$('dL').value,phone:$('dPh').value,photo:ph.v,docs:ph.d});$('dMsg').textContent=r.msg||'';if(r.ok){closeSheet();toast(r.msg);drawDrive();}};};}
+/* ================= ranks ================= */
+const RANKI={free:'👋',basic:'🟠',premium:'💎',vip:'⭐'};
+function rankChip(){const me=S&&S.me;if(!me)return;const el=$('rankChip');const r=me.rank||'free',R=(me.ranks||[]).find(x=>x.key===r);
+  el.hidden=false;el.className='rchip r-'+r;el.innerHTML=`${RANKI[r]||''} ${r==='free'?'Free':esc(R?R.name:r)}`;el.onclick=rankSheet;}
+function rankSheet(){const me=S.me,cur=me.rank||'free',X=me.rates||{};const fx=e=>X.srd||X.usd?` <span class="dim" style="font-size:12px">≈ ${[X.srd?'SRD '+Math.round(e*X.srd):'',X.usd?'USD '+(e*X.usd).toFixed(2):''].filter(Boolean).join(' · ')}</span>`:'';
+  const card=(k,name,price,perks)=>`<div class="rk${k===cur?' on':''}"><div class="row"><b style="font-size:17px">${RANKI[k]||''} ${esc(name)}</b><span class="sp"></span>${price?`<b class="mono">€${price}</b><span class="dim">/month</span>`:'<b>free</b>'}</div>${price?fx(price):''}
+     <ul>${perks.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>${k===cur?'<div class="rkyou">✓ Your rank</div>':''}</div>`;
+  sheet(`<span class="lbl">Your rank</span><h2 style="margin:6px 0 2px">${RANKI[cur]||''} ${cur==='free'?'Free account':esc(((me.ranks||[]).find(x=>x.key===cur)||{}).name||cur)}</h2>
+   <div class="dim" style="margin-bottom:10px">${cur==='free'?'You can look around everything. To get credits, scenarios, the Assembly\'s call and trading, pay UNIDS for a rank; it unlocks as soon as UNIDS marks you paid.':'This is what your membership gives you this month. Only you can see your rank.'}</div>
+   ${cur==='free'?card('free','Free account',0,me.free_perks||[]):''}${(me.ranks||[]).map(R=>card(R.key,R.name,R.price,R.perks)).join('')}
+   ${X.srd||X.usd?`<div class="dim" style="margin-top:8px">Prices are in euros. Paying in SRD or USD? UNIDS's rate: €1 = ${[X.srd?'SRD '+X.srd:'',X.usd?'USD '+X.usd:''].filter(Boolean).join(' = ')}.</div>`:''}
+   <div class="dim" style="margin-top:8px">To join or change rank, message UNIDS in Messages.</div>`);}
+function lockedScen(){return `<div class="row"><span class="lbl">Scenarios</span></div><div class="lockc"><div style="font-size:30px">🔒</div><b>Scenarios and the Assembly's call are for members</b>
+  <div class="dim" style="margin:6px 0 10px">From Basic (€20/month) you get the daily scenarios, the Assembly's BUY or SELL call, trading with 2 lives and starter credits.</div><button class="btn pri" onclick="rankSheet()">See the ranks</button></div>`;}
 /* ================= load ================= */
 function showLogin(on){document.body.classList.toggle('login',on);$('loginCard').hidden=!on;$('app').hidden=on;$('nav').hidden=on;drawInstall();if(!on)showTab(TAB,true);}
 async function load(){try{if(window.GH_BOT&&!API&&!(await findBot())){$('off').textContent='The club is offline right now. Try again later.';if(!SES)showLogin(true);return}
   if(!SES){showLogin(true);return}const r=await fetch(API+'/app/api/me?s='+encodeURIComponent(SES),{cache:'no-store'});
-  if(r.status===401){SES='';lsDel('club_s');showLogin(true);return}if(!r.ok)throw new Error(r.status);S=await r.json();LOADED=Date.now()/1000;showLogin(false);if(PAYCODE){const c=PAYCODE;PAYCODE='';setTimeout(()=>payPeek(c),50)}
+  if(r.status===401){SES='';lsDel('club_s');showLogin(true);return}if(!r.ok)throw new Error(r.status);S=await r.json();LOADED=Date.now()/1000;showLogin(false);rankChip();if(!S.me.addr)setTimeout(addrGate,300);if(PAYCODE){const c=PAYCODE;PAYCODE='';setTimeout(()=>payPeek(c),50)}
   const ks=Object.keys(S.sym).sort((a,b)=>(b==='NAS100')-(a==='NAS100'));if(!ks.length){$('off').textContent='The bot is starting…';return}if(!ks.includes(SYM))SYM=ks.includes('NAS100')?'NAS100':ks[0];
   $('syms').innerHTML=ks.map(k=>`<button class="${k===SYM?'on':''}" data-k="${k}">${esc(NM(k))}${k==='NAS100'?' ★':''}</button>`).join('');
   $('syms').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(SYM===b.dataset.k)return;SYM=b.dataset.k;lsSet('sw_sym',SYM);CH.t=[];CH.fresh=true;CH.hl=null;render();loadBars();});
@@ -1128,8 +1664,13 @@ function drawInstall(){const inst=matchMedia('(display-mode: standalone)').match
   for(const id of ['inst1','inst2']){const el=$(id);if(el)el.innerHTML=h;}
   document.querySelectorAll('#instB').forEach(b=>b.onclick=async()=>{if(!INSTP)return;INSTP.prompt();try{await INSTP.userChoice}catch(e){}INSTP=null;drawInstall();});}
 let MYTR='',MYLOT=null,CART={},HIST=false,ME=null;
-$('lgGo').onclick=async()=>{$('lgMsg').textContent='…';$('lgMsg').style.color='';try{if(window.GH_BOT&&!API&&!(await findBot())){$('lgMsg').textContent='The club is offline right now. Try again later.';return}
-  const r=await fetch(API+'/app/api/login',{method:'POST',body:JSON.stringify({email:$('lgE').value,name:$('lgN').value})});const j=await r.json();
+let SIGNUP=false;
+$('lgLang').innerHTML=langSwitch();bindLang($('lgLang'));
+$('lgTabIn').onclick=()=>{SIGNUP=false;$('lgTabIn').classList.add('on');$('lgTabUp').classList.remove('on');$('lgGo').textContent=LANG==='nl'?'Inloggen':'Log in';$('lgHint').textContent=LANG==='nl'?'Je e-mail, volledige naam en je adres (straat + huisnummer), zoals je ze opgaf.':'Your e-mail, full name and your address (street + house number), as you gave them.'};
+$('lgTabUp').onclick=()=>{SIGNUP=true;$('lgTabUp').classList.add('on');$('lgTabIn').classList.remove('on');$('lgGo').textContent=LANG==='nl'?'Account aanmaken':'Create my account';$('lgHint').textContent=LANG==='nl'?'Kijk gratis rond. Credits, scenario\'s en trades krijg je zodra je een rank betaalt.':'Look around for free. Credits, scenarios and trading unlock once you pay for a rank.'};
+$('lgGo').onclick=async()=>{if(SIGNUP){$('lgMsg').textContent='...';try{const r=await fetch(API+'/app/api/register',{method:'POST',body:JSON.stringify({email:$('lgE').value,name:$('lgN').value,addr:$('lgA').value})});const j=await r.json();
+    if(j.ok){SES=j.s;lsSet('club_s',SES);lsSet('tab','social');TAB='social';$('lgMsg').textContent='';await load();}else{$('lgMsg').textContent=j.msg;$('lgMsg').style.color='#ff8a87';}}catch(e){$('lgMsg').textContent='Could not reach the club.'}return}$('lgMsg').textContent='…';$('lgMsg').style.color='';try{if(window.GH_BOT&&!API&&!(await findBot())){$('lgMsg').textContent='The club is offline right now. Try again later.';return}
+  const r=await fetch(API+'/app/api/login',{method:'POST',body:JSON.stringify({email:$('lgE').value,name:$('lgN').value,addr:$('lgA').value})});const j=await r.json();
   if(j.ok){SES=j.s;lsSet('club_s',SES);$('lgMsg').textContent='';await load();}else{$('lgMsg').textContent=j.msg;$('lgMsg').style.color='#ff8a87';}}catch(e){$('lgMsg').textContent='Could not reach the club: '+e.message}};
 $('logoutB').onclick=async()=>{try{await fetch(API+'/app/api/logout?s='+encodeURIComponent(SES))}catch(e){}SES='';lsDel('club_s');showLogin(true);};
 function drawMe(d,me){ME=me;const mo=me.month,T=TL&&TL.act.today?selTrack():null;MYTR=T?T.tr:'';$('myTier').textContent=me.tier+' · '+mo.month;
@@ -1140,11 +1681,11 @@ function drawMe(d,me){ME=me;const mo=me.month,T=TL&&TL.act.today?selTrack():null
   $('myBal').innerHTML=mo.paid?`<div class="lucky ${mo.done||''}"><div class="lk-h"><b>This month's run</b><span class="hearts">${hearts}</span></div>
      <div class="lk-r" style="color:var(--fg)">${mo.wins} ${mo.wins===1?'win':'wins'} · ${mo.losses} ${mo.losses===1?'loss':'losses'}${mo.cap?` · wins count up to +${(+mo.cap).toFixed(2)}`:''}</div>
      <div class="dim" style="font-size:12.5px;margin-top:6px">${mo.done==='cap'?'🎉 Maxed out: every win this month is in.':mo.done==='out'?'Out of lives: your credits are safe, new lives next month.':mo.lives===1?`⚠ Last life: only lot ${mo.small_lot} now. One more loss ends your month.`:`A loss with lot ${mo.small_lot} costs 1 life; with a bigger lot it ends your month. Losses never take credits.`}</div></div>
-   <div class="tile"><span>Membership credits</span><b>${cr(mo.box)}</b><span>fixed, always yours</span></div><div class="tile"><span>Credits won</span><b class="${mo.bonus?'ok':''}">+${(+mo.bonus).toFixed(2)}</b><span>${mo.done==='cap'?'maxed out this month 🎉':'this month, from your wins'}</span></div>`:'';
+   <div class="tile"><span>Starter credits</span><b>${cr(mo.box)}</b><span>this subscription · used first, expire at its end</span></div><div class="tile"><span>Bonus credits</span><b class="${mo.bonus?'ok':''}">+${(+mo.bonus).toFixed(2)}</b><span>${mo.done==='cap'?'maxed out this month 🎉':'this month, from your wins'}</span></div>`:'';
   let note='';
-  if(!mo.paid)note='<b>Your month isn\'t active yet.</b> It starts once your payment is in. You can still follow the scenarios.';
+  if(!mo.paid)note=S.me.rank==='free'?'<b>You have a free account.</b> Trading, credits and the Assembly\'s call unlock once UNIDS marks your rank paid. <a class="htag" onclick="rankSheet()">See the ranks</a>':'<b>Your month isn\'t active yet.</b> It starts once your payment is in.';
   else if(mo.done==='cap')note=`<b>🎉 Maxed out!</b> Your wins hit this month's top: ${cr(mo.balance)} at month end. New run next month.`;
-  else if(mo.done==='out')note=`<b>Out of lives this month.</b> You keep your ${(+mo.box).toFixed(2)} membership credits plus ${(+mo.bonus).toFixed(2)} from wins: losses never take credits away. New lives next month.`;
+  else if(mo.done==='out')note=`<b>Out of lives this month.</b> You keep your ${(+mo.box).toFixed(2)} starter credits plus ${(+mo.bonus).toFixed(2)} from wins: losses never take credits away. New lives next month.`;
   const add=x=>{note+=(note?'<br>':'')+x};
   if(!d.wd)add('The market is closed for the weekend. Trading opens again with Monday\'s scenarios.');
   else if(!['NAS100','XAUUSD'].includes(d.key))add(`Trades are on ${NM('NAS100')} and ${NM('XAUUSD')}.`);
@@ -1186,13 +1727,15 @@ function drawShop(me,force){const el=$('shopCard');
   const sub=cart.reduce((t,x)=>t+x.p.price*x.q,0),ship=cart.length&&a?(me.ship_now||0):0,tot=sub+ship,ok=cart.length&&a&&tot<=me.credit+1e-9;
   drawShopTop();drawUni();cartBar();
   let h=`<div class="row"><span class="lbl">Cart &amp; delivery</span><span class="sp"></span><span>Credits <b class="mono ${me.credit>0?'ok':''}">${cr(me.credit)}</b></span></div>
-  <div class="dim" style="margin:6px 0 10px">Add UNIDS products with <b style="color:var(--fg)">+ Add</b> above. Everything is delivered on the last day of the month.</div>`;
-  h+=`<div class="addr">${a?`<div class="row" style="align-items:flex-start"><span style="font-size:18px">📍</span><div style="flex:1;min-width:0"><b>Deliver to</b> <span class="dim">${esc(a.text||'your pin on the map')}</span><div class="dim mono">${a.km} km · ${a.min} min drive${a.est?' (estimate)':''} · delivery €${(+a.fee).toFixed(2)}</div></div><button class="btn" id="adB">Change</button></div>`
-    :`<div class="row"><span style="font-size:18px">📍</span><div style="flex:1;min-width:0"><b>Add your delivery address</b><div class="dim">The delivery fee is worked out from the drive to you: fuel plus driving time.</div></div><button class="btn pri" id="adB">Add</button></div>`}
-    <div id="adEd" ${ADDR_OPEN?'':'hidden'} style="margin-top:10px"><div class="row"><input type="text" id="adQ" placeholder="Street and number, area (e.g. Kwattaweg 120, Paramaribo)" style="flex:1 1 200px;min-width:0"><button class="btn" id="adGo">Find</button></div>
+  <div class="dim" style="margin:6px 0 10px">Add UNIDS products with <b style="color:var(--fg)">+ Add</b> above. Deliveries go out every two weeks: on the 15th and the last day of the month.</div>`;
+  h+=`<div class="addr">${a?`<div class="row" style="align-items:flex-start"><span style="font-size:18px">🔒</span><div style="flex:1;min-width:0"><b>Your fixed address</b> <span class="dim">${esc(a.text||'your pin on the map')}</span><div class="dim mono">${a.km} km · ${a.min} min drive${a.est?' (estimate)':''} · delivery €${(+a.fee).toFixed(2)}</div>
+      <div class="dim" style="font-size:12.5px">Everything you order goes here. That keeps your credits safe even if someone gets into your account.</div>${me.addr_next?`<div style="font-size:12.5px;color:var(--tva2);margin-top:4px">📍 Move asked to <b>${esc(me.addr_next.text)}</b>: UNIDS checks it in person at your next membership payment. Until then, orders go to (or are picked up at) the address above.</div>`:''}</div><button class="btn" id="adB">${me.addr_next?'Change ask':'Ask to move'}</button></div>`
+    :`<div class="row"><span style="font-size:18px">📍</span><div style="flex:1;min-width:0"><b>Add your address first</b><div class="dim">It becomes your fixed address for every order.</div></div></div>`}
+    ${a?`<div id="adEd" ${ADDR_OPEN?'':'hidden'} style="margin-top:10px"><div class="dim" style="margin-bottom:6px">Moving? Pick your new place. For your safety it only starts after UNIDS checks it's really you, when you pay your next membership.</div>`:'<div hidden>'}<div class="row"><input type="text" id="adQ" placeholder="Street and number, area (e.g. Kwattaweg 120, Paramaribo)" style="flex:1 1 200px;min-width:0"><button class="btn" id="adGo">Find</button></div>
       <div id="adR" class="dim" style="margin:6px 0"></div><div id="adMap" style="height:260px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:#1a1510"></div>
       <div class="dim" style="margin:6px 0">Tap the map or drag the pin to your door. Your address is only used for this delivery; the place search and the drive time come from OpenStreetMap.</div>
-      <div class="row"><button class="btn pri" id="adSave">Save address</button><button class="btn" id="adX">Cancel</button><span class="dim" id="adMsg"></span></div></div></div>`;
+      <div class="row"><button class="btn pri" id="adSave">Ask to move here</button><button class="btn" id="adX">Cancel</button><span class="dim" id="adMsg"></span></div></div></div>`;
+  if(!a)h=h.replace(/id="ad(Q|Go|R|Map|Save|X|Msg|Ed)"/g,'data-off="$1"');   /* no address yet: the welcome window owns the editor */
   if(!cart.length)h+='<div class="dim">Your cart is empty.</div>';
   if(cart.length)h+=`<div class="cart"><div class="cr"><span>Items</span><b class="mono">${eu(sub)}</b></div>
     <div class="cr"><span>Delivery${a?` <span class="dim">(${a.km} km, ${a.min} min)</span>`:''}</span><b class="mono">${!a?'add address':ship?eu(ship):'free'}</b></div>${a&&!ship?'<div class="dim" style="text-align:right">comes with your other order this month</div>':''}
@@ -1211,7 +1754,7 @@ function drawShop(me,force){const el=$('shopCard');
     ${me.requests.length?me.requests.map(r=>`<div class="rq"><button class="btn lk${r.liked?' on':''}" data-id="${r.id}" aria-label="like">♥ ${r.n}</button><span style="flex:1;min-width:0">${esc(r.text)}</span>${r.mine?'<span class="dim">yours</span>':''}</div>`).join(''):'<div class="dim" style="margin-top:6px">No requests yet this month.</div>'}</div>`;
   el.innerHTML=h;
   el.querySelectorAll('.sq').forEach(b=>b.onclick=()=>{const p=me.shop.find(x=>x.id===b.dataset.id);const max=p.stock>0&&!p.pre?p.stock:99;const n=Math.max(0,Math.min(max,(CART[p.id]||0)+(+b.dataset.d)));if(n)CART[p.id]=n;else delete CART[p.id];drawShop(me,true);});
-  $('adB').onclick=()=>{ADDR_OPEN=!ADDR_OPEN;drawShop(me,true);};if(ADDR_OPEN)openMap(me);
+  if($('adB'))$('adB').onclick=()=>{ADDR_OPEN=!ADDR_OPEN;drawShop(me,true);};if(ADDR_OPEN&&a)openMap(me);
   if($('adX'))$('adX').onclick=()=>{ADDR_OPEN=false;drawShop(me,true)};
   if($('adGo'))$('adGo').onclick=geoFind;if($('adQ'))$('adQ').onkeydown=e=>{if(e.key==='Enter')geoFind()};
   if($('adSave'))$('adSave').onclick=async()=>{if(!ADDR_PICK){$('adMsg').textContent='Tap the map where you live first.';return}$('adMsg').textContent='Working out the drive…';
@@ -1235,9 +1778,9 @@ async function geoFind(){const q=$('adQ').value.trim();if(q.length<3)return;$('a
     $('adR').querySelectorAll('.geo').forEach(b=>b.onclick=()=>{const g=GEO[+b.dataset.i];if(MAP){MAP.setView([g.lat,g.lon],17);window.__put&&window.__put(g.lat,g.lon,g.name)}else ADDR_PICK={lat:g.lat,lon:g.lon,name:g.name};$('adR').innerHTML='<span class="ok">Found. Move the pin onto your door if it is not exactly right.</span>'});}
   catch(e){$('adR').textContent='Could not reach the club: '+e.message}}
 function drawHist(me){$('histCard').innerHTML=`<div class="row"><span class="lbl">History</span><span class="sp"></span><button class="btn" id="hiB">${HIST?'Hide':'Show'}</button></div>`+(HIST?
-  `<div class="scroll" style="margin-top:8px"><table><tr><th>Month</th><th>Paid</th><th>Membership credits</th><th>Wins / losses</th><th>From wins</th><th>Credits</th><th>Trades</th></tr>${me.history.map(h=>`<tr><td>${h.month}</td><td>${h.paid?'✓':'-'}</td><td>${cr(h.box)}</td><td>${h.wins} · ${h.losses}${h.done==='cap'?' 🎉':''}</td><td class="${h.bonus?'ok':''}">${cr(h.bonus)}</td><td>${cr(h.box+h.bonus)}</td><td>${h.n}</td></tr>`).join('')||'<tr><td class="dim" colspan="8">Nothing yet.</td></tr>'}</table></div>
+  `<div class="scroll" style="margin-top:8px"><table><tr><th>Month</th><th>Paid</th><th>Starter credits</th><th>Wins / losses</th><th>From wins</th><th>Credits</th><th>Trades</th></tr>${me.history.map(h=>`<tr><td>${h.month}</td><td>${h.paid?'✓':'-'}</td><td>${cr(h.box)}</td><td>${h.wins} · ${h.losses}${h.done==='cap'?' 🎉':''}</td><td class="${h.bonus?'ok':''}">${cr(h.bonus)}</td><td>${cr(h.box+h.bonus)}</td><td>${h.n}</td></tr>`).join('')||'<tr><td class="dim" colspan="8">Nothing yet.</td></tr>'}</table></div>
   <div class="scroll" style="margin-top:10px"><table><tr><th>Date</th><th>Market</th><th>Signal</th><th>You</th><th>Lot</th><th>Open</th><th>Close</th><th>Spread</th><th>Result</th></tr>${me.trades.map(t=>`<tr><td>${t.day.slice(5)}</td><td>${esc(NM(t.sym))}</td><td>${t.entry} ${t.agora.toUpperCase()}</td><td>${t.side.toUpperCase()}</td><td>${t.lot}</td><td>${t.open_p} ${hm(t.open_t)}</td><td>${t.close_t?t.close_p+' '+hm(t.close_t)+(t.why!=='you'?' ('+t.why+')':''):'open'}</td><td>${t.spread} pts</td><td class="${(t.eur||0)>=0?'ok':'bad'}">${t.close_t?eus(t.eur):''}</td></tr>`).join('')||'<tr><td class="dim" colspan="9">No trades yet.</td></tr>'}</table></div>
-  <div class="dim" style="margin-top:8px">How it works: your membership gives you the app and ${Math.round(me.rules.points*100)}% of its price in membership credits every month, fixed. Your trades help run our prediction system. A trade in profit at 16:00 is a win and adds ${Math.round(me.rules.step*100)}% of your membership credits per lot step (bigger lot, bigger win), Wins count up to ${me.rules.cap}× your membership credits a month. A loss never takes credits: it costs a life, or all ${me.rules.big} with a bigger lot. You get ${me.rules.lives} lives a month, and on your last life only the smallest lot is allowed. The spread on each trade depends on the analysis: ${me.rules.spreads.map(([c,p])=>c?p+' pts when the chance is '+Math.round(c*100)+'% or more':p+' pts below that').join(', ')}.</div>`:'');
+  <div class="dim" style="margin-top:8px">How it works: your membership gives you the app and ${Math.round(me.rules.points*100)}% of its price in starter credits every month, fixed. Your trades help run our prediction system. A trade in profit at 16:00 is a win and adds ${Math.round(me.rules.step*100)}% of your starter credits per lot step (bigger lot, bigger win), Wins count up to ${me.rules.cap}× your starter credits a month. A loss never takes credits: it costs a life, or all ${me.rules.big} with a bigger lot. You get ${me.rules.lives} lives a month, and on your last life only the smallest lot is allowed. The spread on each trade depends on the analysis: ${me.rules.spreads.map(([c,p])=>c?p+' pts when the chance is '+Math.round(c*100)+'% or more':p+' pts below that').join(', ')}.</div>`:'');
   $('hiB').onclick=()=>{HIST=!HIST;drawHist(ME);};}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){load();}});
 load();setInterval(load,15000);
