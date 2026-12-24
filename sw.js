@@ -8,7 +8,8 @@ self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method
   if(fixed)e.respondWith(caches.match(r.url).then(m=>m||fetch(r).then(x=>{if(x.ok||x.type==='opaque'){const y=x.clone();caches.open(V).then(c=>c.put(r.url,y))}return x})));});
 /* the app leaves its word list here, so a pop-up speaks the member's own language */
 async function words(){try{const r=await(await caches.open('unids-lang')).match(self.registration.scope+'lang.json');return r?await r.json():null}catch(_){return null}}
-function say(t,L){if(!t||!L||L.lang!=='nl')return t;if(L.NL[t])return L.NL[t];const nums=[],k=t.replace(/\d+(?:[.,:]\d+)*/g,m=>{nums.push(m);return '#'});if(k!==t&&L.NL[k]&&!/@/.test(L.NL[k])){let i=0;return L.NL[k].replace(/\{(\d)\}/g,(_,d)=>nums[d-1]||'').replace(/#/g,()=>nums[i++]||'')}
+function say(t,L){const r=say0(t,L);return L&&L.lang==='pt'&&r!==t?r.replace(/(\d)\.(\d)/g,'$1,$2').replace(/\b(\d\d)-(\d\d)-(\d{4})\b/g,'$1/$2/$3'):r}
+function say0(t,L){if(!t||!L||L.lang==='en')return t;if(L.NL[t])return L.NL[t];const nums=[],k=t.replace(/\d+(?:[.,:]\d+)*/g,m=>{nums.push(m);return '#'});if(k!==t&&L.NL[k]&&!/@/.test(L.NL[k])){let i=0;return L.NL[k].replace(/\{(\d)\}/g,(_,d)=>nums[d-1]||'').replace(/#/g,()=>nums[i++]||'')}
   for(const [a,b] of L.RX){const m=new RegExp(a).exec(t);if(m)return b.replace(/\$(\d)/g,(_,d)=>L.NL[m[+d]]||m[+d]||'')}return t}
 self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch(_){d={title:'UNIDS Club',body:e.data?e.data.text():''}}
   e.waitUntil(words().then(L=>{d.title=say(d.title,L);d.body=say(d.body,L)}).then(()=>self.registration.showNotification(d.title||'UNIDS Club',{body:d.body||'',icon:'icon-192.png',badge:'icon-192.png',data:{url:d.url||self.registration.scope}})));});
