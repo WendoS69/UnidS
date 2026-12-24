@@ -1,0 +1,9 @@
+const V='unidsadm-1',HOME=self.registration.scope,SHELL=[HOME,HOME+'icon-192.png',HOME+'manifest.webmanifest'];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('unidsadm')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||r.mode!=='navigate'||!r.url.startsWith(HOME))return;
+  e.respondWith((async()=>{const c=await caches.open(V);try{const a=new AbortController(),t=setTimeout(()=>a.abort(),6000),x=await fetch(HOME,{signal:a.signal,cache:'no-cache'});clearTimeout(t);if(!x.ok)throw 0;if((await x.clone().text()).includes('UNIDS Admin'))c.put(HOME,x.clone());return x}catch(_){return (await c.match(HOME))||new Response('No internet connection. Open the app again when you are online.',{headers:{'Content-Type':'text/plain'}})}})())});
+self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch(_){}
+  e.waitUntil(Promise.all([self.registration.showNotification(d.title||'UNIDS Admin',{body:d.body||'',icon:HOME+'icon-192.png',badge:HOME+'icon-192.png',tag:(d.tag||'x')+'|'+(d.title||''),data:{url:d.url||HOME}}),clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>cs.filter(c=>c.url.startsWith(HOME)).forEach(c=>c.postMessage({news:1})))]))});
+self.addEventListener('notificationclick',e=>{e.notification.close();const u=(e.notification.data||{}).url||HOME,go=u.split('#')[1]||'todo';
+  e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(async cs=>{for(const c of cs)if(c.url.startsWith(HOME)&&'focus' in c){try{await c.focus();c.postMessage({go});return}catch(_){}}return clients.openWindow(HOME+'#'+go)}))});
