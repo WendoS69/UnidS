@@ -1,5 +1,16 @@
-self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>self.clients.claim());self.addEventListener('fetch',e=>{});
+const V='unids-4',SHELL=[self.registration.scope,'leaflet.js','leaflet.css','icon-192.png'].map(u=>new URL(u,self.registration.scope+(self.registration.scope.endsWith('/')?'':'/')).href);
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=='unids-lang').map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+/* the app itself opens without internet: the newest version when there is a connection, otherwise the one kept on the phone */
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
+  if(r.mode==='navigate'){e.respondWith((async()=>{const c=await caches.open(V),home=self.registration.scope;try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),6000),x=await fetch(r.url,{signal:ctl.signal,cache:'no-cache'});clearTimeout(t);if(x.ok&&(x.headers.get('content-type')||'').includes('text/html')){const y=x.clone();if((await y.clone().text()).includes('UNIDS Club'))c.put(home,y);return x}throw 0}catch(_){return (await c.match(home))||(await c.match(home,{ignoreSearch:true}))||new Response('<meta name=viewport content="width=device-width"><body style="background:#0c0a08;color:#f2e9dc;font:17px system-ui;padding:40px 24px;text-align:center"><h2>UNIDS Club</h2><p>No internet right now. Open the app again when you are connected.</p>',{headers:{'content-type':'text/html'}})}})());return}
+  const fixed=/\/(leaflet\.(js|css)|icon-\d+\.png)$/.test(u.pathname)||/^(fonts\.(googleapis|gstatic)\.com|cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com)$/.test(u.hostname);
+  if(fixed)e.respondWith(caches.match(r.url).then(m=>m||fetch(r).then(x=>{if(x.ok||x.type==='opaque'){const y=x.clone();caches.open(V).then(c=>c.put(r.url,y))}return x})));});
+/* the app leaves its word list here, so a pop-up speaks the member's own language */
+async function words(){try{const r=await(await caches.open('unids-lang')).match(self.registration.scope+'lang.json');return r?await r.json():null}catch(_){return null}}
+function say(t,L){if(!t||!L||L.lang!=='nl')return t;if(L.NL[t])return L.NL[t];const nums=[],k=t.replace(/\d+(?:[.,:]\d+)*/g,m=>{nums.push(m);return '#'});if(k!==t&&L.NL[k]&&!/@/.test(L.NL[k])){let i=0;return L.NL[k].replace(/\{(\d)\}/g,(_,d)=>nums[d-1]||'').replace(/#/g,()=>nums[i++]||'')}
+  for(const [a,b] of L.RX){const m=new RegExp(a).exec(t);if(m)return b.replace(/\$(\d)/g,(_,d)=>L.NL[m[+d]]||m[+d]||'')}return t}
 self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch(_){d={title:'UNIDS Club',body:e.data?e.data.text():''}}
-  e.waitUntil(self.registration.showNotification(d.title||'UNIDS Club',{body:d.body||'',icon:'icon-192.png',badge:'icon-192.png',data:{url:d.url||self.registration.scope}}));});
+  e.waitUntil(words().then(L=>{d.title=say(d.title,L);d.body=say(d.body,L)}).then(()=>self.registration.showNotification(d.title||'UNIDS Club',{body:d.body||'',icon:'icon-192.png',badge:'icon-192.png',data:{url:d.url||self.registration.scope}})));});
 self.addEventListener('notificationclick',e=>{e.notification.close();const u=(e.notification.data||{}).url||self.registration.scope;
-  e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>{for(const c of cs){if(c.url.startsWith(self.registration.scope)&&'focus' in c)return c.focus()}return clients.openWindow(u)}));});
+  e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>{for(const c of cs){if(c.url.startsWith(self.registration.scope)&&'focus' in c){c.postMessage({go:(/go=([^&]+)/.exec(u)||[])[1]||''});return c.focus()}}return clients.openWindow(u)}));});
