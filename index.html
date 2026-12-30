@@ -1148,7 +1148,7 @@ function bindTl(){const el=$('tlCard');el.querySelectorAll('[data-tr]').forEach(
 
 /* ================= community: tabs, social feed, member shop, messages, profile ================= */
 /* ---- a new version comes in by itself ---- */
-const APP_VER='v3c768b93a8',UPD={t:0,v:'',ready:false};
+const APP_VER='v9421483c84',UPD={t:0,v:'',ready:false};
 /* only when you are not in the middle of something */
 let TCH=0,HID=0,BACK=0;['pointerdown','touchmove','wheel','keydown'].forEach(k=>addEventListener(k,()=>TCH=Date.now(),{passive:true}));document.addEventListener('visibilitychange',()=>{if(document.hidden)HID=Date.now();else if(Date.now()-HID>60000){BACK=Date.now();UPD.t=0;if(S&&S.me)load()}});
 /* calm: nothing touched for a moment and not halfway down a page, or just back in the app after a while */
@@ -3158,7 +3158,7 @@ function bindCpSong(c){if($('cpU'))$('cpU').onclick=()=>songPick();const s=c.son
 /* what someone shares: on their profile */
 async function profX(id,el){if(!el)return;let j;try{j=await X('mus_prof','&id='+id)}catch(e){return}if(!j.ok||!el.isConnected)return;MLS.prof=j.songs;el.innerHTML=(j.songs.length?`<h3>🎵 ${T2('Music','Muziek','Música')}</h3>`+j.songs.slice(0,4).map(t=>trRow_(t,'prof')).join(''):'')+(j.lists.length?`<div class="plg" style="margin-top:10px">${j.lists.map(plRow).join('')}</div>`:'')+(j.games.length?`<h3>🎮 Games</h3><div class="pwi" style="padding:2px 0">${j.games.map(g=>`<button data-gm="${g.id}">${esc(g.e)} ${esc(g.title)}</button>`).join('')}</div>`:'');musBind(el);el.querySelectorAll('[data-pl]').forEach(b=>b.onclick=()=>{const p=j.lists.find(x=>x.id===b.dataset.pl);closeSheet();MS.v='lists';MS.pl=p;if(!MS.d)MS.d={mine:[],hot:[],orig:[],lists:[],pubs:[],subs:[]};funOpen('music')});el.querySelectorAll('[data-gm]').forEach(b=>b.onclick=()=>{closeSheet();playOpen(b.dataset.gm)})}
 /* ---- games: the launcher comes in its own file, only when you open it ---- */
-const PLAYV='61db842572';let PLJ=null;
+const PLAYV='08408f3bc3';let PLJ=null;
 const playJs=()=>window.UPlay?Promise.resolve():PLJ||(PLJ=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(window.GH_BOT?new URL('./',location.href.split('#')[0]).href:'/app/')+'play.js?v='+PLAYV;s.onload=ok;s.onerror=()=>{PLJ=null;s.remove();no()};document.head.appendChild(s)}));
 const gsB=g=>+(lsGet('gs_'+g)||0);
 /* your best of this week goes to the list as soon as there is a connection */
