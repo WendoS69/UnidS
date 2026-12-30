@@ -1,4 +1,4 @@
-const V='unids-9',KP='unids-keep',SHELL=[self.registration.scope,'leaflet.js','leaflet.css','icon-192.png','play.js?v=61db842572'].map(u=>new URL(u,self.registration.scope+(self.registration.scope.endsWith('/')?'':'/')).href);
+const V='unids-9',KP='unids-keep',SHELL=[self.registration.scope,'leaflet.js','leaflet.css','icon-192.png','play.js?v=08408f3bc3'].map(u=>new URL(u,self.registration.scope+(self.registration.scope.endsWith('/')?'':'/')).href);
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==KP&&k!=='unids-lang'&&!k.startsWith('unidsadm')).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 /* the app itself opens without internet: the newest version when there is a connection, otherwise the one kept on the phone */
